@@ -1,0 +1,6486 @@
+[
+ {
+  "id": 1,
+  "about": "dinner",
+  "sketch": {
+   "start": 960,
+   "by": 1120,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "lasagna 1",
+     "name": "Make the lasagna sauce",
+     "part": "lasagna",
+     "minutes": [
+      31,
+      31
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "lasagna 2",
+     "name": "Layer the lasagna",
+     "part": "lasagna",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [
+      "lasagna 1"
+     ]
+    },
+    {
+     "id": "lasagna 3",
+     "name": "Bake the lasagna",
+     "part": "lasagna",
+     "minutes": [
+      54,
+      54
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "lasagna 2"
+     ]
+    },
+    {
+     "id": "lasagna 4",
+     "name": "Rest the lasagna",
+     "part": "lasagna",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [],
+     "after": [
+      "lasagna 3"
+     ]
+    },
+    {
+     "id": "steak 1",
+     "name": "Cook the steak",
+     "part": "steak",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "steak 2",
+     "name": "Rest the steak",
+     "part": "steak",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [],
+     "after": [
+      "steak 1"
+     ]
+    },
+    {
+     "id": "pizza 1",
+     "name": "Top the pizza",
+     "part": "pizza",
+     "minutes": [
+      15,
+      15
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pizza 2",
+     "name": "Bake the pizza",
+     "part": "pizza",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "pizza 1"
+     ]
+    },
+    {
+     "id": "brownies 1",
+     "name": "Mix the brownies",
+     "part": "brownies",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "brownies 2",
+     "name": "Bake the brownies",
+     "part": "brownies",
+     "minutes": [
+      34,
+      34
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "brownies 1"
+     ]
+    },
+    {
+     "id": "brownies 3",
+     "name": "Cool the brownies",
+     "part": "brownies",
+     "minutes": [
+      24,
+      24
+     ],
+     "uses": [],
+     "after": [
+      "brownies 2"
+     ]
+    },
+    {
+     "id": "garlic bread 1",
+     "name": "Butter the garlic bread",
+     "part": "garlic bread",
+     "minutes": [
+      4,
+      4
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "garlic bread 2",
+     "name": "Bake the garlic bread",
+     "part": "garlic bread",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "garlic bread 1"
+     ]
+    },
+    {
+     "id": "cake 1",
+     "name": "Mix the cake",
+     "part": "cake",
+     "minutes": [
+      19,
+      19
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "cake 2",
+     "name": "Bake the cake",
+     "part": "cake",
+     "minutes": [
+      36,
+      36
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "cake 1"
+     ]
+    },
+    {
+     "id": "cake 3",
+     "name": "Cool the cake",
+     "part": "cake",
+     "minutes": [
+      47,
+      47
+     ],
+     "uses": [],
+     "after": [
+      "cake 2"
+     ]
+    },
+    {
+     "id": "cake 4",
+     "name": "Ice the cake",
+     "part": "cake",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [
+      "cake 3"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 4:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- lasagna: make the lasagna sauce 31 min (hands-on, on a burner), then layer the lasagna 14 min (hands-on), then bake the lasagna 54 min (in the oven), then rest the lasagna 14 min (just waiting)\n- steak: cook the steak 10 min (hands-on, on a burner), then rest the steak 9 min (just waiting)\n- pizza: top the pizza 15 min (hands-on), then bake the pizza 13 min (in the oven)\n- brownies: mix the brownies 13 min (hands-on), then bake the brownies 34 min (in the oven), then cool the brownies 24 min (just waiting)\n- garlic bread: butter the garlic bread 4 min (hands-on), then bake the garlic bread 12 min (in the oven)\n- cake: mix the cake 19 min (hands-on), then bake the cake 36 min (in the oven), then cool the cake 47 min (just waiting), then ice the cake 13 min (hands-on)\nCan everything be ready by 6:40 pm?"
+ },
+ {
+  "id": 2,
+  "about": "dinner",
+  "sketch": {
+   "start": 990,
+   "by": 1085,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "green beans 1",
+     "name": "Trim the green beans",
+     "part": "green beans",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "green beans 2",
+     "name": "Cook the green beans",
+     "part": "green beans",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "green beans 1"
+     ]
+    },
+    {
+     "id": "pizza 1",
+     "name": "Top the pizza",
+     "part": "pizza",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pizza 2",
+     "name": "Bake the pizza",
+     "part": "pizza",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "pizza 1"
+     ]
+    },
+    {
+     "id": "chili 1",
+     "name": "Brown the chili meat",
+     "part": "chili",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "chili 2",
+     "name": "Simmer the chili",
+     "part": "chili",
+     "minutes": [
+      57,
+      57
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "chili 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 4:30 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- green beans: trim the green beans 9 min (hands-on), then cook the green beans 12 min (on a burner)\n- pizza: top the pizza 17 min (hands-on), then bake the pizza 17 min (in the oven)\n- chili: brown the chili meat 17 min (hands-on, on a burner), then simmer the chili 57 min (on a burner)\nCan everything be ready by 6:05 pm?"
+ },
+ {
+  "id": 3,
+  "about": "dinner",
+  "sketch": {
+   "start": 1020,
+   "by": 1185,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "salmon 1",
+     "name": "Prep the salmon",
+     "part": "salmon",
+     "minutes": [
+      8,
+      8
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "salmon 2",
+     "name": "Bake the salmon",
+     "part": "salmon",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "salmon 1"
+     ]
+    },
+    {
+     "id": "roast chicken 1",
+     "name": "Prep the chicken",
+     "part": "roast chicken",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roast chicken 2",
+     "name": "Roast the chicken",
+     "part": "roast chicken",
+     "minutes": [
+      88,
+      88
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roast chicken 1"
+     ]
+    },
+    {
+     "id": "roast chicken 3",
+     "name": "Rest the chicken",
+     "part": "roast chicken",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [],
+     "after": [
+      "roast chicken 2"
+     ]
+    },
+    {
+     "id": "garlic bread 1",
+     "name": "Butter the garlic bread",
+     "part": "garlic bread",
+     "minutes": [
+      4,
+      4
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "garlic bread 2",
+     "name": "Bake the garlic bread",
+     "part": "garlic bread",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "garlic bread 1"
+     ]
+    },
+    {
+     "id": "steak 1",
+     "name": "Cook the steak",
+     "part": "steak",
+     "minutes": [
+      15,
+      15
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "steak 2",
+     "name": "Rest the steak",
+     "part": "steak",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [],
+     "after": [
+      "steak 1"
+     ]
+    },
+    {
+     "id": "pizza 1",
+     "name": "Top the pizza",
+     "part": "pizza",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pizza 2",
+     "name": "Bake the pizza",
+     "part": "pizza",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "pizza 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 5:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- salmon: prep the salmon 8 min (hands-on), then bake the salmon 13 min (in the oven)\n- roast chicken: prep the chicken 14 min (hands-on), then roast the chicken 88 min (in the oven), then rest the chicken 11 min (just waiting)\n- garlic bread: butter the garlic bread 4 min (hands-on), then bake the garlic bread 13 min (in the oven)\n- steak: cook the steak 15 min (hands-on, on a burner), then rest the steak 10 min (just waiting)\n- pizza: top the pizza 13 min (hands-on), then bake the pizza 16 min (in the oven)\nCan everything be ready by 7:45 pm?"
+ },
+ {
+  "id": 4,
+  "about": "dinner",
+  "sketch": {
+   "start": 1020,
+   "by": 1370,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "apple pie 1",
+     "name": "Make the pie",
+     "part": "apple pie",
+     "minutes": [
+      34,
+      34
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "apple pie 2",
+     "name": "Bake the pie",
+     "part": "apple pie",
+     "minutes": [
+      50,
+      50
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "apple pie 1"
+     ]
+    },
+    {
+     "id": "apple pie 3",
+     "name": "Cool the pie",
+     "part": "apple pie",
+     "minutes": [
+      59,
+      59
+     ],
+     "uses": [],
+     "after": [
+      "apple pie 2"
+     ]
+    },
+    {
+     "id": "ham 1",
+     "name": "Glaze the ham",
+     "part": "ham",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "ham 2",
+     "name": "Bake the ham",
+     "part": "ham",
+     "minutes": [
+      126,
+      126
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "ham 1"
+     ]
+    },
+    {
+     "id": "ham 3",
+     "name": "Rest the ham",
+     "part": "ham",
+     "minutes": [
+      19,
+      19
+     ],
+     "uses": [],
+     "after": [
+      "ham 2"
+     ]
+    },
+    {
+     "id": "roasted vegetables 1",
+     "name": "Chop the vegetables",
+     "part": "roasted vegetables",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roasted vegetables 2",
+     "name": "Roast the vegetables",
+     "part": "roasted vegetables",
+     "minutes": [
+      31,
+      31
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roasted vegetables 1"
+     ]
+    },
+    {
+     "id": "baked potatoes 1",
+     "name": "Scrub the potatoes",
+     "part": "baked potatoes",
+     "minutes": [
+      4,
+      4
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "baked potatoes 2",
+     "name": "Bake the potatoes",
+     "part": "baked potatoes",
+     "minutes": [
+      59,
+      59
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "baked potatoes 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 5:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- apple pie: make the pie 34 min (hands-on), then bake the pie 50 min (in the oven), then cool the pie 59 min (just waiting)\n- ham: glaze the ham 6 min (hands-on), then bake the ham 126 min (in the oven), then rest the ham 19 min (just waiting)\n- roasted vegetables: chop the vegetables 16 min (hands-on), then roast the vegetables 31 min (in the oven)\n- baked potatoes: scrub the potatoes 4 min (hands-on), then bake the potatoes 59 min (in the oven)\nCan everything be ready by 10:50 pm?"
+ },
+ {
+  "id": 5,
+  "about": "dinner",
+  "sketch": {
+   "start": 990,
+   "by": 1135,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "steak 1",
+     "name": "Cook the steak",
+     "part": "steak",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "steak 2",
+     "name": "Rest the steak",
+     "part": "steak",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [],
+     "after": [
+      "steak 1"
+     ]
+    },
+    {
+     "id": "green beans 1",
+     "name": "Trim the green beans",
+     "part": "green beans",
+     "minutes": [
+      8,
+      8
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "green beans 2",
+     "name": "Cook the green beans",
+     "part": "green beans",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "green beans 1"
+     ]
+    },
+    {
+     "id": "mac and cheese 1",
+     "name": "Boil the macaroni",
+     "part": "mac and cheese",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "mac and cheese 2",
+     "name": "Make the cheese sauce",
+     "part": "mac and cheese",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": [
+      "mac and cheese 1"
+     ]
+    },
+    {
+     "id": "mac and cheese 3",
+     "name": "Bake the mac and cheese",
+     "part": "mac and cheese",
+     "minutes": [
+      20,
+      20
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "mac and cheese 2"
+     ]
+    },
+    {
+     "id": "mashed potatoes 1",
+     "name": "Peel the potatoes",
+     "part": "mashed potatoes",
+     "minutes": [
+      19,
+      19
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "mashed potatoes 2",
+     "name": "Boil the potatoes",
+     "part": "mashed potatoes",
+     "minutes": [
+      25,
+      25
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "mashed potatoes 1"
+     ]
+    },
+    {
+     "id": "mashed potatoes 3",
+     "name": "Mash the potatoes",
+     "part": "mashed potatoes",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [
+      "mashed potatoes 2"
+     ]
+    },
+    {
+     "id": "chili 1",
+     "name": "Brown the chili meat",
+     "part": "chili",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "chili 2",
+     "name": "Simmer the chili",
+     "part": "chili",
+     "minutes": [
+      53,
+      53
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "chili 1"
+     ]
+    },
+    {
+     "id": "cake 1",
+     "name": "Mix the cake",
+     "part": "cake",
+     "minutes": [
+      23,
+      23
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "cake 2",
+     "name": "Bake the cake",
+     "part": "cake",
+     "minutes": [
+      34,
+      34
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "cake 1"
+     ]
+    },
+    {
+     "id": "cake 3",
+     "name": "Cool the cake",
+     "part": "cake",
+     "minutes": [
+      50,
+      50
+     ],
+     "uses": [],
+     "after": [
+      "cake 2"
+     ]
+    },
+    {
+     "id": "cake 4",
+     "name": "Ice the cake",
+     "part": "cake",
+     "minutes": [
+      18,
+      18
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [
+      "cake 3"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 4:30 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- steak: cook the steak 9 min (hands-on, on a burner), then rest the steak 9 min (just waiting)\n- green beans: trim the green beans 8 min (hands-on), then cook the green beans 9 min (on a burner)\n- mac and cheese: boil the macaroni 12 min (on a burner), then make the cheese sauce 13 min (hands-on, on a burner), then bake the mac and cheese 20 min (in the oven)\n- mashed potatoes: peel the potatoes 19 min (hands-on), then boil the potatoes 25 min (on a burner), then mash the potatoes 7 min (hands-on)\n- chili: brown the chili meat 17 min (hands-on, on a burner), then simmer the chili 53 min (on a burner)\n- cake: mix the cake 23 min (hands-on), then bake the cake 34 min (in the oven), then cool the cake 50 min (just waiting), then ice the cake 18 min (hands-on)\nCan everything be ready by 6:55 pm?"
+ },
+ {
+  "id": 6,
+  "about": "dinner",
+  "sketch": {
+   "start": 990,
+   "by": 1045,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "salad 1",
+     "name": "Make the salad",
+     "part": "salad",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "mac and cheese 1",
+     "name": "Boil the macaroni",
+     "part": "mac and cheese",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "mac and cheese 2",
+     "name": "Make the cheese sauce",
+     "part": "mac and cheese",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": [
+      "mac and cheese 1"
+     ]
+    },
+    {
+     "id": "mac and cheese 3",
+     "name": "Bake the mac and cheese",
+     "part": "mac and cheese",
+     "minutes": [
+      21,
+      21
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "mac and cheese 2"
+     ]
+    },
+    {
+     "id": "steak 1",
+     "name": "Cook the steak",
+     "part": "steak",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "steak 2",
+     "name": "Rest the steak",
+     "part": "steak",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [],
+     "after": [
+      "steak 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 4:30 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- salad: make the salad 14 min (hands-on)\n- mac and cheese: boil the macaroni 13 min (on a burner), then make the cheese sauce 13 min (hands-on, on a burner), then bake the mac and cheese 21 min (in the oven)\n- steak: cook the steak 13 min (hands-on, on a burner), then rest the steak 9 min (just waiting)\nCan everything be ready by 5:25 pm?"
+ },
+ {
+  "id": 7,
+  "about": "dinner",
+  "sketch": {
+   "start": 1020,
+   "by": 1120,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "soup 1",
+     "name": "Chop for the soup",
+     "part": "soup",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "soup 2",
+     "name": "Simmer the soup",
+     "part": "soup",
+     "minutes": [
+      45,
+      45
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "soup 1"
+     ]
+    },
+    {
+     "id": "chili 1",
+     "name": "Brown the chili meat",
+     "part": "chili",
+     "minutes": [
+      18,
+      18
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "chili 2",
+     "name": "Simmer the chili",
+     "part": "chili",
+     "minutes": [
+      72,
+      72
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "chili 1"
+     ]
+    },
+    {
+     "id": "gravy 1",
+     "name": "Make the gravy",
+     "part": "gravy",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "brownies 1",
+     "name": "Mix the brownies",
+     "part": "brownies",
+     "minutes": [
+      15,
+      15
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "brownies 2",
+     "name": "Bake the brownies",
+     "part": "brownies",
+     "minutes": [
+      25,
+      25
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "brownies 1"
+     ]
+    },
+    {
+     "id": "brownies 3",
+     "name": "Cool the brownies",
+     "part": "brownies",
+     "minutes": [
+      24,
+      24
+     ],
+     "uses": [],
+     "after": [
+      "brownies 2"
+     ]
+    },
+    {
+     "id": "curry 1",
+     "name": "Chop for the curry",
+     "part": "curry",
+     "minutes": [
+      15,
+      15
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "curry 2",
+     "name": "Simmer the curry",
+     "part": "curry",
+     "minutes": [
+      33,
+      33
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "curry 1"
+     ]
+    },
+    {
+     "id": "roasted vegetables 1",
+     "name": "Chop the vegetables",
+     "part": "roasted vegetables",
+     "minutes": [
+      19,
+      19
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roasted vegetables 2",
+     "name": "Roast the vegetables",
+     "part": "roasted vegetables",
+     "minutes": [
+      34,
+      34
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roasted vegetables 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 5:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- soup: chop for the soup 16 min (hands-on), then simmer the soup 45 min (on a burner)\n- chili: brown the chili meat 18 min (hands-on, on a burner), then simmer the chili 72 min (on a burner)\n- gravy: make the gravy 11 min (hands-on, on a burner)\n- brownies: mix the brownies 15 min (hands-on), then bake the brownies 25 min (in the oven), then cool the brownies 24 min (just waiting)\n- curry: chop for the curry 15 min (hands-on), then simmer the curry 33 min (on a burner)\n- roasted vegetables: chop the vegetables 19 min (hands-on), then roast the vegetables 34 min (in the oven)\nCan everything be ready by 6:40 pm?"
+ },
+ {
+  "id": 8,
+  "about": "dinner",
+  "sketch": {
+   "start": 990,
+   "by": 1140,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "mac and cheese 1",
+     "name": "Boil the macaroni",
+     "part": "mac and cheese",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "mac and cheese 2",
+     "name": "Make the cheese sauce",
+     "part": "mac and cheese",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": [
+      "mac and cheese 1"
+     ]
+    },
+    {
+     "id": "mac and cheese 3",
+     "name": "Bake the mac and cheese",
+     "part": "mac and cheese",
+     "minutes": [
+      24,
+      24
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "mac and cheese 2"
+     ]
+    },
+    {
+     "id": "cornbread 1",
+     "name": "Mix the cornbread",
+     "part": "cornbread",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "cornbread 2",
+     "name": "Bake the cornbread",
+     "part": "cornbread",
+     "minutes": [
+      22,
+      22
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "cornbread 1"
+     ]
+    },
+    {
+     "id": "salad 1",
+     "name": "Make the salad",
+     "part": "salad",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "stuffing 1",
+     "name": "Mix the stuffing",
+     "part": "stuffing",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "stuffing 2",
+     "name": "Bake the stuffing",
+     "part": "stuffing",
+     "minutes": [
+      37,
+      37
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "stuffing 1"
+     ]
+    },
+    {
+     "id": "roast potatoes 1",
+     "name": "Cut the potatoes",
+     "part": "roast potatoes",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roast potatoes 2",
+     "name": "Roast the potatoes",
+     "part": "roast potatoes",
+     "minutes": [
+      49,
+      49
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roast potatoes 1"
+     ]
+    },
+    {
+     "id": "pizza 1",
+     "name": "Top the pizza",
+     "part": "pizza",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pizza 2",
+     "name": "Bake the pizza",
+     "part": "pizza",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "pizza 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 4:30 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- mac and cheese: boil the macaroni 11 min (on a burner), then make the cheese sauce 14 min (hands-on, on a burner), then bake the mac and cheese 24 min (in the oven)\n- cornbread: mix the cornbread 9 min (hands-on), then bake the cornbread 22 min (in the oven)\n- salad: make the salad 14 min (hands-on)\n- stuffing: mix the stuffing 16 min (hands-on), then bake the stuffing 37 min (in the oven)\n- roast potatoes: cut the potatoes 14 min (hands-on), then roast the potatoes 49 min (in the oven)\n- pizza: top the pizza 17 min (hands-on), then bake the pizza 10 min (in the oven)\nCan everything be ready by 7:00 pm?"
+ },
+ {
+  "id": 9,
+  "about": "dinner",
+  "sketch": {
+   "start": 1020,
+   "by": 1140,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "rice 1",
+     "name": "Cook the rice",
+     "part": "rice",
+     "minutes": [
+      24,
+      24
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "meatloaf 1",
+     "name": "Mix the meatloaf",
+     "part": "meatloaf",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "meatloaf 2",
+     "name": "Bake the meatloaf",
+     "part": "meatloaf",
+     "minutes": [
+      74,
+      74
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "meatloaf 1"
+     ]
+    },
+    {
+     "id": "meatloaf 3",
+     "name": "Rest the meatloaf",
+     "part": "meatloaf",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [],
+     "after": [
+      "meatloaf 2"
+     ]
+    },
+    {
+     "id": "mashed potatoes 1",
+     "name": "Peel the potatoes",
+     "part": "mashed potatoes",
+     "minutes": [
+      18,
+      18
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "mashed potatoes 2",
+     "name": "Boil the potatoes",
+     "part": "mashed potatoes",
+     "minutes": [
+      23,
+      23
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "mashed potatoes 1"
+     ]
+    },
+    {
+     "id": "mashed potatoes 3",
+     "name": "Mash the potatoes",
+     "part": "mashed potatoes",
+     "minutes": [
+      5,
+      5
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [
+      "mashed potatoes 2"
+     ]
+    },
+    {
+     "id": "garlic bread 1",
+     "name": "Butter the garlic bread",
+     "part": "garlic bread",
+     "minutes": [
+      5,
+      5
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "garlic bread 2",
+     "name": "Bake the garlic bread",
+     "part": "garlic bread",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "garlic bread 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 5:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- rice: cook the rice 24 min (on a burner)\n- meatloaf: mix the meatloaf 17 min (hands-on), then bake the meatloaf 74 min (in the oven), then rest the meatloaf 14 min (just waiting)\n- mashed potatoes: peel the potatoes 18 min (hands-on), then boil the potatoes 23 min (on a burner), then mash the potatoes 5 min (hands-on)\n- garlic bread: butter the garlic bread 5 min (hands-on), then bake the garlic bread 12 min (in the oven)\nCan everything be ready by 7:00 pm?"
+ },
+ {
+  "id": 10,
+  "about": "dinner",
+  "sketch": {
+   "start": 990,
+   "by": 1095,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "pasta 1",
+     "name": "Boil the pasta",
+     "part": "pasta",
+     "minutes": [
+      15,
+      15
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "pasta 2",
+     "name": "Finish the pasta sauce",
+     "part": "pasta",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": [
+      "pasta 1"
+     ]
+    },
+    {
+     "id": "salmon 1",
+     "name": "Prep the salmon",
+     "part": "salmon",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "salmon 2",
+     "name": "Bake the salmon",
+     "part": "salmon",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "salmon 1"
+     ]
+    },
+    {
+     "id": "cookies 1",
+     "name": "Mix the cookies",
+     "part": "cookies",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "cookies 2",
+     "name": "Bake the cookies",
+     "part": "cookies",
+     "minutes": [
+      22,
+      22
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "cookies 1"
+     ]
+    },
+    {
+     "id": "rice 1",
+     "name": "Cook the rice",
+     "part": "rice",
+     "minutes": [
+      23,
+      23
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "roasted vegetables 1",
+     "name": "Chop the vegetables",
+     "part": "roasted vegetables",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roasted vegetables 2",
+     "name": "Roast the vegetables",
+     "part": "roasted vegetables",
+     "minutes": [
+      42,
+      42
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roasted vegetables 1"
+     ]
+    },
+    {
+     "id": "pizza 1",
+     "name": "Top the pizza",
+     "part": "pizza",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pizza 2",
+     "name": "Bake the pizza",
+     "part": "pizza",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "pizza 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 4:30 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- pasta: boil the pasta 15 min (on a burner), then finish the pasta sauce 13 min (hands-on, on a burner)\n- salmon: prep the salmon 10 min (hands-on), then bake the salmon 14 min (in the oven)\n- cookies: mix the cookies 13 min (hands-on), then bake the cookies 22 min (in the oven)\n- rice: cook the rice 23 min (on a burner)\n- roasted vegetables: chop the vegetables 11 min (hands-on), then roast the vegetables 42 min (in the oven)\n- pizza: top the pizza 14 min (hands-on), then bake the pizza 17 min (in the oven)\nCan everything be ready by 6:15 pm?"
+ },
+ {
+  "id": 11,
+  "about": "dinner",
+  "sketch": {
+   "start": 1020,
+   "by": 1105,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "green beans 1",
+     "name": "Trim the green beans",
+     "part": "green beans",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "green beans 2",
+     "name": "Cook the green beans",
+     "part": "green beans",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "green beans 1"
+     ]
+    },
+    {
+     "id": "roast potatoes 1",
+     "name": "Cut the potatoes",
+     "part": "roast potatoes",
+     "minutes": [
+      15,
+      15
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roast potatoes 2",
+     "name": "Roast the potatoes",
+     "part": "roast potatoes",
+     "minutes": [
+      49,
+      49
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roast potatoes 1"
+     ]
+    },
+    {
+     "id": "gravy 1",
+     "name": "Make the gravy",
+     "part": "gravy",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 5:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- green beans: trim the green beans 7 min (hands-on), then cook the green beans 11 min (on a burner)\n- roast potatoes: cut the potatoes 15 min (hands-on), then roast the potatoes 49 min (in the oven)\n- gravy: make the gravy 14 min (hands-on, on a burner)\nCan everything be ready by 6:25 pm?"
+ },
+ {
+  "id": 12,
+  "about": "dinner",
+  "sketch": {
+   "start": 1020,
+   "by": 1125,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "pizza 1",
+     "name": "Top the pizza",
+     "part": "pizza",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pizza 2",
+     "name": "Bake the pizza",
+     "part": "pizza",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "pizza 1"
+     ]
+    },
+    {
+     "id": "soup 1",
+     "name": "Chop for the soup",
+     "part": "soup",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "soup 2",
+     "name": "Simmer the soup",
+     "part": "soup",
+     "minutes": [
+      40,
+      40
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "soup 1"
+     ]
+    },
+    {
+     "id": "curry 1",
+     "name": "Chop for the curry",
+     "part": "curry",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "curry 2",
+     "name": "Simmer the curry",
+     "part": "curry",
+     "minutes": [
+      32,
+      32
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "curry 1"
+     ]
+    },
+    {
+     "id": "steak 1",
+     "name": "Cook the steak",
+     "part": "steak",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "steak 2",
+     "name": "Rest the steak",
+     "part": "steak",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [],
+     "after": [
+      "steak 1"
+     ]
+    },
+    {
+     "id": "green beans 1",
+     "name": "Trim the green beans",
+     "part": "green beans",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "green beans 2",
+     "name": "Cook the green beans",
+     "part": "green beans",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "green beans 1"
+     ]
+    },
+    {
+     "id": "cookies 1",
+     "name": "Mix the cookies",
+     "part": "cookies",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "cookies 2",
+     "name": "Bake the cookies",
+     "part": "cookies",
+     "minutes": [
+      26,
+      26
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "cookies 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 5:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- pizza: top the pizza 14 min (hands-on), then bake the pizza 13 min (in the oven)\n- soup: chop for the soup 17 min (hands-on), then simmer the soup 40 min (on a burner)\n- curry: chop for the curry 13 min (hands-on), then simmer the curry 32 min (on a burner)\n- steak: cook the steak 14 min (hands-on, on a burner), then rest the steak 10 min (just waiting)\n- green beans: trim the green beans 9 min (hands-on), then cook the green beans 11 min (on a burner)\n- cookies: mix the cookies 16 min (hands-on), then bake the cookies 26 min (in the oven)\nCan everything be ready by 6:45 pm?"
+ },
+ {
+  "id": 13,
+  "about": "dinner",
+  "sketch": {
+   "start": 990,
+   "by": 1075,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "steak 1",
+     "name": "Cook the steak",
+     "part": "steak",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "steak 2",
+     "name": "Rest the steak",
+     "part": "steak",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [],
+     "after": [
+      "steak 1"
+     ]
+    },
+    {
+     "id": "roast potatoes 1",
+     "name": "Cut the potatoes",
+     "part": "roast potatoes",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roast potatoes 2",
+     "name": "Roast the potatoes",
+     "part": "roast potatoes",
+     "minutes": [
+      54,
+      54
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roast potatoes 1"
+     ]
+    },
+    {
+     "id": "mashed potatoes 1",
+     "name": "Peel the potatoes",
+     "part": "mashed potatoes",
+     "minutes": [
+      18,
+      18
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "mashed potatoes 2",
+     "name": "Boil the potatoes",
+     "part": "mashed potatoes",
+     "minutes": [
+      28,
+      28
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "mashed potatoes 1"
+     ]
+    },
+    {
+     "id": "mashed potatoes 3",
+     "name": "Mash the potatoes",
+     "part": "mashed potatoes",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [
+      "mashed potatoes 2"
+     ]
+    },
+    {
+     "id": "pizza 1",
+     "name": "Top the pizza",
+     "part": "pizza",
+     "minutes": [
+      19,
+      19
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pizza 2",
+     "name": "Bake the pizza",
+     "part": "pizza",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "pizza 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 4:30 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- steak: cook the steak 11 min (hands-on, on a burner), then rest the steak 6 min (just waiting)\n- roast potatoes: cut the potatoes 14 min (hands-on), then roast the potatoes 54 min (in the oven)\n- mashed potatoes: peel the potatoes 18 min (hands-on), then boil the potatoes 28 min (on a burner), then mash the potatoes 7 min (hands-on)\n- pizza: top the pizza 19 min (hands-on), then bake the pizza 16 min (in the oven)\nCan everything be ready by 5:55 pm?"
+ },
+ {
+  "id": 14,
+  "about": "dinner",
+  "sketch": {
+   "start": 990,
+   "by": 1300,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "rolls 1",
+     "name": "Bake the rolls",
+     "part": "rolls",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": []
+    },
+    {
+     "id": "ham 1",
+     "name": "Glaze the ham",
+     "part": "ham",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "ham 2",
+     "name": "Bake the ham",
+     "part": "ham",
+     "minutes": [
+      120,
+      120
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "ham 1"
+     ]
+    },
+    {
+     "id": "ham 3",
+     "name": "Rest the ham",
+     "part": "ham",
+     "minutes": [
+      19,
+      19
+     ],
+     "uses": [],
+     "after": [
+      "ham 2"
+     ]
+    },
+    {
+     "id": "roasted vegetables 1",
+     "name": "Chop the vegetables",
+     "part": "roasted vegetables",
+     "minutes": [
+      18,
+      18
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roasted vegetables 2",
+     "name": "Roast the vegetables",
+     "part": "roasted vegetables",
+     "minutes": [
+      41,
+      41
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roasted vegetables 1"
+     ]
+    },
+    {
+     "id": "soup 1",
+     "name": "Chop for the soup",
+     "part": "soup",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "soup 2",
+     "name": "Simmer the soup",
+     "part": "soup",
+     "minutes": [
+      39,
+      39
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "soup 1"
+     ]
+    },
+    {
+     "id": "corn 1",
+     "name": "Boil the corn",
+     "part": "corn",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "baked potatoes 1",
+     "name": "Scrub the potatoes",
+     "part": "baked potatoes",
+     "minutes": [
+      4,
+      4
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "baked potatoes 2",
+     "name": "Bake the potatoes",
+     "part": "baked potatoes",
+     "minutes": [
+      61,
+      61
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "baked potatoes 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 4:30 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- rolls: bake the rolls 16 min (in the oven)\n- ham: glaze the ham 7 min (hands-on), then bake the ham 120 min (in the oven), then rest the ham 19 min (just waiting)\n- roasted vegetables: chop the vegetables 18 min (hands-on), then roast the vegetables 41 min (in the oven)\n- soup: chop for the soup 12 min (hands-on), then simmer the soup 39 min (on a burner)\n- corn: boil the corn 11 min (on a burner)\n- baked potatoes: scrub the potatoes 4 min (hands-on), then bake the potatoes 61 min (in the oven)\nCan everything be ready by 9:40 pm?"
+ },
+ {
+  "id": 15,
+  "about": "dinner",
+  "sketch": {
+   "start": 1020,
+   "by": 1105,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "rice 1",
+     "name": "Cook the rice",
+     "part": "rice",
+     "minutes": [
+      22,
+      22
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "garlic bread 1",
+     "name": "Butter the garlic bread",
+     "part": "garlic bread",
+     "minutes": [
+      5,
+      5
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "garlic bread 2",
+     "name": "Bake the garlic bread",
+     "part": "garlic bread",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "garlic bread 1"
+     ]
+    },
+    {
+     "id": "brownies 1",
+     "name": "Mix the brownies",
+     "part": "brownies",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "brownies 2",
+     "name": "Bake the brownies",
+     "part": "brownies",
+     "minutes": [
+      31,
+      31
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "brownies 1"
+     ]
+    },
+    {
+     "id": "brownies 3",
+     "name": "Cool the brownies",
+     "part": "brownies",
+     "minutes": [
+      18,
+      18
+     ],
+     "uses": [],
+     "after": [
+      "brownies 2"
+     ]
+    },
+    {
+     "id": "cornbread 1",
+     "name": "Mix the cornbread",
+     "part": "cornbread",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "cornbread 2",
+     "name": "Bake the cornbread",
+     "part": "cornbread",
+     "minutes": [
+      27,
+      27
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "cornbread 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 5:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- rice: cook the rice 22 min (on a burner)\n- garlic bread: butter the garlic bread 5 min (hands-on), then bake the garlic bread 13 min (in the oven)\n- brownies: mix the brownies 12 min (hands-on), then bake the brownies 31 min (in the oven), then cool the brownies 18 min (just waiting)\n- cornbread: mix the cornbread 9 min (hands-on), then bake the cornbread 27 min (in the oven)\nCan everything be ready by 6:25 pm?"
+ },
+ {
+  "id": 16,
+  "about": "dinner",
+  "sketch": {
+   "start": 990,
+   "by": 1255,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "cookies 1",
+     "name": "Mix the cookies",
+     "part": "cookies",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "cookies 2",
+     "name": "Bake the cookies",
+     "part": "cookies",
+     "minutes": [
+      30,
+      30
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "cookies 1"
+     ]
+    },
+    {
+     "id": "garlic bread 1",
+     "name": "Butter the garlic bread",
+     "part": "garlic bread",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "garlic bread 2",
+     "name": "Bake the garlic bread",
+     "part": "garlic bread",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "garlic bread 1"
+     ]
+    },
+    {
+     "id": "mac and cheese 1",
+     "name": "Boil the macaroni",
+     "part": "mac and cheese",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "mac and cheese 2",
+     "name": "Make the cheese sauce",
+     "part": "mac and cheese",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": [
+      "mac and cheese 1"
+     ]
+    },
+    {
+     "id": "mac and cheese 3",
+     "name": "Bake the mac and cheese",
+     "part": "mac and cheese",
+     "minutes": [
+      27,
+      27
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "mac and cheese 2"
+     ]
+    },
+    {
+     "id": "cornbread 1",
+     "name": "Mix the cornbread",
+     "part": "cornbread",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "cornbread 2",
+     "name": "Bake the cornbread",
+     "part": "cornbread",
+     "minutes": [
+      23,
+      23
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "cornbread 1"
+     ]
+    },
+    {
+     "id": "ham 1",
+     "name": "Glaze the ham",
+     "part": "ham",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "ham 2",
+     "name": "Bake the ham",
+     "part": "ham",
+     "minutes": [
+      112,
+      112
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "ham 1"
+     ]
+    },
+    {
+     "id": "ham 3",
+     "name": "Rest the ham",
+     "part": "ham",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [],
+     "after": [
+      "ham 2"
+     ]
+    },
+    {
+     "id": "apple pie 1",
+     "name": "Make the pie",
+     "part": "apple pie",
+     "minutes": [
+      38,
+      38
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "apple pie 2",
+     "name": "Bake the pie",
+     "part": "apple pie",
+     "minutes": [
+      50,
+      50
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "apple pie 1"
+     ]
+    },
+    {
+     "id": "apple pie 3",
+     "name": "Cool the pie",
+     "part": "apple pie",
+     "minutes": [
+      56,
+      56
+     ],
+     "uses": [],
+     "after": [
+      "apple pie 2"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 4:30 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- cookies: mix the cookies 13 min (hands-on), then bake the cookies 30 min (in the oven)\n- garlic bread: butter the garlic bread 7 min (hands-on), then bake the garlic bread 13 min (in the oven)\n- mac and cheese: boil the macaroni 12 min (on a burner), then make the cheese sauce 14 min (hands-on, on a burner), then bake the mac and cheese 27 min (in the oven)\n- cornbread: mix the cornbread 11 min (hands-on), then bake the cornbread 23 min (in the oven)\n- ham: glaze the ham 12 min (hands-on), then bake the ham 112 min (in the oven), then rest the ham 10 min (just waiting)\n- apple pie: make the pie 38 min (hands-on), then bake the pie 50 min (in the oven), then cool the pie 56 min (just waiting)\nCan everything be ready by 8:55 pm?"
+ },
+ {
+  "id": 17,
+  "about": "dinner",
+  "sketch": {
+   "start": 1020,
+   "by": 1100,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "brownies 1",
+     "name": "Mix the brownies",
+     "part": "brownies",
+     "minutes": [
+      15,
+      15
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "brownies 2",
+     "name": "Bake the brownies",
+     "part": "brownies",
+     "minutes": [
+      30,
+      30
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "brownies 1"
+     ]
+    },
+    {
+     "id": "brownies 3",
+     "name": "Cool the brownies",
+     "part": "brownies",
+     "minutes": [
+      24,
+      24
+     ],
+     "uses": [],
+     "after": [
+      "brownies 2"
+     ]
+    },
+    {
+     "id": "roast potatoes 1",
+     "name": "Cut the potatoes",
+     "part": "roast potatoes",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roast potatoes 2",
+     "name": "Roast the potatoes",
+     "part": "roast potatoes",
+     "minutes": [
+      46,
+      46
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roast potatoes 1"
+     ]
+    },
+    {
+     "id": "pasta 1",
+     "name": "Boil the pasta",
+     "part": "pasta",
+     "minutes": [
+      19,
+      19
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "pasta 2",
+     "name": "Finish the pasta sauce",
+     "part": "pasta",
+     "minutes": [
+      15,
+      15
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": [
+      "pasta 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 5:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- brownies: mix the brownies 15 min (hands-on), then bake the brownies 30 min (in the oven), then cool the brownies 24 min (just waiting)\n- roast potatoes: cut the potatoes 14 min (hands-on), then roast the potatoes 46 min (in the oven)\n- pasta: boil the pasta 19 min (on a burner), then finish the pasta sauce 15 min (hands-on, on a burner)\nCan everything be ready by 6:20 pm?"
+ },
+ {
+  "id": 18,
+  "about": "dinner",
+  "sketch": {
+   "start": 1020,
+   "by": 1145,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "roasted vegetables 1",
+     "name": "Chop the vegetables",
+     "part": "roasted vegetables",
+     "minutes": [
+      19,
+      19
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roasted vegetables 2",
+     "name": "Roast the vegetables",
+     "part": "roasted vegetables",
+     "minutes": [
+      33,
+      33
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roasted vegetables 1"
+     ]
+    },
+    {
+     "id": "lasagna 1",
+     "name": "Make the lasagna sauce",
+     "part": "lasagna",
+     "minutes": [
+      22,
+      22
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "lasagna 2",
+     "name": "Layer the lasagna",
+     "part": "lasagna",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [
+      "lasagna 1"
+     ]
+    },
+    {
+     "id": "lasagna 3",
+     "name": "Bake the lasagna",
+     "part": "lasagna",
+     "minutes": [
+      51,
+      51
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "lasagna 2"
+     ]
+    },
+    {
+     "id": "lasagna 4",
+     "name": "Rest the lasagna",
+     "part": "lasagna",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [],
+     "after": [
+      "lasagna 3"
+     ]
+    },
+    {
+     "id": "rice 1",
+     "name": "Cook the rice",
+     "part": "rice",
+     "minutes": [
+      24,
+      24
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "green beans 1",
+     "name": "Trim the green beans",
+     "part": "green beans",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "green beans 2",
+     "name": "Cook the green beans",
+     "part": "green beans",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "green beans 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 5:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- roasted vegetables: chop the vegetables 19 min (hands-on), then roast the vegetables 33 min (in the oven)\n- lasagna: make the lasagna sauce 22 min (hands-on, on a burner), then layer the lasagna 14 min (hands-on), then bake the lasagna 51 min (in the oven), then rest the lasagna 14 min (just waiting)\n- rice: cook the rice 24 min (on a burner)\n- green beans: trim the green beans 6 min (hands-on), then cook the green beans 10 min (on a burner)\nCan everything be ready by 7:05 pm?"
+ },
+ {
+  "id": 19,
+  "about": "dinner",
+  "sketch": {
+   "start": 990,
+   "by": 1225,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "rolls 1",
+     "name": "Bake the rolls",
+     "part": "rolls",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": []
+    },
+    {
+     "id": "green beans 1",
+     "name": "Trim the green beans",
+     "part": "green beans",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "green beans 2",
+     "name": "Cook the green beans",
+     "part": "green beans",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "green beans 1"
+     ]
+    },
+    {
+     "id": "meatloaf 1",
+     "name": "Mix the meatloaf",
+     "part": "meatloaf",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "meatloaf 2",
+     "name": "Bake the meatloaf",
+     "part": "meatloaf",
+     "minutes": [
+      69,
+      69
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "meatloaf 1"
+     ]
+    },
+    {
+     "id": "meatloaf 3",
+     "name": "Rest the meatloaf",
+     "part": "meatloaf",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [],
+     "after": [
+      "meatloaf 2"
+     ]
+    },
+    {
+     "id": "sweet potatoes 1",
+     "name": "Peel the sweet potatoes",
+     "part": "sweet potatoes",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "sweet potatoes 2",
+     "name": "Bake the sweet potatoes",
+     "part": "sweet potatoes",
+     "minutes": [
+      36,
+      36
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "sweet potatoes 1"
+     ]
+    },
+    {
+     "id": "baked potatoes 1",
+     "name": "Scrub the potatoes",
+     "part": "baked potatoes",
+     "minutes": [
+      5,
+      5
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "baked potatoes 2",
+     "name": "Bake the potatoes",
+     "part": "baked potatoes",
+     "minutes": [
+      62,
+      62
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "baked potatoes 1"
+     ]
+    },
+    {
+     "id": "stuffing 1",
+     "name": "Mix the stuffing",
+     "part": "stuffing",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "stuffing 2",
+     "name": "Bake the stuffing",
+     "part": "stuffing",
+     "minutes": [
+      38,
+      38
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "stuffing 1"
+     ]
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 4:30 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- rolls: bake the rolls 14 min (in the oven)\n- green beans: trim the green beans 7 min (hands-on), then cook the green beans 10 min (on a burner)\n- meatloaf: mix the meatloaf 17 min (hands-on), then bake the meatloaf 69 min (in the oven), then rest the meatloaf 12 min (just waiting)\n- sweet potatoes: peel the sweet potatoes 13 min (hands-on), then bake the sweet potatoes 36 min (in the oven)\n- baked potatoes: scrub the potatoes 5 min (hands-on), then bake the potatoes 62 min (in the oven)\n- stuffing: mix the stuffing 16 min (hands-on), then bake the stuffing 38 min (in the oven)\nCan everything be ready by 8:25 pm?"
+ },
+ {
+  "id": 20,
+  "about": "dinner",
+  "sketch": {
+   "start": 1020,
+   "by": 1120,
+   "room": {
+    "oven": 1,
+    "burner": 4,
+    "you": 1
+   },
+   "limits": [
+    "oven",
+    "burner",
+    "you"
+   ],
+   "tasks": [
+    {
+     "id": "chili 1",
+     "name": "Brown the chili meat",
+     "part": "chili",
+     "minutes": [
+      20,
+      20
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "chili 2",
+     "name": "Simmer the chili",
+     "part": "chili",
+     "minutes": [
+      72,
+      72
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": [
+      "chili 1"
+     ]
+    },
+    {
+     "id": "roast potatoes 1",
+     "name": "Cut the potatoes",
+     "part": "roast potatoes",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "roast potatoes 2",
+     "name": "Roast the potatoes",
+     "part": "roast potatoes",
+     "minutes": [
+      42,
+      42
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "roast potatoes 1"
+     ]
+    },
+    {
+     "id": "stuffing 1",
+     "name": "Mix the stuffing",
+     "part": "stuffing",
+     "minutes": [
+      20,
+      20
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "stuffing 2",
+     "name": "Bake the stuffing",
+     "part": "stuffing",
+     "minutes": [
+      31,
+      31
+     ],
+     "uses": [
+      "oven"
+     ],
+     "after": [
+      "stuffing 1"
+     ]
+    },
+    {
+     "id": "pasta 1",
+     "name": "Boil the pasta",
+     "part": "pasta",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "burner"
+     ],
+     "after": []
+    },
+    {
+     "id": "pasta 2",
+     "name": "Finish the pasta sauce",
+     "part": "pasta",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "you",
+      "burner"
+     ],
+     "after": [
+      "pasta 1"
+     ]
+    },
+    {
+     "id": "salad 1",
+     "name": "Make the salad",
+     "part": "salad",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "between": [
+    0,
+    0
+   ],
+   "fresh": true
+  },
+  "question": "I'm cooking alone and start at 5:00 pm. The oven holds one dish at a time and there are four burners. I can only do one hands-on step at a time. I'm making:\n- chili: brown the chili meat 20 min (hands-on, on a burner), then simmer the chili 72 min (on a burner)\n- roast potatoes: cut the potatoes 11 min (hands-on), then roast the potatoes 42 min (in the oven)\n- stuffing: mix the stuffing 20 min (hands-on), then bake the stuffing 31 min (in the oven)\n- pasta: boil the pasta 14 min (on a burner), then finish the pasta sauce 12 min (hands-on, on a burner)\n- salad: make the salad 14 min (hands-on)\nCan everything be ready by 6:40 pm?"
+ },
+ {
+  "id": 21,
+  "about": "errands",
+  "sketch": {
+   "start": 810,
+   "by": 1045,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "pharmacy",
+     "name": "Pharmacy",
+     "part": "pharmacy",
+     "place": "pharmacy",
+     "minutes": [
+      8,
+      8
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "gym",
+     "name": "Gym",
+     "part": "gym",
+     "place": "gym",
+     "minutes": [
+      52,
+      52
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "dry cleaner",
+     "name": "Dry cleaner",
+     "part": "dry cleaner",
+     "place": "dry cleaner",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 975
+    },
+    {
+     "id": "mall",
+     "name": "Mall",
+     "part": "mall",
+     "place": "mall",
+     "minutes": [
+      59,
+      59
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "bakery",
+     "name": "Bakery",
+     "part": "bakery",
+     "place": "bakery",
+     "minutes": [
+      8,
+      8
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "vet",
+     "name": "Vet",
+     "part": "vet",
+     "place": "vet",
+     "minutes": [
+      27,
+      27
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "home > pharmacy": [
+     13,
+     13
+    ],
+    "gym > home": [
+     19,
+     19
+    ],
+    "dry cleaner > home": [
+     13,
+     13
+    ],
+    "home > mall": [
+     19,
+     19
+    ],
+    "bakery > home": [
+     17,
+     17
+    ],
+    "home > vet": [
+     15,
+     15
+    ],
+    "gym > pharmacy": [
+     13,
+     13
+    ],
+    "dry cleaner > pharmacy": [
+     10,
+     10
+    ],
+    "mall > pharmacy": [
+     10,
+     10
+    ],
+    "bakery > pharmacy": [
+     12,
+     12
+    ],
+    "pharmacy > vet": [
+     7,
+     7
+    ],
+    "dry cleaner > gym": [
+     19,
+     19
+    ],
+    "gym > mall": [
+     10,
+     10
+    ],
+    "bakery > gym": [
+     19,
+     19
+    ],
+    "gym > vet": [
+     10,
+     10
+    ],
+    "dry cleaner > mall": [
+     15,
+     15
+    ],
+    "bakery > dry cleaner": [
+     8,
+     8
+    ],
+    "dry cleaner > vet": [
+     13,
+     13
+    ],
+    "bakery > mall": [
+     15,
+     15
+    ],
+    "mall > vet": [
+     8,
+     8
+    ],
+    "bakery > vet": [
+     14,
+     14
+    ]
+   }
+  },
+  "question": "I leave home at 1:30 pm and have to do these in any order, then get back home:\n- pharmacy: 8 min\n- gym: 52 min\n- dry cleaner: 6 min, closes at 4:15 pm and I have to be finished by then\n- mall: 59 min\n- bakery: 8 min\n- vet: 27 min\nDriving times in minutes: home–pharmacy 13, gym–home 19, dry cleaner–home 13, home–mall 19, bakery–home 17, home–vet 15, gym–pharmacy 13, dry cleaner–pharmacy 10, mall–pharmacy 10, bakery–pharmacy 12, pharmacy–vet 7, dry cleaner–gym 19, gym–mall 10, bakery–gym 19, gym–vet 10, dry cleaner–mall 15, bakery–dry cleaner 8, dry cleaner–vet 13, bakery–mall 15, mall–vet 8, bakery–vet 14.\nCan I be home by 5:25 pm?"
+ },
+ {
+  "id": 22,
+  "about": "errands",
+  "sketch": {
+   "start": 840,
+   "by": 1110,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "dentist",
+     "name": "Dentist",
+     "part": "dentist",
+     "place": "dentist",
+     "minutes": [
+      52,
+      52
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "bakery",
+     "name": "Bakery",
+     "part": "bakery",
+     "place": "bakery",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "gym",
+     "name": "Gym",
+     "part": "gym",
+     "place": "gym",
+     "minutes": [
+      60,
+      60
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 1005
+    },
+    {
+     "id": "gas station",
+     "name": "Gas station",
+     "part": "gas station",
+     "place": "gas station",
+     "minutes": [
+      8,
+      8
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "post office",
+     "name": "Post office",
+     "part": "post office",
+     "place": "post office",
+     "minutes": [
+      24,
+      24
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "grocery store",
+     "name": "Grocery store",
+     "part": "grocery store",
+     "place": "grocery store",
+     "minutes": [
+      48,
+      48
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "dentist > home": [
+     8,
+     8
+    ],
+    "bakery > home": [
+     15,
+     15
+    ],
+    "gym > home": [
+     13,
+     13
+    ],
+    "gas station > home": [
+     20,
+     20
+    ],
+    "home > post office": [
+     14,
+     14
+    ],
+    "grocery store > home": [
+     9,
+     9
+    ],
+    "bakery > dentist": [
+     14,
+     14
+    ],
+    "dentist > gym": [
+     10,
+     10
+    ],
+    "dentist > gas station": [
+     17,
+     17
+    ],
+    "dentist > post office": [
+     13,
+     13
+    ],
+    "dentist > grocery store": [
+     5,
+     5
+    ],
+    "bakery > gym": [
+     14,
+     14
+    ],
+    "bakery > gas station": [
+     18,
+     18
+    ],
+    "bakery > post office": [
+     6,
+     6
+    ],
+    "bakery > grocery store": [
+     13,
+     13
+    ],
+    "gas station > gym": [
+     11,
+     11
+    ],
+    "gym > post office": [
+     12,
+     12
+    ],
+    "grocery store > gym": [
+     9,
+     9
+    ],
+    "gas station > post office": [
+     16,
+     16
+    ],
+    "gas station > grocery store": [
+     15,
+     15
+    ],
+    "grocery store > post office": [
+     12,
+     12
+    ]
+   }
+  },
+  "question": "I leave home at 2:00 pm and have to do these in any order, then get back home:\n- dentist: 52 min\n- bakery: 6 min\n- gym: 60 min, closes at 4:45 pm and I have to be finished by then\n- gas station: 8 min\n- post office: 24 min\n- grocery store: 48 min\nDriving times in minutes: dentist–home 8, bakery–home 15, gym–home 13, gas station–home 20, home–post office 14, grocery store–home 9, bakery–dentist 14, dentist–gym 10, dentist–gas station 17, dentist–post office 13, dentist–grocery store 5, bakery–gym 14, bakery–gas station 18, bakery–post office 6, bakery–grocery store 13, gas station–gym 11, gym–post office 12, grocery store–gym 9, gas station–post office 16, gas station–grocery store 15, grocery store–post office 12.\nCan I be home by 6:30 pm?"
+ },
+ {
+  "id": 23,
+  "about": "errands",
+  "sketch": {
+   "start": 720,
+   "by": 925,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "dentist",
+     "name": "Dentist",
+     "part": "dentist",
+     "place": "dentist",
+     "minutes": [
+      46,
+      46
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "dry cleaner",
+     "name": "Dry cleaner",
+     "part": "dry cleaner",
+     "place": "dry cleaner",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "gym",
+     "name": "Gym",
+     "part": "gym",
+     "place": "gym",
+     "minutes": [
+      59,
+      59
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "mall",
+     "name": "Mall",
+     "part": "mall",
+     "place": "mall",
+     "minutes": [
+      33,
+      33
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "fixed": 875
+    },
+    {
+     "id": "library",
+     "name": "Library",
+     "part": "library",
+     "place": "library",
+     "minutes": [
+      18,
+      18
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "dentist > home": [
+     17,
+     17
+    ],
+    "dry cleaner > home": [
+     9,
+     9
+    ],
+    "gym > home": [
+     12,
+     12
+    ],
+    "home > mall": [
+     19,
+     19
+    ],
+    "home > library": [
+     18,
+     18
+    ],
+    "dentist > dry cleaner": [
+     14,
+     14
+    ],
+    "dentist > gym": [
+     9,
+     9
+    ],
+    "dentist > mall": [
+     10,
+     10
+    ],
+    "dentist > library": [
+     11,
+     11
+    ],
+    "dry cleaner > gym": [
+     9,
+     9
+    ],
+    "dry cleaner > mall": [
+     14,
+     14
+    ],
+    "dry cleaner > library": [
+     13,
+     13
+    ],
+    "gym > mall": [
+     11,
+     11
+    ],
+    "gym > library": [
+     11,
+     11
+    ],
+    "library > mall": [
+     6,
+     6
+    ]
+   }
+  },
+  "question": "I leave home at noon and have to do these in any order, then get back home:\n- dentist: 46 min\n- dry cleaner: 10 min\n- gym: 59 min\n- mall: 33 min, has to begin at exactly 2:35 pm\n- library: 18 min\nDriving times in minutes: dentist–home 17, dry cleaner–home 9, gym–home 12, home–mall 19, home–library 18, dentist–dry cleaner 14, dentist–gym 9, dentist–mall 10, dentist–library 11, dry cleaner–gym 9, dry cleaner–mall 14, dry cleaner–library 13, gym–mall 11, gym–library 11, library–mall 6.\nCan I be home by 3:25 pm?"
+ },
+ {
+  "id": 24,
+  "about": "errands",
+  "sketch": {
+   "start": 720,
+   "by": 980,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "dentist",
+     "name": "Dentist",
+     "part": "dentist",
+     "place": "dentist",
+     "minutes": [
+      46,
+      46
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "post office",
+     "name": "Post office",
+     "part": "post office",
+     "place": "post office",
+     "minutes": [
+      23,
+      23
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pharmacy",
+     "name": "Pharmacy",
+     "part": "pharmacy",
+     "place": "pharmacy",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "grocery store",
+     "name": "Grocery store",
+     "part": "grocery store",
+     "place": "grocery store",
+     "minutes": [
+      49,
+      49
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "coffee shop",
+     "name": "Coffee shop",
+     "part": "coffee shop",
+     "place": "coffee shop",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 910
+    },
+    {
+     "id": "bakery",
+     "name": "Bakery",
+     "part": "bakery",
+     "place": "bakery",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "dentist > home": [
+     18,
+     18
+    ],
+    "home > post office": [
+     9,
+     9
+    ],
+    "home > pharmacy": [
+     13,
+     13
+    ],
+    "grocery store > home": [
+     17,
+     17
+    ],
+    "coffee shop > home": [
+     12,
+     12
+    ],
+    "bakery > home": [
+     24,
+     24
+    ],
+    "dentist > post office": [
+     13,
+     13
+    ],
+    "dentist > pharmacy": [
+     20,
+     20
+    ],
+    "dentist > grocery store": [
+     10,
+     10
+    ],
+    "coffee shop > dentist": [
+     20,
+     20
+    ],
+    "bakery > dentist": [
+     10,
+     10
+    ],
+    "pharmacy > post office": [
+     14,
+     14
+    ],
+    "grocery store > post office": [
+     13,
+     13
+    ],
+    "coffee shop > post office": [
+     13,
+     13
+    ],
+    "bakery > post office": [
+     19,
+     19
+    ],
+    "grocery store > pharmacy": [
+     16,
+     16
+    ],
+    "coffee shop > pharmacy": [
+     5,
+     5
+    ],
+    "bakery > pharmacy": [
+     27,
+     27
+    ],
+    "coffee shop > grocery store": [
+     16,
+     16
+    ],
+    "bakery > grocery store": [
+     15,
+     15
+    ],
+    "bakery > coffee shop": [
+     26,
+     26
+    ]
+   }
+  },
+  "question": "I leave home at noon and have to do these in any order, then get back home:\n- dentist: 46 min\n- post office: 23 min\n- pharmacy: 6 min\n- grocery store: 49 min\n- coffee shop: 7 min, closes at 3:10 pm and I have to be finished by then\n- bakery: 7 min\nDriving times in minutes: dentist–home 18, home–post office 9, home–pharmacy 13, grocery store–home 17, coffee shop–home 12, bakery–home 24, dentist–post office 13, dentist–pharmacy 20, dentist–grocery store 10, coffee shop–dentist 20, bakery–dentist 10, pharmacy–post office 14, grocery store–post office 13, coffee shop–post office 13, bakery–post office 19, grocery store–pharmacy 16, coffee shop–pharmacy 5, bakery–pharmacy 27, coffee shop–grocery store 16, bakery–grocery store 15, bakery–coffee shop 26.\nCan I be home by 4:20 pm?"
+ },
+ {
+  "id": 25,
+  "about": "errands",
+  "sketch": {
+   "start": 840,
+   "by": 1045,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "bakery",
+     "name": "Bakery",
+     "part": "bakery",
+     "place": "bakery",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "gas station",
+     "name": "Gas station",
+     "part": "gas station",
+     "place": "gas station",
+     "minutes": [
+      8,
+      8
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "dentist",
+     "name": "Dentist",
+     "part": "dentist",
+     "place": "dentist",
+     "minutes": [
+      50,
+      50
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pharmacy",
+     "name": "Pharmacy",
+     "part": "pharmacy",
+     "place": "pharmacy",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 970
+    },
+    {
+     "id": "gym",
+     "name": "Gym",
+     "part": "gym",
+     "place": "gym",
+     "minutes": [
+      74,
+      74
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "bakery > home": [
+     15,
+     15
+    ],
+    "gas station > home": [
+     25,
+     25
+    ],
+    "dentist > home": [
+     13,
+     13
+    ],
+    "home > pharmacy": [
+     8,
+     8
+    ],
+    "gym > home": [
+     17,
+     17
+    ],
+    "bakery > gas station": [
+     18,
+     18
+    ],
+    "bakery > dentist": [
+     7,
+     7
+    ],
+    "bakery > pharmacy": [
+     12,
+     12
+    ],
+    "bakery > gym": [
+     18,
+     18
+    ],
+    "dentist > gas station": [
+     17,
+     17
+    ],
+    "gas station > pharmacy": [
+     22,
+     22
+    ],
+    "gas station > gym": [
+     16,
+     16
+    ],
+    "dentist > pharmacy": [
+     10,
+     10
+    ],
+    "dentist > gym": [
+     15,
+     15
+    ],
+    "gym > pharmacy": [
+     17,
+     17
+    ]
+   }
+  },
+  "question": "I leave home at 2:00 pm and have to do these in any order, then get back home:\n- bakery: 9 min\n- gas station: 8 min\n- dentist: 50 min\n- pharmacy: 9 min, closes at 4:10 pm and I have to be finished by then\n- gym: 74 min\nDriving times in minutes: bakery–home 15, gas station–home 25, dentist–home 13, home–pharmacy 8, gym–home 17, bakery–gas station 18, bakery–dentist 7, bakery–pharmacy 12, bakery–gym 18, dentist–gas station 17, gas station–pharmacy 22, gas station–gym 16, dentist–pharmacy 10, dentist–gym 15, gym–pharmacy 17.\nCan I be home by 5:25 pm?"
+ },
+ {
+  "id": 26,
+  "about": "errands",
+  "sketch": {
+   "start": 780,
+   "by": 925,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "car wash",
+     "name": "Car wash",
+     "part": "car wash",
+     "place": "car wash",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "fixed": 855
+    },
+    {
+     "id": "gas station",
+     "name": "Gas station",
+     "part": "gas station",
+     "place": "gas station",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "mall",
+     "name": "Mall",
+     "part": "mall",
+     "place": "mall",
+     "minutes": [
+      31,
+      31
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "coffee shop",
+     "name": "Coffee shop",
+     "part": "coffee shop",
+     "place": "coffee shop",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "car wash > home": [
+     11,
+     11
+    ],
+    "gas station > home": [
+     12,
+     12
+    ],
+    "home > mall": [
+     14,
+     14
+    ],
+    "coffee shop > home": [
+     24,
+     24
+    ],
+    "car wash > gas station": [
+     8,
+     8
+    ],
+    "car wash > mall": [
+     9,
+     9
+    ],
+    "car wash > coffee shop": [
+     16,
+     16
+    ],
+    "gas station > mall": [
+     13,
+     13
+    ],
+    "coffee shop > gas station": [
+     17,
+     17
+    ],
+    "coffee shop > mall": [
+     16,
+     16
+    ]
+   }
+  },
+  "question": "I leave home at 1:00 pm and have to do these in any order, then get back home:\n- car wash: 17 min, has to begin at exactly 2:15 pm\n- gas station: 7 min\n- mall: 31 min\n- coffee shop: 9 min\nDriving times in minutes: car wash–home 11, gas station–home 12, home–mall 14, coffee shop–home 24, car wash–gas station 8, car wash–mall 9, car wash–coffee shop 16, gas station–mall 13, coffee shop–gas station 17, coffee shop–mall 16.\nCan I be home by 3:25 pm?"
+ },
+ {
+  "id": 27,
+  "about": "errands",
+  "sketch": {
+   "start": 750,
+   "by": 965,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "mall",
+     "name": "Mall",
+     "part": "mall",
+     "place": "mall",
+     "minutes": [
+      33,
+      33
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "gas station",
+     "name": "Gas station",
+     "part": "gas station",
+     "place": "gas station",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "dentist",
+     "name": "Dentist",
+     "part": "dentist",
+     "place": "dentist",
+     "minutes": [
+      40,
+      40
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "gym",
+     "name": "Gym",
+     "part": "gym",
+     "place": "gym",
+     "minutes": [
+      64,
+      64
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 855
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "home > mall": [
+     13,
+     13
+    ],
+    "gas station > home": [
+     21,
+     21
+    ],
+    "dentist > home": [
+     12,
+     12
+    ],
+    "gym > home": [
+     21,
+     21
+    ],
+    "gas station > mall": [
+     13,
+     13
+    ],
+    "dentist > mall": [
+     16,
+     16
+    ],
+    "gym > mall": [
+     13,
+     13
+    ],
+    "dentist > gas station": [
+     24,
+     24
+    ],
+    "gas station > gym": [
+     15,
+     15
+    ],
+    "dentist > gym": [
+     20,
+     20
+    ]
+   }
+  },
+  "question": "I leave home at 12:30 pm and have to do these in any order, then get back home:\n- mall: 33 min\n- gas station: 9 min\n- dentist: 40 min\n- gym: 64 min, closes at 2:15 pm and I have to be finished by then\nDriving times in minutes: home–mall 13, gas station–home 21, dentist–home 12, gym–home 21, gas station–mall 13, dentist–mall 16, gym–mall 13, dentist–gas station 24, gas station–gym 15, dentist–gym 20.\nCan I be home by 4:05 pm?"
+ },
+ {
+  "id": 28,
+  "about": "errands",
+  "sketch": {
+   "start": 780,
+   "by": 925,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "school",
+     "name": "School",
+     "part": "school",
+     "place": "school",
+     "minutes": [
+      8,
+      8
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "coffee shop",
+     "name": "Coffee shop",
+     "part": "coffee shop",
+     "place": "coffee shop",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "post office",
+     "name": "Post office",
+     "part": "post office",
+     "place": "post office",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "fixed": 840
+    },
+    {
+     "id": "haircut",
+     "name": "Haircut",
+     "part": "haircut",
+     "place": "haircut",
+     "minutes": [
+      45,
+      45
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "hardware store",
+     "name": "Hardware store",
+     "part": "hardware store",
+     "place": "hardware store",
+     "minutes": [
+      26,
+      26
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "home > school": [
+     6,
+     6
+    ],
+    "coffee shop > home": [
+     17,
+     17
+    ],
+    "home > post office": [
+     14,
+     14
+    ],
+    "haircut > home": [
+     10,
+     10
+    ],
+    "hardware store > home": [
+     14,
+     14
+    ],
+    "coffee shop > school": [
+     17,
+     17
+    ],
+    "post office > school": [
+     14,
+     14
+    ],
+    "haircut > school": [
+     9,
+     9
+    ],
+    "hardware store > school": [
+     14,
+     14
+    ],
+    "coffee shop > post office": [
+     12,
+     12
+    ],
+    "coffee shop > haircut": [
+     14,
+     14
+    ],
+    "coffee shop > hardware store": [
+     13,
+     13
+    ],
+    "haircut > post office": [
+     8,
+     8
+    ],
+    "hardware store > post office": [
+     5,
+     5
+    ],
+    "haircut > hardware store": [
+     8,
+     8
+    ]
+   }
+  },
+  "question": "I leave home at 1:00 pm and have to do these in any order, then get back home:\n- school: 8 min\n- coffee shop: 7 min\n- post office: 14 min, has to begin at exactly 2:00 pm\n- haircut: 45 min\n- hardware store: 26 min\nDriving times in minutes: home–school 6, coffee shop–home 17, home–post office 14, haircut–home 10, hardware store–home 14, coffee shop–school 17, post office–school 14, haircut–school 9, hardware store–school 14, coffee shop–post office 12, coffee shop–haircut 14, coffee shop–hardware store 13, haircut–post office 8, hardware store–post office 5, haircut–hardware store 8.\nCan I be home by 3:25 pm?"
+ },
+ {
+  "id": 29,
+  "about": "errands",
+  "sketch": {
+   "start": 840,
+   "by": 935,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "car wash",
+     "name": "Car wash",
+     "part": "car wash",
+     "place": "car wash",
+     "minutes": [
+      15,
+      15
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 905
+    },
+    {
+     "id": "coffee shop",
+     "name": "Coffee shop",
+     "part": "coffee shop",
+     "place": "coffee shop",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "bank",
+     "name": "Bank",
+     "part": "bank",
+     "place": "bank",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "gas station",
+     "name": "Gas station",
+     "part": "gas station",
+     "place": "gas station",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "car wash > home": [
+     11,
+     11
+    ],
+    "coffee shop > home": [
+     9,
+     9
+    ],
+    "bank > home": [
+     11,
+     11
+    ],
+    "gas station > home": [
+     18,
+     18
+    ],
+    "car wash > coffee shop": [
+     11,
+     11
+    ],
+    "bank > car wash": [
+     4,
+     4
+    ],
+    "car wash > gas station": [
+     18,
+     18
+    ],
+    "bank > coffee shop": [
+     11,
+     11
+    ],
+    "coffee shop > gas station": [
+     13,
+     13
+    ],
+    "bank > gas station": [
+     18,
+     18
+    ]
+   }
+  },
+  "question": "I leave home at 2:00 pm and have to do these in any order, then get back home:\n- car wash: 15 min, closes at 3:05 pm and I have to be finished by then\n- coffee shop: 14 min\n- bank: 16 min\n- gas station: 9 min\nDriving times in minutes: car wash–home 11, coffee shop–home 9, bank–home 11, gas station–home 18, car wash–coffee shop 11, bank–car wash 4, car wash–gas station 18, bank–coffee shop 11, coffee shop–gas station 13, bank–gas station 18.\nCan I be home by 3:35 pm?"
+ },
+ {
+  "id": 30,
+  "about": "errands",
+  "sketch": {
+   "start": 780,
+   "by": 985,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "car wash",
+     "name": "Car wash",
+     "part": "car wash",
+     "place": "car wash",
+     "minutes": [
+      17,
+      17
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "gym",
+     "name": "Gym",
+     "part": "gym",
+     "place": "gym",
+     "minutes": [
+      67,
+      67
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "grocery store",
+     "name": "Grocery store",
+     "part": "grocery store",
+     "place": "grocery store",
+     "minutes": [
+      31,
+      31
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 875
+    },
+    {
+     "id": "haircut",
+     "name": "Haircut",
+     "part": "haircut",
+     "place": "haircut",
+     "minutes": [
+      36,
+      36
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "car wash > home": [
+     7,
+     7
+    ],
+    "gym > home": [
+     13,
+     13
+    ],
+    "grocery store > home": [
+     8,
+     8
+    ],
+    "haircut > home": [
+     10,
+     10
+    ],
+    "car wash > gym": [
+     15,
+     15
+    ],
+    "car wash > grocery store": [
+     9,
+     9
+    ],
+    "car wash > haircut": [
+     11,
+     11
+    ],
+    "grocery store > gym": [
+     16,
+     16
+    ],
+    "gym > haircut": [
+     10,
+     10
+    ],
+    "grocery store > haircut": [
+     14,
+     14
+    ]
+   }
+  },
+  "question": "I leave home at 1:00 pm and have to do these in any order, then get back home:\n- car wash: 17 min\n- gym: 67 min\n- grocery store: 31 min, closes at 2:35 pm and I have to be finished by then\n- haircut: 36 min\nDriving times in minutes: car wash–home 7, gym–home 13, grocery store–home 8, haircut–home 10, car wash–gym 15, car wash–grocery store 9, car wash–haircut 11, grocery store–gym 16, gym–haircut 10, grocery store–haircut 14.\nCan I be home by 4:25 pm?"
+ },
+ {
+  "id": 31,
+  "about": "errands",
+  "sketch": {
+   "start": 780,
+   "by": 925,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "post office",
+     "name": "Post office",
+     "part": "post office",
+     "place": "post office",
+     "minutes": [
+      19,
+      19
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 830
+    },
+    {
+     "id": "coffee shop",
+     "name": "Coffee shop",
+     "part": "coffee shop",
+     "place": "coffee shop",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "mall",
+     "name": "Mall",
+     "part": "mall",
+     "place": "mall",
+     "minutes": [
+      44,
+      44
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "car wash",
+     "name": "Car wash",
+     "part": "car wash",
+     "place": "car wash",
+     "minutes": [
+      19,
+      19
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "home > post office": [
+     14,
+     14
+    ],
+    "coffee shop > home": [
+     12,
+     12
+    ],
+    "home > mall": [
+     13,
+     13
+    ],
+    "car wash > home": [
+     7,
+     7
+    ],
+    "coffee shop > post office": [
+     9,
+     9
+    ],
+    "mall > post office": [
+     12,
+     12
+    ],
+    "car wash > post office": [
+     17,
+     17
+    ],
+    "coffee shop > mall": [
+     15,
+     15
+    ],
+    "car wash > coffee shop": [
+     14,
+     14
+    ],
+    "car wash > mall": [
+     16,
+     16
+    ]
+   }
+  },
+  "question": "I leave home at 1:00 pm and have to do these in any order, then get back home:\n- post office: 19 min, closes at 1:50 pm and I have to be finished by then\n- coffee shop: 14 min\n- mall: 44 min\n- car wash: 19 min\nDriving times in minutes: home–post office 14, coffee shop–home 12, home–mall 13, car wash–home 7, coffee shop–post office 9, mall–post office 12, car wash–post office 17, coffee shop–mall 15, car wash–coffee shop 14, car wash–mall 16.\nCan I be home by 3:25 pm?"
+ },
+ {
+  "id": 32,
+  "about": "errands",
+  "sketch": {
+   "start": 810,
+   "by": 1040,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "grocery store",
+     "name": "Grocery store",
+     "part": "grocery store",
+     "place": "grocery store",
+     "minutes": [
+      44,
+      44
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pharmacy",
+     "name": "Pharmacy",
+     "part": "pharmacy",
+     "place": "pharmacy",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "bakery",
+     "name": "Bakery",
+     "part": "bakery",
+     "place": "bakery",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 915
+    },
+    {
+     "id": "gym",
+     "name": "Gym",
+     "part": "gym",
+     "place": "gym",
+     "minutes": [
+      53,
+      53
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "bank",
+     "name": "Bank",
+     "part": "bank",
+     "place": "bank",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "school",
+     "name": "School",
+     "part": "school",
+     "place": "school",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "grocery store > home": [
+     16,
+     16
+    ],
+    "home > pharmacy": [
+     16,
+     16
+    ],
+    "bakery > home": [
+     19,
+     19
+    ],
+    "gym > home": [
+     14,
+     14
+    ],
+    "bank > home": [
+     11,
+     11
+    ],
+    "home > school": [
+     18,
+     18
+    ],
+    "grocery store > pharmacy": [
+     14,
+     14
+    ],
+    "bakery > grocery store": [
+     8,
+     8
+    ],
+    "grocery store > gym": [
+     16,
+     16
+    ],
+    "bank > grocery store": [
+     17,
+     17
+    ],
+    "grocery store > school": [
+     17,
+     17
+    ],
+    "bakery > pharmacy": [
+     14,
+     14
+    ],
+    "gym > pharmacy": [
+     8,
+     8
+    ],
+    "bank > pharmacy": [
+     21,
+     21
+    ],
+    "pharmacy > school": [
+     8,
+     8
+    ],
+    "bakery > gym": [
+     17,
+     17
+    ],
+    "bakery > bank": [
+     21,
+     21
+    ],
+    "bakery > school": [
+     17,
+     17
+    ],
+    "bank > gym": [
+     20,
+     20
+    ],
+    "gym > school": [
+     8,
+     8
+    ],
+    "bank > school": [
+     23,
+     23
+    ]
+   }
+  },
+  "question": "I leave home at 1:30 pm and have to do these in any order, then get back home:\n- grocery store: 44 min\n- pharmacy: 12 min\n- bakery: 9 min, closes at 3:15 pm and I have to be finished by then\n- gym: 53 min\n- bank: 16 min\n- school: 9 min\nDriving times in minutes: grocery store–home 16, home–pharmacy 16, bakery–home 19, gym–home 14, bank–home 11, home–school 18, grocery store–pharmacy 14, bakery–grocery store 8, grocery store–gym 16, bank–grocery store 17, grocery store–school 17, bakery–pharmacy 14, gym–pharmacy 8, bank–pharmacy 21, pharmacy–school 8, bakery–gym 17, bakery–bank 21, bakery–school 17, bank–gym 20, gym–school 8, bank–school 23.\nCan I be home by 5:20 pm?"
+ },
+ {
+  "id": 33,
+  "about": "errands",
+  "sketch": {
+   "start": 750,
+   "by": 930,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "school",
+     "name": "School",
+     "part": "school",
+     "place": "school",
+     "minutes": [
+      9,
+      9
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "vet",
+     "name": "Vet",
+     "part": "vet",
+     "place": "vet",
+     "minutes": [
+      28,
+      28
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "hardware store",
+     "name": "Hardware store",
+     "part": "hardware store",
+     "place": "hardware store",
+     "minutes": [
+      28,
+      28
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 875
+    },
+    {
+     "id": "post office",
+     "name": "Post office",
+     "part": "post office",
+     "place": "post office",
+     "minutes": [
+      23,
+      23
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "grocery store",
+     "name": "Grocery store",
+     "part": "grocery store",
+     "place": "grocery store",
+     "minutes": [
+      50,
+      50
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pharmacy",
+     "name": "Pharmacy",
+     "part": "pharmacy",
+     "place": "pharmacy",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "home > school": [
+     9,
+     9
+    ],
+    "home > vet": [
+     9,
+     9
+    ],
+    "hardware store > home": [
+     8,
+     8
+    ],
+    "home > post office": [
+     17,
+     17
+    ],
+    "grocery store > home": [
+     10,
+     10
+    ],
+    "home > pharmacy": [
+     10,
+     10
+    ],
+    "school > vet": [
+     11,
+     11
+    ],
+    "hardware store > school": [
+     10,
+     10
+    ],
+    "post office > school": [
+     17,
+     17
+    ],
+    "grocery store > school": [
+     14,
+     14
+    ],
+    "pharmacy > school": [
+     14,
+     14
+    ],
+    "hardware store > vet": [
+     6,
+     6
+    ],
+    "post office > vet": [
+     13,
+     13
+    ],
+    "grocery store > vet": [
+     7,
+     7
+    ],
+    "pharmacy > vet": [
+     8,
+     8
+    ],
+    "hardware store > post office": [
+     14,
+     14
+    ],
+    "grocery store > hardware store": [
+     8,
+     8
+    ],
+    "hardware store > pharmacy": [
+     9,
+     9
+    ],
+    "grocery store > post office": [
+     14,
+     14
+    ],
+    "pharmacy > post office": [
+     14,
+     14
+    ],
+    "grocery store > pharmacy": [
+     5,
+     5
+    ]
+   }
+  },
+  "question": "I leave home at 12:30 pm and have to do these in any order, then get back home:\n- school: 9 min\n- vet: 28 min\n- hardware store: 28 min, closes at 2:35 pm and I have to be finished by then\n- post office: 23 min\n- grocery store: 50 min\n- pharmacy: 6 min\nDriving times in minutes: home–school 9, home–vet 9, hardware store–home 8, home–post office 17, grocery store–home 10, home–pharmacy 10, school–vet 11, hardware store–school 10, post office–school 17, grocery store–school 14, pharmacy–school 14, hardware store–vet 6, post office–vet 13, grocery store–vet 7, pharmacy–vet 8, hardware store–post office 14, grocery store–hardware store 8, hardware store–pharmacy 9, grocery store–post office 14, pharmacy–post office 14, grocery store–pharmacy 5.\nCan I be home by 3:30 pm?"
+ },
+ {
+  "id": 34,
+  "about": "errands",
+  "sketch": {
+   "start": 840,
+   "by": 1000,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "car wash",
+     "name": "Car wash",
+     "part": "car wash",
+     "place": "car wash",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "library",
+     "name": "Library",
+     "part": "library",
+     "place": "library",
+     "minutes": [
+      12,
+      12
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pharmacy",
+     "name": "Pharmacy",
+     "part": "pharmacy",
+     "place": "pharmacy",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "fixed": 925
+    },
+    {
+     "id": "gym",
+     "name": "Gym",
+     "part": "gym",
+     "place": "gym",
+     "minutes": [
+      70,
+      70
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "car wash > home": [
+     15,
+     15
+    ],
+    "home > library": [
+     12,
+     12
+    ],
+    "home > pharmacy": [
+     14,
+     14
+    ],
+    "gym > home": [
+     15,
+     15
+    ],
+    "car wash > library": [
+     7,
+     7
+    ],
+    "car wash > pharmacy": [
+     5,
+     5
+    ],
+    "car wash > gym": [
+     15,
+     15
+    ],
+    "library > pharmacy": [
+     6,
+     6
+    ],
+    "gym > library": [
+     15,
+     15
+    ],
+    "gym > pharmacy": [
+     15,
+     15
+    ]
+   }
+  },
+  "question": "I leave home at 2:00 pm and have to do these in any order, then get back home:\n- car wash: 14 min\n- library: 12 min\n- pharmacy: 10 min, has to begin at exactly 3:25 pm\n- gym: 70 min\nDriving times in minutes: car wash–home 15, home–library 12, home–pharmacy 14, gym–home 15, car wash–library 7, car wash–pharmacy 5, car wash–gym 15, library–pharmacy 6, gym–library 15, gym–pharmacy 15.\nCan I be home by 4:40 pm?"
+ },
+ {
+  "id": 35,
+  "about": "errands",
+  "sketch": {
+   "start": 780,
+   "by": 980,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "coffee shop",
+     "name": "Coffee shop",
+     "part": "coffee shop",
+     "place": "coffee shop",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "fixed": 905
+    },
+    {
+     "id": "dentist",
+     "name": "Dentist",
+     "part": "dentist",
+     "place": "dentist",
+     "minutes": [
+      43,
+      43
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pharmacy",
+     "name": "Pharmacy",
+     "part": "pharmacy",
+     "place": "pharmacy",
+     "minutes": [
+      8,
+      8
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "bakery",
+     "name": "Bakery",
+     "part": "bakery",
+     "place": "bakery",
+     "minutes": [
+      8,
+      8
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "hardware store",
+     "name": "Hardware store",
+     "part": "hardware store",
+     "place": "hardware store",
+     "minutes": [
+      20,
+      20
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "dry cleaner",
+     "name": "Dry cleaner",
+     "part": "dry cleaner",
+     "place": "dry cleaner",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "coffee shop > home": [
+     18,
+     18
+    ],
+    "dentist > home": [
+     18,
+     18
+    ],
+    "home > pharmacy": [
+     18,
+     18
+    ],
+    "bakery > home": [
+     21,
+     21
+    ],
+    "hardware store > home": [
+     18,
+     18
+    ],
+    "dry cleaner > home": [
+     17,
+     17
+    ],
+    "coffee shop > dentist": [
+     9,
+     9
+    ],
+    "coffee shop > pharmacy": [
+     8,
+     8
+    ],
+    "bakery > coffee shop": [
+     15,
+     15
+    ],
+    "coffee shop > hardware store": [
+     9,
+     9
+    ],
+    "coffee shop > dry cleaner": [
+     14,
+     14
+    ],
+    "dentist > pharmacy": [
+     13,
+     13
+    ],
+    "bakery > dentist": [
+     10,
+     10
+    ],
+    "dentist > hardware store": [
+     14,
+     14
+    ],
+    "dentist > dry cleaner": [
+     9,
+     9
+    ],
+    "bakery > pharmacy": [
+     19,
+     19
+    ],
+    "hardware store > pharmacy": [
+     6,
+     6
+    ],
+    "dry cleaner > pharmacy": [
+     17,
+     17
+    ],
+    "bakery > hardware store": [
+     20,
+     20
+    ],
+    "bakery > dry cleaner": [
+     8,
+     8
+    ],
+    "dry cleaner > hardware store": [
+     18,
+     18
+    ]
+   }
+  },
+  "question": "I leave home at 1:00 pm and have to do these in any order, then get back home:\n- coffee shop: 6 min, has to begin at exactly 3:05 pm\n- dentist: 43 min\n- pharmacy: 8 min\n- bakery: 8 min\n- hardware store: 20 min\n- dry cleaner: 6 min\nDriving times in minutes: coffee shop–home 18, dentist–home 18, home–pharmacy 18, bakery–home 21, hardware store–home 18, dry cleaner–home 17, coffee shop–dentist 9, coffee shop–pharmacy 8, bakery–coffee shop 15, coffee shop–hardware store 9, coffee shop–dry cleaner 14, dentist–pharmacy 13, bakery–dentist 10, dentist–hardware store 14, dentist–dry cleaner 9, bakery–pharmacy 19, hardware store–pharmacy 6, dry cleaner–pharmacy 17, bakery–hardware store 20, bakery–dry cleaner 8, dry cleaner–hardware store 18.\nCan I be home by 4:20 pm?"
+ },
+ {
+  "id": 36,
+  "about": "errands",
+  "sketch": {
+   "start": 840,
+   "by": 940,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "gas station",
+     "name": "Gas station",
+     "part": "gas station",
+     "place": "gas station",
+     "minutes": [
+      8,
+      8
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 920
+    },
+    {
+     "id": "post office",
+     "name": "Post office",
+     "part": "post office",
+     "place": "post office",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "school",
+     "name": "School",
+     "part": "school",
+     "place": "school",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "library",
+     "name": "Library",
+     "part": "library",
+     "place": "library",
+     "minutes": [
+      10,
+      10
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "gas station > home": [
+     10,
+     10
+    ],
+    "home > post office": [
+     18,
+     18
+    ],
+    "home > school": [
+     13,
+     13
+    ],
+    "home > library": [
+     11,
+     11
+    ],
+    "gas station > post office": [
+     17,
+     17
+    ],
+    "gas station > school": [
+     9,
+     9
+    ],
+    "gas station > library": [
+     15,
+     15
+    ],
+    "post office > school": [
+     12,
+     12
+    ],
+    "library > post office": [
+     15,
+     15
+    ],
+    "library > school": [
+     15,
+     15
+    ]
+   }
+  },
+  "question": "I leave home at 2:00 pm and have to do these in any order, then get back home:\n- gas station: 8 min, closes at 3:20 pm and I have to be finished by then\n- post office: 11 min\n- school: 6 min\n- library: 10 min\nDriving times in minutes: gas station–home 10, home–post office 18, home–school 13, home–library 11, gas station–post office 17, gas station–school 9, gas station–library 15, post office–school 12, library–post office 15, library–school 15.\nCan I be home by 3:40 pm?"
+ },
+ {
+  "id": 37,
+  "about": "errands",
+  "sketch": {
+   "start": 840,
+   "by": 1025,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "bank",
+     "name": "Bank",
+     "part": "bank",
+     "place": "bank",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "haircut",
+     "name": "Haircut",
+     "part": "haircut",
+     "place": "haircut",
+     "minutes": [
+      47,
+      47
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "bakery",
+     "name": "Bakery",
+     "part": "bakery",
+     "place": "bakery",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "car wash",
+     "name": "Car wash",
+     "part": "car wash",
+     "place": "car wash",
+     "minutes": [
+      13,
+      13
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 965
+    },
+    {
+     "id": "pharmacy",
+     "name": "Pharmacy",
+     "part": "pharmacy",
+     "place": "pharmacy",
+     "minutes": [
+      11,
+      11
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "bank > home": [
+     18,
+     18
+    ],
+    "haircut > home": [
+     16,
+     16
+    ],
+    "bakery > home": [
+     10,
+     10
+    ],
+    "car wash > home": [
+     18,
+     18
+    ],
+    "home > pharmacy": [
+     11,
+     11
+    ],
+    "bank > haircut": [
+     13,
+     13
+    ],
+    "bakery > bank": [
+     13,
+     13
+    ],
+    "bank > car wash": [
+     5,
+     5
+    ],
+    "bank > pharmacy": [
+     16,
+     16
+    ],
+    "bakery > haircut": [
+     16,
+     16
+    ],
+    "car wash > haircut": [
+     14,
+     14
+    ],
+    "haircut > pharmacy": [
+     9,
+     9
+    ],
+    "bakery > car wash": [
+     13,
+     13
+    ],
+    "bakery > pharmacy": [
+     14,
+     14
+    ],
+    "car wash > pharmacy": [
+     16,
+     16
+    ]
+   }
+  },
+  "question": "I leave home at 2:00 pm and have to do these in any order, then get back home:\n- bank: 14 min\n- haircut: 47 min\n- bakery: 7 min\n- car wash: 13 min, closes at 4:05 pm and I have to be finished by then\n- pharmacy: 11 min\nDriving times in minutes: bank–home 18, haircut–home 16, bakery–home 10, car wash–home 18, home–pharmacy 11, bank–haircut 13, bakery–bank 13, bank–car wash 5, bank–pharmacy 16, bakery–haircut 16, car wash–haircut 14, haircut–pharmacy 9, bakery–car wash 13, bakery–pharmacy 14, car wash–pharmacy 16.\nCan I be home by 5:05 pm?"
+ },
+ {
+  "id": 38,
+  "about": "errands",
+  "sketch": {
+   "start": 810,
+   "by": 980,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "gas station",
+     "name": "Gas station",
+     "part": "gas station",
+     "place": "gas station",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "closes": 935
+    },
+    {
+     "id": "car wash",
+     "name": "Car wash",
+     "part": "car wash",
+     "place": "car wash",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "hardware store",
+     "name": "Hardware store",
+     "part": "hardware store",
+     "place": "hardware store",
+     "minutes": [
+      26,
+      26
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "dry cleaner",
+     "name": "Dry cleaner",
+     "part": "dry cleaner",
+     "place": "dry cleaner",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "haircut",
+     "name": "Haircut",
+     "part": "haircut",
+     "place": "haircut",
+     "minutes": [
+      43,
+      43
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "gas station > home": [
+     18,
+     18
+    ],
+    "car wash > home": [
+     11,
+     11
+    ],
+    "hardware store > home": [
+     20,
+     20
+    ],
+    "dry cleaner > home": [
+     16,
+     16
+    ],
+    "haircut > home": [
+     19,
+     19
+    ],
+    "car wash > gas station": [
+     14,
+     14
+    ],
+    "gas station > hardware store": [
+     20,
+     20
+    ],
+    "dry cleaner > gas station": [
+     11,
+     11
+    ],
+    "gas station > haircut": [
+     22,
+     22
+    ],
+    "car wash > hardware store": [
+     14,
+     14
+    ],
+    "car wash > dry cleaner": [
+     9,
+     9
+    ],
+    "car wash > haircut": [
+     14,
+     14
+    ],
+    "dry cleaner > hardware store": [
+     13,
+     13
+    ],
+    "haircut > hardware store": [
+     7,
+     7
+    ],
+    "dry cleaner > haircut": [
+     15,
+     15
+    ]
+   }
+  },
+  "question": "I leave home at 1:30 pm and have to do these in any order, then get back home:\n- gas station: 7 min, closes at 3:35 pm and I have to be finished by then\n- car wash: 14 min\n- hardware store: 26 min\n- dry cleaner: 6 min\n- haircut: 43 min\nDriving times in minutes: gas station–home 18, car wash–home 11, hardware store–home 20, dry cleaner–home 16, haircut–home 19, car wash–gas station 14, gas station–hardware store 20, dry cleaner–gas station 11, gas station–haircut 22, car wash–hardware store 14, car wash–dry cleaner 9, car wash–haircut 14, dry cleaner–hardware store 13, haircut–hardware store 7, dry cleaner–haircut 15.\nCan I be home by 4:20 pm?"
+ },
+ {
+  "id": 39,
+  "about": "errands",
+  "sketch": {
+   "start": 750,
+   "by": 925,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "hardware store",
+     "name": "Hardware store",
+     "part": "hardware store",
+     "place": "hardware store",
+     "minutes": [
+      18,
+      18
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "fixed": 825
+    },
+    {
+     "id": "mall",
+     "name": "Mall",
+     "part": "mall",
+     "place": "mall",
+     "minutes": [
+      44,
+      44
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "dry cleaner",
+     "name": "Dry cleaner",
+     "part": "dry cleaner",
+     "place": "dry cleaner",
+     "minutes": [
+      7,
+      7
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "dentist",
+     "name": "Dentist",
+     "part": "dentist",
+     "place": "dentist",
+     "minutes": [
+      49,
+      49
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "hardware store > home": [
+     19,
+     19
+    ],
+    "home > mall": [
+     11,
+     11
+    ],
+    "dry cleaner > home": [
+     15,
+     15
+    ],
+    "dentist > home": [
+     15,
+     15
+    ],
+    "hardware store > mall": [
+     17,
+     17
+    ],
+    "dry cleaner > hardware store": [
+     19,
+     19
+    ],
+    "dentist > hardware store": [
+     11,
+     11
+    ],
+    "dry cleaner > mall": [
+     8,
+     8
+    ],
+    "dentist > mall": [
+     16,
+     16
+    ],
+    "dentist > dry cleaner": [
+     20,
+     20
+    ]
+   }
+  },
+  "question": "I leave home at 12:30 pm and have to do these in any order, then get back home:\n- hardware store: 18 min, has to begin at exactly 1:45 pm\n- mall: 44 min\n- dry cleaner: 7 min\n- dentist: 49 min\nDriving times in minutes: hardware store–home 19, home–mall 11, dry cleaner–home 15, dentist–home 15, hardware store–mall 17, dry cleaner–hardware store 19, dentist–hardware store 11, dry cleaner–mall 8, dentist–mall 16, dentist–dry cleaner 20.\nCan I be home by 3:25 pm?"
+ },
+ {
+  "id": 40,
+  "about": "errands",
+  "sketch": {
+   "start": 810,
+   "by": 1045,
+   "room": {
+    "you": 1
+   },
+   "limits": [],
+   "tasks": [
+    {
+     "id": "gas station",
+     "name": "Gas station",
+     "part": "gas station",
+     "place": "gas station",
+     "minutes": [
+      6,
+      6
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "vet",
+     "name": "Vet",
+     "part": "vet",
+     "place": "vet",
+     "minutes": [
+      45,
+      45
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "dentist",
+     "name": "Dentist",
+     "part": "dentist",
+     "place": "dentist",
+     "minutes": [
+      60,
+      60
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "post office",
+     "name": "Post office",
+     "part": "post office",
+     "place": "post office",
+     "minutes": [
+      25,
+      25
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": [],
+     "fixed": 965
+    },
+    {
+     "id": "bank",
+     "name": "Bank",
+     "part": "bank",
+     "place": "bank",
+     "minutes": [
+      16,
+      16
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    },
+    {
+     "id": "pharmacy",
+     "name": "Pharmacy",
+     "part": "pharmacy",
+     "place": "pharmacy",
+     "minutes": [
+      14,
+      14
+     ],
+     "uses": [
+      "you"
+     ],
+     "after": []
+    }
+   ],
+   "from": "home",
+   "to": "home",
+   "between": [
+    10,
+    10
+   ],
+   "roads": {
+    "gas station > home": [
+     16,
+     16
+    ],
+    "home > vet": [
+     16,
+     16
+    ],
+    "dentist > home": [
+     12,
+     12
+    ],
+    "home > post office": [
+     18,
+     18
+    ],
+    "bank > home": [
+     8,
+     8
+    ],
+    "home > pharmacy": [
+     14,
+     14
+    ],
+    "gas station > vet": [
+     15,
+     15
+    ],
+    "dentist > gas station": [
+     9,
+     9
+    ],
+    "gas station > post office": [
+     7,
+     7
+    ],
+    "bank > gas station": [
+     17,
+     17
+    ],
+    "gas station > pharmacy": [
+     5,
+     5
+    ],
+    "dentist > vet": [
+     17,
+     17
+    ],
+    "post office > vet": [
+     18,
+     18
+    ],
+    "bank > vet": [
+     20,
+     20
+    ],
+    "pharmacy > vet": [
+     15,
+     15
+    ],
+    "dentist > post office": [
+     11,
+     11
+    ],
+    "bank > dentist": [
+     12,
+     12
+    ],
+    "dentist > pharmacy": [
+     8,
+     8
+    ],
+    "bank > post office": [
+     19,
+     19
+    ],
+    "pharmacy > post office": [
+     8,
+     8
+    ],
+    "bank > pharmacy": [
+     16,
+     16
+    ]
+   }
+  },
+  "question": "I leave home at 1:30 pm and have to do these in any order, then get back home:\n- gas station: 6 min\n- vet: 45 min\n- dentist: 60 min\n- post office: 25 min, has to begin at exactly 4:05 pm\n- bank: 16 min\n- pharmacy: 14 min\nDriving times in minutes: gas station–home 16, home–vet 16, dentist–home 12, home–post office 18, bank–home 8, home–pharmacy 14, gas station–vet 15, dentist–gas station 9, gas station–post office 7, bank–gas station 17, gas station–pharmacy 5, dentist–vet 17, post office–vet 18, bank–vet 20, pharmacy–vet 15, dentist–post office 11, bank–dentist 12, dentist–pharmacy 8, bank–post office 19, pharmacy–post office 8, bank–pharmacy 16.\nCan I be home by 5:25 pm?"
+ }
+]

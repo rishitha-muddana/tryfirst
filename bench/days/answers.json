@@ -1,0 +1,11 @@
+{
+ "model": "Opus 5.6",
+ "date": "2026-12-23",
+ "how": "All 40 answered in one sitting by mental arithmetic, with no code or calculator, before any case was scored.",
+ "answers": {
+  "1": "yes", "2": "yes", "3": "yes", "4": "yes", "5": "yes", "6": "yes", "7": "no", "8": "no", "9": "yes", "10": "yes",
+  "11": "yes", "12": "yes", "13": "yes", "14": "yes", "15": "yes", "16": "yes", "17": "no", "18": "yes", "19": "yes", "20": "no",
+  "21": "no", "22": "yes", "23": "no", "24": "yes", "25": "no", "26": "yes", "27": "no", "28": "no", "29": "no", "30": "yes",
+  "31": "no", "32": "yes", "33": "no", "34": "no", "35": "yes", "36": "yes", "37": "yes", "38": "no", "39": "no", "40": "no"
+ }
+}

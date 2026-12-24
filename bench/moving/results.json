@@ -1,0 +1,1187 @@
+{
+ "summary": {
+  "cases": 60,
+  "model": "Opus 5.6",
+  "date": "2026-12-23",
+  "how": "All 60 answered in one sitting by estimating volumes, with no code or calculator, before any case was scored.",
+  "all": {
+   "moves": 60,
+   "agree": 53,
+   "tooFew": 7,
+   "tooMany": 0
+  },
+  "byFullness": {
+   "under half full": {
+    "moves": 13,
+    "agree": 13,
+    "tooFew": 0,
+    "tooMany": 0
+   },
+   "half to completely full": {
+    "moves": 41,
+    "agree": 34,
+    "tooFew": 7,
+    "tooMany": 0
+   },
+   "more than it can hold": {
+    "moves": 6,
+    "agree": 6,
+    "tooFew": 0,
+    "tooMany": 0
+   }
+  },
+  "proven": 47,
+  "provenRight": 46,
+  "provenWrong": 1,
+  "loadingsBuilt": 257091,
+  "advice": {
+   "biggest first": 43,
+   "longest first": 42,
+   "heaviest first": 39,
+   "widest base first": 41,
+   "tallest first": 32
+  }
+ },
+ "rows": [
+  {
+   "id": 1,
+   "vehicle": "van",
+   "pieces": 68,
+   "full": 1.25,
+   "first": 2,
+   "found": 2,
+   "atLeast": 2,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 2,
+   "vehicle": "van",
+   "pieces": 30,
+   "full": 0.95,
+   "first": 2,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, same",
+   "tried": 3000,
+   "advice": {
+    "biggest first": 3,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 3
+   }
+  },
+  {
+   "id": 3,
+   "vehicle": "truck10",
+   "pieces": 22,
+   "full": 0.6,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 21,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 4,
+   "vehicle": "van",
+   "pieces": 19,
+   "full": 0.72,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 273,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 5,
+   "vehicle": "van",
+   "pieces": 9,
+   "full": 0.59,
+   "first": 1,
+   "found": 2,
+   "atLeast": 2,
+   "proven": true,
+   "verdict": "too few",
+   "tried": 1,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 6,
+   "vehicle": "van",
+   "pieces": 11,
+   "full": 0.79,
+   "first": 1,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, fewer",
+   "tried": 33000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 3
+   }
+  },
+  {
+   "id": 7,
+   "vehicle": "van",
+   "pieces": 13,
+   "full": 0.52,
+   "first": 1,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, fewer",
+   "tried": 33000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 8,
+   "vehicle": "truck15",
+   "pieces": 73,
+   "full": 0.4,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 9,
+   "vehicle": "van",
+   "pieces": 68,
+   "full": 0.94,
+   "first": 2,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, same",
+   "tried": 3000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 10,
+   "vehicle": "truck10",
+   "pieces": 67,
+   "full": 0.63,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 11,
+   "vehicle": "truck10",
+   "pieces": 39,
+   "full": 0.67,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 1,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 12,
+   "vehicle": "truck15",
+   "pieces": 71,
+   "full": 0.63,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 5,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 13,
+   "vehicle": "truck10",
+   "pieces": 20,
+   "full": 0.51,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 14,
+   "vehicle": "truck15",
+   "pieces": 64,
+   "full": 0.33,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 15,
+   "vehicle": "truck10",
+   "pieces": 69,
+   "full": 0.65,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 47,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 16,
+   "vehicle": "van",
+   "pieces": 9,
+   "full": 0.58,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 11,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 17,
+   "vehicle": "truck10",
+   "pieces": 18,
+   "full": 0.51,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 2,
+    "widest base first": 1,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 18,
+   "vehicle": "van",
+   "pieces": 15,
+   "full": 0.64,
+   "first": 1,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, fewer",
+   "tried": 33000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 19,
+   "vehicle": "truck15",
+   "pieces": 72,
+   "full": 0.39,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 20,
+   "vehicle": "van",
+   "pieces": 23,
+   "full": 0.67,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 171,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 21,
+   "vehicle": "van",
+   "pieces": 18,
+   "full": 0.92,
+   "first": 2,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, same",
+   "tried": 3000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 22,
+   "vehicle": "van",
+   "pieces": 22,
+   "full": 0.55,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 2,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 23,
+   "vehicle": "truck10",
+   "pieces": 70,
+   "full": 0.93,
+   "first": 2,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, same",
+   "tried": 3000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 24,
+   "vehicle": "truck10",
+   "pieces": 69,
+   "full": 0.62,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 29,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 25,
+   "vehicle": "truck10",
+   "pieces": 75,
+   "full": 0.77,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 3168,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 26,
+   "vehicle": "truck10",
+   "pieces": 20,
+   "full": 0.48,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 27,
+   "vehicle": "truck10",
+   "pieces": 70,
+   "full": 0.52,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 2,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 28,
+   "vehicle": "truck15",
+   "pieces": 76,
+   "full": 0.41,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 29,
+   "vehicle": "van",
+   "pieces": 58,
+   "full": 0.89,
+   "first": 2,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, same",
+   "tried": 3000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 30,
+   "vehicle": "truck10",
+   "pieces": 65,
+   "full": 1.01,
+   "first": 2,
+   "found": 2,
+   "atLeast": 2,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 3
+   }
+  },
+  {
+   "id": 31,
+   "vehicle": "truck15",
+   "pieces": 74,
+   "full": 0.61,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 2,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 1,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 32,
+   "vehicle": "truck15",
+   "pieces": 73,
+   "full": 0.61,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 5,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 33,
+   "vehicle": "truck10",
+   "pieces": 21,
+   "full": 0.76,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 2698,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 34,
+   "vehicle": "van",
+   "pieces": 16,
+   "full": 0.79,
+   "first": 1,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, fewer",
+   "tried": 33000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 3
+   }
+  },
+  {
+   "id": 35,
+   "vehicle": "truck15",
+   "pieces": 72,
+   "full": 0.61,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 36,
+   "vehicle": "van",
+   "pieces": 13,
+   "full": 0.58,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 37,
+   "vehicle": "truck15",
+   "pieces": 67,
+   "full": 0.54,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 38,
+   "vehicle": "van",
+   "pieces": 18,
+   "full": 0.87,
+   "first": 2,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, same",
+   "tried": 3000,
+   "advice": {
+    "biggest first": 3,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 3
+   }
+  },
+  {
+   "id": 39,
+   "vehicle": "truck15",
+   "pieces": 72,
+   "full": 0.31,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 40,
+   "vehicle": "truck15",
+   "pieces": 73,
+   "full": 0.44,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 41,
+   "vehicle": "truck10",
+   "pieces": 41,
+   "full": 1.04,
+   "first": 2,
+   "found": 2,
+   "atLeast": 2,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 42,
+   "vehicle": "van",
+   "pieces": 37,
+   "full": 0.95,
+   "first": 2,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, same",
+   "tried": 3000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 43,
+   "vehicle": "truck10",
+   "pieces": 26,
+   "full": 0.53,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 44,
+   "vehicle": "truck15",
+   "pieces": 73,
+   "full": 0.43,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 45,
+   "vehicle": "van",
+   "pieces": 12,
+   "full": 0.94,
+   "first": 2,
+   "found": 2,
+   "atLeast": 2,
+   "proven": true,
+   "verdict": "right",
+   "tried": 5,
+   "advice": {
+    "biggest first": 3,
+    "longest first": 3,
+    "heaviest first": 3,
+    "widest base first": 3,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 46,
+   "vehicle": "van",
+   "pieces": 36,
+   "full": 1.04,
+   "first": 2,
+   "found": 2,
+   "atLeast": 2,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 47,
+   "vehicle": "truck10",
+   "pieces": 68,
+   "full": 0.48,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 48,
+   "vehicle": "truck10",
+   "pieces": 58,
+   "full": 1.2,
+   "first": 2,
+   "found": 2,
+   "atLeast": 2,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 3,
+    "widest base first": 3,
+    "tallest first": 3
+   }
+  },
+  {
+   "id": 49,
+   "vehicle": "truck15",
+   "pieces": 68,
+   "full": 0.28,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 50,
+   "vehicle": "van",
+   "pieces": 14,
+   "full": 0.53,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1967,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 3
+   }
+  },
+  {
+   "id": 51,
+   "vehicle": "truck15",
+   "pieces": 67,
+   "full": 0.49,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 52,
+   "vehicle": "van",
+   "pieces": 20,
+   "full": 0.77,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 27248,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 3
+   }
+  },
+  {
+   "id": 53,
+   "vehicle": "truck10",
+   "pieces": 73,
+   "full": 0.8,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 2409,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 54,
+   "vehicle": "truck10",
+   "pieces": 36,
+   "full": 0.69,
+   "first": 1,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, fewer",
+   "tried": 33000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 55,
+   "vehicle": "truck10",
+   "pieces": 53,
+   "full": 1.19,
+   "first": 2,
+   "found": 2,
+   "atLeast": 2,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 3,
+    "heaviest first": 3,
+    "widest base first": 2,
+    "tallest first": 3
+   }
+  },
+  {
+   "id": 56,
+   "vehicle": "truck15",
+   "pieces": 73,
+   "full": 0.51,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 57,
+   "vehicle": "truck10",
+   "pieces": 24,
+   "full": 0.75,
+   "first": 1,
+   "found": 2,
+   "atLeast": 1,
+   "proven": false,
+   "verdict": "unsettled, fewer",
+   "tried": 33000,
+   "advice": {
+    "biggest first": 2,
+    "longest first": 2,
+    "heaviest first": 2,
+    "widest base first": 2,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 58,
+   "vehicle": "van",
+   "pieces": 14,
+   "full": 0.55,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 2
+   }
+  },
+  {
+   "id": 59,
+   "vehicle": "truck15",
+   "pieces": 68,
+   "full": 0.2,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  },
+  {
+   "id": 60,
+   "vehicle": "truck15",
+   "pieces": 72,
+   "full": 0.24,
+   "first": 1,
+   "found": 1,
+   "atLeast": 1,
+   "proven": true,
+   "verdict": "right",
+   "tried": 1,
+   "advice": {
+    "biggest first": 1,
+    "longest first": 1,
+    "heaviest first": 1,
+    "widest base first": 1,
+    "tallest first": 1
+   }
+  }
+ ]
+}

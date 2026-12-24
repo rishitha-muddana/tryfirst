@@ -1,0 +1,429 @@
+{
+ "summary": {
+  "model": "Opus 5.6",
+  "date": "2026-12-23",
+  "how": "All 40 answered in one sitting by mental arithmetic, with no code or calculator, before any case was scored.",
+  "all": {
+   "questions": 40,
+   "agree": 39,
+   "wronglyYes": 0,
+   "wronglyNo": 1
+  },
+  "dinner": {
+   "questions": 20,
+   "agree": 20,
+   "wronglyYes": 0,
+   "wronglyNo": 0
+  },
+  "errands": {
+   "questions": 20,
+   "agree": 19,
+   "wronglyYes": 0,
+   "wronglyNo": 1
+  },
+  "proven": 40,
+  "plansTried": 65156
+ },
+ "rows": [
+  {
+   "id": 1,
+   "about": "dinner",
+   "steps": 17,
+   "first": "yes",
+   "found": "yes",
+   "spare": 5,
+   "proven": true,
+   "tried": 2391
+  },
+  {
+   "id": 2,
+   "about": "dinner",
+   "steps": 6,
+   "first": "yes",
+   "found": "yes",
+   "spare": 21,
+   "proven": true,
+   "tried": 1
+  },
+  {
+   "id": 3,
+   "about": "dinner",
+   "steps": 11,
+   "first": "yes",
+   "found": "yes",
+   "spare": 31,
+   "proven": true,
+   "tried": 2102
+  },
+  {
+   "id": 4,
+   "about": "dinner",
+   "steps": 10,
+   "first": "yes",
+   "found": "yes",
+   "spare": 80,
+   "proven": true,
+   "tried": 41
+  },
+  {
+   "id": 5,
+   "about": "dinner",
+   "steps": 16,
+   "first": "yes",
+   "found": "yes",
+   "spare": 20,
+   "proven": true,
+   "tried": 1
+  },
+  {
+   "id": 6,
+   "about": "dinner",
+   "steps": 6,
+   "first": "yes",
+   "found": "yes",
+   "spare": 8,
+   "proven": true,
+   "tried": 1
+  },
+  {
+   "id": 7,
+   "about": "dinner",
+   "steps": 12,
+   "first": "no",
+   "found": "no",
+   "spare": -16,
+   "proven": true,
+   "tried": 2579
+  },
+  {
+   "id": 8,
+   "about": "dinner",
+   "steps": 12,
+   "first": "no",
+   "found": "no",
+   "spare": -1,
+   "proven": true,
+   "tried": 714
+  },
+  {
+   "id": 9,
+   "about": "dinner",
+   "steps": 9,
+   "first": "yes",
+   "found": "yes",
+   "spare": 15,
+   "proven": true,
+   "tried": 1
+  },
+  {
+   "id": 10,
+   "about": "dinner",
+   "steps": 11,
+   "first": "yes",
+   "found": "yes",
+   "spare": 0,
+   "proven": true,
+   "tried": 1650
+  },
+  {
+   "id": 11,
+   "about": "dinner",
+   "steps": 5,
+   "first": "yes",
+   "found": "yes",
+   "spare": 21,
+   "proven": true,
+   "tried": 1
+  },
+  {
+   "id": 12,
+   "about": "dinner",
+   "steps": 12,
+   "first": "yes",
+   "found": "yes",
+   "spare": 12,
+   "proven": true,
+   "tried": 2
+  },
+  {
+   "id": 13,
+   "about": "dinner",
+   "steps": 9,
+   "first": "yes",
+   "found": "yes",
+   "spare": 1,
+   "proven": true,
+   "tried": 1
+  },
+  {
+   "id": 14,
+   "about": "dinner",
+   "steps": 11,
+   "first": "yes",
+   "found": "yes",
+   "spare": 72,
+   "proven": true,
+   "tried": 577
+  },
+  {
+   "id": 15,
+   "about": "dinner",
+   "steps": 8,
+   "first": "yes",
+   "found": "yes",
+   "spare": 9,
+   "proven": true,
+   "tried": 2021
+  },
+  {
+   "id": 16,
+   "about": "dinner",
+   "steps": 15,
+   "first": "yes",
+   "found": "yes",
+   "spare": 3,
+   "proven": true,
+   "tried": 2093
+  },
+  {
+   "id": 17,
+   "about": "dinner",
+   "steps": 7,
+   "first": "no",
+   "found": "no",
+   "spare": -11,
+   "proven": true,
+   "tried": 2013
+  },
+  {
+   "id": 18,
+   "about": "dinner",
+   "steps": 9,
+   "first": "yes",
+   "found": "yes",
+   "spare": 5,
+   "proven": true,
+   "tried": 2033
+  },
+  {
+   "id": 19,
+   "about": "dinner",
+   "steps": 12,
+   "first": "yes",
+   "found": "yes",
+   "spare": 16,
+   "proven": true,
+   "tried": 2011
+  },
+  {
+   "id": 20,
+   "about": "dinner",
+   "steps": 9,
+   "first": "no",
+   "found": "no",
+   "spare": -3,
+   "proven": true,
+   "tried": 2049
+  },
+  {
+   "id": 21,
+   "about": "errands",
+   "steps": 6,
+   "first": "no",
+   "found": "no",
+   "spare": -1,
+   "proven": true,
+   "tried": 2474
+  },
+  {
+   "id": 22,
+   "about": "errands",
+   "steps": 6,
+   "first": "yes",
+   "found": "yes",
+   "spare": 2,
+   "proven": true,
+   "tried": 2369
+  },
+  {
+   "id": 23,
+   "about": "errands",
+   "steps": 5,
+   "first": "no",
+   "found": "no",
+   "spare": -25,
+   "proven": true,
+   "tried": 2054
+  },
+  {
+   "id": 24,
+   "about": "errands",
+   "steps": 6,
+   "first": "yes",
+   "found": "yes",
+   "spare": 42,
+   "proven": true,
+   "tried": 2478
+  },
+  {
+   "id": 25,
+   "about": "errands",
+   "steps": 5,
+   "first": "no",
+   "found": "no",
+   "spare": -21,
+   "proven": true,
+   "tried": 2072
+  },
+  {
+   "id": 26,
+   "about": "errands",
+   "steps": 4,
+   "first": "yes",
+   "found": "yes",
+   "spare": 4,
+   "proven": true,
+   "tried": 2012
+  },
+  {
+   "id": 27,
+   "about": "errands",
+   "steps": 4,
+   "first": "no",
+   "found": "no",
+   "spare": -8,
+   "proven": true,
+   "tried": 2009
+  },
+  {
+   "id": 28,
+   "about": "errands",
+   "steps": 5,
+   "first": "no",
+   "found": "no",
+   "spare": -17,
+   "proven": true,
+   "tried": 2024
+  },
+  {
+   "id": 29,
+   "about": "errands",
+   "steps": 4,
+   "first": "no",
+   "found": "no",
+   "spare": -14,
+   "proven": true,
+   "tried": 2018
+  },
+  {
+   "id": 30,
+   "about": "errands",
+   "steps": 4,
+   "first": "yes",
+   "found": "yes",
+   "spare": 3,
+   "proven": true,
+   "tried": 2015
+  },
+  {
+   "id": 31,
+   "about": "errands",
+   "steps": 4,
+   "first": "no",
+   "found": "no",
+   "spare": -12,
+   "proven": true,
+   "tried": 2009
+  },
+  {
+   "id": 32,
+   "about": "errands",
+   "steps": 6,
+   "first": "yes",
+   "found": "yes",
+   "spare": 7,
+   "proven": true,
+   "tried": 2274
+  },
+  {
+   "id": 33,
+   "about": "errands",
+   "steps": 6,
+   "first": "no",
+   "found": "no",
+   "spare": -30,
+   "proven": true,
+   "tried": 2422
+  },
+  {
+   "id": 34,
+   "about": "errands",
+   "steps": 4,
+   "first": "no",
+   "found": "no",
+   "spare": -35,
+   "proven": true,
+   "tried": 2010
+  },
+  {
+   "id": 35,
+   "about": "errands",
+   "steps": 6,
+   "first": "yes",
+   "found": "yes",
+   "spare": 22,
+   "proven": true,
+   "tried": 2211
+  },
+  {
+   "id": 36,
+   "about": "errands",
+   "steps": 4,
+   "first": "yes",
+   "found": "yes",
+   "spare": 8,
+   "proven": true,
+   "tried": 2024
+  },
+  {
+   "id": 37,
+   "about": "errands",
+   "steps": 5,
+   "first": "yes",
+   "found": "yes",
+   "spare": 32,
+   "proven": true,
+   "tried": 2090
+  },
+  {
+   "id": 38,
+   "about": "errands",
+   "steps": 5,
+   "first": "no",
+   "found": "yes",
+   "spare": 0,
+   "proven": true,
+   "tried": 2091
+  },
+  {
+   "id": 39,
+   "about": "errands",
+   "steps": 4,
+   "first": "no",
+   "found": "no",
+   "spare": -7,
+   "proven": true,
+   "tried": 2012
+  },
+  {
+   "id": 40,
+   "about": "errands",
+   "steps": 6,
+   "first": "no",
+   "found": "no",
+   "spare": -17,
+   "proven": true,
+   "tried": 2206
+  }
+ ]
+}

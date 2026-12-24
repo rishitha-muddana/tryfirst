@@ -1,0 +1,5345 @@
+[
+ {
+  "id": 1,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     61,
+     17,
+     23
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     67,
+     10,
+     11
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     53,
+     19,
+     35
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     51,
+     25,
+     30
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     43,
+     6,
+     27
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     19,
+     12,
+     29
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     32,
+     34,
+     35
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     77,
+     9,
+     9
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     18,
+     15,
+     22
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 4,
+    "size": [
+     18,
+     21,
+     36
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     26,
+     26,
+     42
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 53,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 TV stand, 61 x 17 x 23 in\n- 1 bed frame, 67 x 10 x 11 in\n- 1 dresser, 53 x 19 x 35 in\n- 1 desk, 51 x 25 x 30 in\n- 1 TV, 43 x 6 x 27 in\n- 2 suitcases, 19 x 12 x 29 in each\n- 1 armchair, 32 x 34 x 35 in\n- 1 rug, 77 x 9 x 9 in\n- 1 nightstand, 18 x 15 x 22 in\n- 4 dining chairs, 18 x 21 x 36 in each\n- 1 office chair, 26 x 26 x 42 in\n- 53 boxes, 18 x 18 x 16 in each\nThese must stay upright: TV stand, dresser, TV, armchair, nightstand, office chair. Nothing can go on top of: TV, office chair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 2,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     13
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     34,
+     36,
+     37
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     18,
+     15,
+     21
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     8
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     77,
+     34,
+     32
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     55,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     32,
+     12,
+     64
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     59,
+     30,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 21,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 queen mattress, 80 x 60 x 13 in\n- 1 armchair, 34 x 36 x 37 in\n- 2 nightstands, 18 x 15 x 21 in each\n- 1 box spring, 80 x 60 x 8 in\n- 1 couch, 77 x 34 x 32 in\n- 1 dresser, 55 x 20 x 35 in\n- 1 bookshelf, 32 x 12 x 64 in\n- 1 desk, 59 x 30 x 30 in\n- 21 boxes, 16 x 12 x 12 in each\nThese must stay upright: armchair, nightstand, dresser. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 3,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     16,
+     14,
+     20
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     16,
+     16,
+     62
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     54,
+     33,
+     32
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     54,
+     27,
+     30
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     44,
+     25,
+     17
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     73,
+     13,
+     12
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     67,
+     37,
+     30
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     6
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     28,
+     28,
+     48
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 12,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 2 nightstands, 16 x 14 x 20 in each\n- 1 floor lamp, 16 x 16 x 62 in\n- 1 loveseat, 54 x 33 x 32 in\n- 1 desk, 54 x 27 x 30 in\n- 1 coffee table, 44 x 25 x 17 in\n- 1 bed frame, 73 x 13 x 12 in\n- 1 dining table, 67 x 37 x 30 in\n- 1 box spring, 80 x 60 x 6 in\n- 1 office chair, 28 x 28 x 48 in\n- 12 boxes, 18 x 18 x 24 in each\nThese must stay upright: nightstand, floor lamp, office chair. Nothing can go on top of: floor lamp, office chair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 4,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     45,
+     19,
+     34
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     87,
+     37,
+     34
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     56,
+     7,
+     34
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     16,
+     14,
+     20
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     48,
+     33,
+     30
+    ]
+   },
+   {
+    "kind": "full mattress",
+    "n": 1,
+    "size": [
+     75,
+     54,
+     9
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     12,
+     12,
+     54
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 11,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 dresser, 45 x 19 x 34 in\n- 1 couch, 87 x 37 x 34 in\n- 1 TV, 56 x 7 x 34 in\n- 2 nightstands, 16 x 14 x 20 in each\n- 1 dining table, 48 x 33 x 30 in\n- 1 full mattress, 75 x 54 x 9 in\n- 1 floor lamp, 12 x 12 x 54 in\n- 11 boxes, 18 x 18 x 16 in each\nThese must stay upright: dresser, TV, nightstand, floor lamp. Nothing can go on top of: TV, floor lamp. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 5,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     90,
+     38,
+     35
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     9
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     67,
+     8,
+     8
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     34,
+     36,
+     37
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 5,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 couch, 90 x 38 x 35 in\n- 1 queen mattress, 80 x 60 x 9 in\n- 1 rug, 67 x 8 x 8 in\n- 1 armchair, 34 x 36 x 37 in\n- 5 boxes, 18 x 18 x 24 in each\nThese must stay upright: armchair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 6,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     42,
+     31,
+     30
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     25,
+     25,
+     38
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     56,
+     16,
+     22
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     71,
+     29,
+     44
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     9
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     87,
+     37,
+     34
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 5,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 dining table, 42 x 31 x 30 in\n- 1 office chair, 25 x 25 x 38 in\n- 1 TV stand, 56 x 16 x 22 in\n- 1 bike, 71 x 29 x 44 in\n- 1 box spring, 80 x 60 x 9 in\n- 1 couch, 87 x 37 x 34 in\n- 5 boxes, 16 x 12 x 12 in each\nThese must stay upright: office chair, TV stand, bike. Nothing can go on top of: office chair, bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 7,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     5
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     39,
+     6,
+     25
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     64,
+     9,
+     10
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     28,
+     28,
+     50
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     50,
+     28,
+     18
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     31,
+     33,
+     35
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     40,
+     18,
+     34
+    ]
+   },
+   {
+    "kind": "washing machine",
+    "n": 1,
+    "size": [
+     25,
+     27,
+     37
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 5,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 box spring, 80 x 60 x 5 in\n- 1 TV, 39 x 6 x 25 in\n- 1 bed frame, 64 x 9 x 10 in\n- 1 office chair, 28 x 28 x 50 in\n- 1 coffee table, 50 x 28 x 18 in\n- 1 armchair, 31 x 33 x 35 in\n- 1 dresser, 40 x 18 x 34 in\n- 1 washing machine, 25 x 27 x 37 in\n- 5 boxes, 18 x 18 x 24 in each\nThese must stay upright: TV, office chair, armchair, dresser, washing machine. Nothing can go on top of: TV, office chair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 8,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     36,
+     38,
+     38
+    ]
+   },
+   {
+    "kind": "twin mattress",
+    "n": 1,
+    "size": [
+     75,
+     38,
+     12
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     54,
+     33,
+     32
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     64,
+     24,
+     40
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 4,
+    "size": [
+     18,
+     21,
+     37
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     25,
+     11,
+     51
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     17,
+     17,
+     64
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     85,
+     37,
+     34
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     75,
+     14,
+     12
+    ]
+   },
+   {
+    "kind": "washing machine",
+    "n": 1,
+    "size": [
+     25,
+     27,
+     37
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 armchair, 36 x 38 x 38 in\n- 1 twin mattress, 75 x 38 x 12 in\n- 1 loveseat, 54 x 33 x 32 in\n- 1 bike, 64 x 24 x 40 in\n- 4 dining chairs, 18 x 21 x 37 in each\n- 1 bookshelf, 25 x 11 x 51 in\n- 1 floor lamp, 17 x 17 x 64 in\n- 1 couch, 85 x 37 x 34 in\n- 1 bed frame, 75 x 14 x 12 in\n- 1 washing machine, 25 x 27 x 37 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: armchair, bike, floor lamp, washing machine. Nothing can go on top of: bike, floor lamp. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 9,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "suitcase",
+    "n": 1,
+    "size": [
+     20,
+     12,
+     29
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     82,
+     17,
+     14
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     78,
+     34,
+     32
+    ]
+   },
+   {
+    "kind": "washing machine",
+    "n": 1,
+    "size": [
+     25,
+     26,
+     36
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     36,
+     38,
+     38
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     61,
+     17,
+     23
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     17,
+     14,
+     21
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     50,
+     33,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 suitcase, 20 x 12 x 29 in\n- 1 bed frame, 82 x 17 x 14 in\n- 1 couch, 78 x 34 x 32 in\n- 1 washing machine, 25 x 26 x 36 in\n- 1 armchair, 36 x 38 x 38 in\n- 1 TV stand, 61 x 17 x 23 in\n- 1 nightstand, 17 x 14 x 21 in\n- 1 dining table, 50 x 33 x 30 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: washing machine, armchair, TV stand, nightstand. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 10,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     66,
+     10,
+     11
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     34,
+     36,
+     37
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     13,
+     13,
+     56
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     90,
+     38,
+     35
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     57,
+     34,
+     32
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     25,
+     25,
+     39
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     16,
+     14,
+     20
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 bed frame, 66 x 10 x 11 in\n- 1 armchair, 34 x 36 x 37 in\n- 1 floor lamp, 13 x 13 x 56 in\n- 1 couch, 90 x 38 x 35 in\n- 1 loveseat, 57 x 34 x 32 in\n- 1 office chair, 25 x 25 x 39 in\n- 1 nightstand, 16 x 14 x 20 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: armchair, floor lamp, office chair, nightstand. Nothing can go on top of: floor lamp, office chair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 11,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     58,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     95,
+     11,
+     11
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 2,
+    "size": [
+     20,
+     22,
+     39
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     17,
+     15,
+     21
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     18,
+     11,
+     27
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     87,
+     37,
+     34
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     65,
+     9,
+     11
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     60,
+     36,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 28,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 dresser, 58 x 20 x 35 in\n- 1 rug, 95 x 11 x 11 in\n- 2 dining chairs, 20 x 22 x 39 in each\n- 2 nightstands, 17 x 15 x 21 in each\n- 2 suitcases, 18 x 11 x 27 in each\n- 1 couch, 87 x 37 x 34 in\n- 1 bed frame, 65 x 9 x 11 in\n- 1 dining table, 60 x 36 x 30 in\n- 28 boxes, 18 x 18 x 16 in each\nThese must stay upright: dresser, nightstand. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 12,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     26,
+     26,
+     44
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     92,
+     39,
+     35
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     10
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     75,
+     14,
+     12
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     64,
+     36,
+     35
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 2,
+    "size": [
+     17,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     7
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     53,
+     19,
+     35
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     46,
+     23,
+     30
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     14,
+     14,
+     58
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 office chair, 26 x 26 x 44 in\n- 1 couch, 92 x 39 x 35 in\n- 1 queen mattress, 80 x 60 x 10 in\n- 1 bed frame, 75 x 14 x 12 in\n- 1 loveseat, 64 x 36 x 35 in\n- 2 dining chairs, 17 x 20 x 35 in each\n- 1 box spring, 80 x 60 x 7 in\n- 1 dresser, 53 x 19 x 35 in\n- 1 desk, 46 x 23 x 30 in\n- 1 floor lamp, 14 x 14 x 58 in\n- 60 boxes, 18 x 18 x 24 in each\nThese must stay upright: office chair, dresser, floor lamp. Nothing can go on top of: office chair, floor lamp. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 13,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     32,
+     12,
+     63
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     100,
+     11,
+     11
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     75,
+     14,
+     12
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     68,
+     18,
+     23
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     77,
+     34,
+     32
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     31,
+     33,
+     34
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     42,
+     21,
+     30
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 4,
+    "size": [
+     17,
+     19,
+     34
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     67,
+     21,
+     36
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 8,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 bookshelf, 32 x 12 x 63 in\n- 1 rug, 100 x 11 x 11 in\n- 1 bed frame, 75 x 14 x 12 in\n- 1 TV stand, 68 x 18 x 23 in\n- 1 couch, 77 x 34 x 32 in\n- 1 armchair, 31 x 33 x 34 in\n- 1 desk, 42 x 21 x 30 in\n- 4 dining chairs, 17 x 19 x 34 in each\n- 1 dresser, 67 x 21 x 36 in\n- 8 boxes, 16 x 12 x 12 in each\nThese must stay upright: TV stand, armchair, dresser. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 14,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     22,
+     16,
+     24
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     64,
+     20,
+     36
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     69,
+     28,
+     43
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     41,
+     20,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 nightstand, 22 x 16 x 24 in\n- 1 dresser, 64 x 20 x 36 in\n- 1 bike, 69 x 28 x 43 in\n- 1 desk, 41 x 20 x 30 in\n- 60 boxes, 18 x 18 x 16 in each\nThese must stay upright: nightstand, dresser, bike. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 15,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     11
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     27,
+     27,
+     45
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     61,
+     36,
+     34
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     22,
+     17,
+     25
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     83,
+     9,
+     9
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     65,
+     17,
+     23
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     59,
+     35,
+     30
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     26,
+     11,
+     52
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 queen mattress, 80 x 60 x 11 in\n- 1 office chair, 27 x 27 x 45 in\n- 1 loveseat, 61 x 36 x 34 in\n- 2 nightstands, 22 x 17 x 25 in each\n- 1 rug, 83 x 9 x 9 in\n- 1 TV stand, 65 x 17 x 23 in\n- 1 dining table, 59 x 35 x 30 in\n- 1 bookshelf, 26 x 11 x 52 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: office chair, nightstand, TV stand. Nothing can go on top of: office chair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 16,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     12
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     56,
+     28,
+     30
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     5
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     87,
+     37,
+     34
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 5,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 queen mattress, 80 x 60 x 12 in\n- 1 desk, 56 x 28 x 30 in\n- 1 box spring, 80 x 60 x 5 in\n- 1 couch, 87 x 37 x 34 in\n- 5 boxes, 16 x 12 x 12 in each\nMattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 17,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     66,
+     37,
+     30
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     91,
+     38,
+     35
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     62,
+     17,
+     23
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     26,
+     11,
+     52
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     79,
+     16,
+     13
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     38,
+     18,
+     34
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 12,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 dining table, 66 x 37 x 30 in\n- 1 couch, 91 x 38 x 35 in\n- 1 TV stand, 62 x 17 x 23 in\n- 1 bookshelf, 26 x 11 x 52 in\n- 1 bed frame, 79 x 16 x 13 in\n- 1 dresser, 38 x 18 x 34 in\n- 12 boxes, 18 x 18 x 16 in each\nThese must stay upright: TV stand, dresser. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 18,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     7
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     37,
+     39,
+     39
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     37,
+     13,
+     74
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     42,
+     21,
+     30
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     60,
+     35,
+     33
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 10,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 box spring, 80 x 60 x 7 in\n- 1 armchair, 37 x 39 x 39 in\n- 1 bookshelf, 37 x 13 x 74 in\n- 1 desk, 42 x 21 x 30 in\n- 1 loveseat, 60 x 35 x 33 in\n- 10 boxes, 18 x 18 x 16 in each\nThese must stay upright: armchair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 19,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     50,
+     28,
+     18
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     42,
+     18,
+     34
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     76,
+     14,
+     12
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 2,
+    "size": [
+     18,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     71,
+     38,
+     30
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     77,
+     34,
+     32
+    ]
+   },
+   {
+    "kind": "full mattress",
+    "n": 1,
+    "size": [
+     75,
+     54,
+     11
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     43,
+     21,
+     30
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     23,
+     17,
+     26
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     67,
+     26,
+     41
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 coffee table, 50 x 28 x 18 in\n- 1 dresser, 42 x 18 x 34 in\n- 1 bed frame, 76 x 14 x 12 in\n- 2 dining chairs, 18 x 20 x 35 in each\n- 1 dining table, 71 x 38 x 30 in\n- 1 couch, 77 x 34 x 32 in\n- 1 full mattress, 75 x 54 x 11 in\n- 1 desk, 43 x 21 x 30 in\n- 2 nightstands, 23 x 17 x 26 in each\n- 1 bike, 67 x 26 x 41 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: dresser, nightstand, bike. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 20,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     72,
+     8,
+     8
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     66,
+     17,
+     23
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 2,
+    "size": [
+     19,
+     22,
+     38
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     63,
+     22,
+     39
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     11
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     41,
+     23,
+     17
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     17,
+     14,
+     21
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     54,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     29,
+     31,
+     33
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 13,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 rug, 72 x 8 x 8 in\n- 1 TV stand, 66 x 17 x 23 in\n- 2 dining chairs, 19 x 22 x 38 in each\n- 1 bike, 63 x 22 x 39 in\n- 1 queen mattress, 80 x 60 x 11 in\n- 1 coffee table, 41 x 23 x 17 in\n- 1 nightstand, 17 x 14 x 21 in\n- 1 dresser, 54 x 20 x 35 in\n- 1 armchair, 29 x 31 x 33 in\n- 13 boxes, 16 x 12 x 12 in each\nThese must stay upright: TV stand, bike, nightstand, dresser, armchair. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 21,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     10
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     66,
+     20,
+     36
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     66,
+     8,
+     8
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     61,
+     21,
+     38
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     74,
+     13,
+     12
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 6,
+    "size": [
+     18,
+     21,
+     37
+    ]
+   },
+   {
+    "kind": "washing machine",
+    "n": 1,
+    "size": [
+     25,
+     28,
+     38
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     77,
+     34,
+     32
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 5,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 queen mattress, 80 x 60 x 10 in\n- 1 dresser, 66 x 20 x 36 in\n- 1 rug, 66 x 8 x 8 in\n- 1 bike, 61 x 21 x 38 in\n- 1 bed frame, 74 x 13 x 12 in\n- 6 dining chairs, 18 x 21 x 37 in each\n- 1 washing machine, 25 x 28 x 38 in\n- 1 couch, 77 x 34 x 32 in\n- 5 boxes, 18 x 18 x 24 in each\nThese must stay upright: dresser, bike, washing machine. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 22,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     84,
+     36,
+     33
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     70,
+     29,
+     43
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 20,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 couch, 84 x 36 x 33 in\n- 1 bike, 70 x 29 x 43 in\n- 20 boxes, 16 x 12 x 12 in each\nThese must stay upright: bike. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 23,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     88,
+     37,
+     34
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     28,
+     12,
+     57
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     14,
+     14,
+     59
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 4,
+    "size": [
+     19,
+     21,
+     37
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     41,
+     18,
+     34
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     13
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     69,
+     11,
+     11
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 couch, 88 x 37 x 34 in\n- 1 bookshelf, 28 x 12 x 57 in\n- 1 floor lamp, 14 x 14 x 59 in\n- 4 dining chairs, 19 x 21 x 37 in each\n- 1 dresser, 41 x 18 x 34 in\n- 1 queen mattress, 80 x 60 x 13 in\n- 1 bed frame, 69 x 11 x 11 in\n- 60 boxes, 18 x 18 x 16 in each\nThese must stay upright: floor lamp, dresser. Nothing can go on top of: floor lamp. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 24,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     40,
+     22,
+     16
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 2,
+    "size": [
+     17,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     32,
+     34,
+     35
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     75,
+     33,
+     31
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     65,
+     9,
+     10
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     6
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     10
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     46,
+     23,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 coffee table, 40 x 22 x 16 in\n- 2 dining chairs, 17 x 20 x 35 in each\n- 1 armchair, 32 x 34 x 35 in\n- 1 couch, 75 x 33 x 31 in\n- 1 bed frame, 65 x 9 x 10 in\n- 1 box spring, 80 x 60 x 6 in\n- 1 queen mattress, 80 x 60 x 10 in\n- 1 desk, 46 x 23 x 30 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: armchair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 25,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     78,
+     15,
+     13
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 6,
+    "size": [
+     18,
+     21,
+     37
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     18,
+     12,
+     28
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     54,
+     30,
+     18
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     52,
+     7,
+     32
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     63,
+     36,
+     35
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     37,
+     39,
+     39
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     8
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     51,
+     25,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 bed frame, 78 x 15 x 13 in\n- 6 dining chairs, 18 x 21 x 37 in each\n- 2 suitcases, 18 x 12 x 28 in each\n- 1 coffee table, 54 x 30 x 18 in\n- 1 TV, 52 x 7 x 32 in\n- 1 loveseat, 63 x 36 x 35 in\n- 1 armchair, 37 x 39 x 39 in\n- 1 box spring, 80 x 60 x 8 in\n- 1 desk, 51 x 25 x 30 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: TV, armchair. Nothing can go on top of: TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 26,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     53,
+     30,
+     18
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     25,
+     17,
+     27
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     18,
+     11,
+     27
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     76,
+     15,
+     13
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     67,
+     21,
+     36
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     92,
+     39,
+     35
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 12,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 coffee table, 53 x 30 x 18 in\n- 2 nightstands, 25 x 17 x 27 in each\n- 2 suitcases, 18 x 11 x 27 in each\n- 1 bed frame, 76 x 15 x 13 in\n- 1 dresser, 67 x 21 x 36 in\n- 1 couch, 92 x 39 x 35 in\n- 12 boxes, 18 x 18 x 16 in each\nThese must stay upright: nightstand, dresser. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 27,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "washing machine",
+    "n": 1,
+    "size": [
+     26,
+     31,
+     41
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     13
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     82,
+     9,
+     9
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     73,
+     13,
+     12
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     5
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 2,
+    "size": [
+     17,
+     19,
+     33
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     25,
+     18,
+     27
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     26,
+     11,
+     52
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 washing machine, 26 x 31 x 41 in\n- 1 queen mattress, 80 x 60 x 13 in\n- 1 rug, 82 x 9 x 9 in\n- 1 bed frame, 73 x 13 x 12 in\n- 1 box spring, 80 x 60 x 5 in\n- 2 dining chairs, 17 x 19 x 33 in each\n- 2 nightstands, 25 x 18 x 27 in each\n- 1 bookshelf, 26 x 11 x 52 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: washing machine, nightstand. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 28,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     54,
+     33,
+     32
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 4,
+    "size": [
+     19,
+     21,
+     37
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     78,
+     9,
+     9
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     74,
+     33,
+     31
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     15,
+     10,
+     24
+    ]
+   },
+   {
+    "kind": "full mattress",
+    "n": 1,
+    "size": [
+     75,
+     54,
+     9
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     58,
+     29,
+     30
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     17,
+     15,
+     21
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     11
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     28,
+     28,
+     49
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     83,
+     17,
+     14
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     32,
+     34,
+     35
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 loveseat, 54 x 33 x 32 in\n- 4 dining chairs, 19 x 21 x 37 in each\n- 1 rug, 78 x 9 x 9 in\n- 1 couch, 74 x 33 x 31 in\n- 2 suitcases, 15 x 10 x 24 in each\n- 1 full mattress, 75 x 54 x 9 in\n- 1 desk, 58 x 29 x 30 in\n- 1 nightstand, 17 x 15 x 21 in\n- 1 queen mattress, 80 x 60 x 11 in\n- 1 office chair, 28 x 28 x 49 in\n- 1 bed frame, 83 x 17 x 14 in\n- 1 armchair, 32 x 34 x 35 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: nightstand, office chair, armchair. Nothing can go on top of: office chair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 29,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     89,
+     38,
+     34
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     26,
+     11,
+     52
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     56,
+     16,
+     22
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     21,
+     13,
+     31
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     12
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     39,
+     18,
+     34
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     41,
+     23,
+     17
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 50,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 couch, 89 x 38 x 34 in\n- 1 bookshelf, 26 x 11 x 52 in\n- 1 TV stand, 56 x 16 x 22 in\n- 2 suitcases, 21 x 13 x 31 in each\n- 1 queen mattress, 80 x 60 x 12 in\n- 1 dresser, 39 x 18 x 34 in\n- 1 coffee table, 41 x 23 x 17 in\n- 50 boxes, 16 x 12 x 12 in each\nThese must stay upright: TV stand, dresser. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 30,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     79,
+     34,
+     32
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     15,
+     15,
+     61
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     40,
+     22,
+     16
+    ]
+   },
+   {
+    "kind": "fridge",
+    "n": 1,
+    "size": [
+     35,
+     33,
+     68
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     81,
+     17,
+     13
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     73,
+     39,
+     30
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     50,
+     7,
+     31
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     57,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "twin mattress",
+    "n": 1,
+    "size": [
+     75,
+     38,
+     7
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     72,
+     8,
+     8
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 55,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 couch, 79 x 34 x 32 in\n- 1 floor lamp, 15 x 15 x 61 in\n- 1 coffee table, 40 x 22 x 16 in\n- 1 fridge, 35 x 33 x 68 in\n- 1 bed frame, 81 x 17 x 13 in\n- 1 dining table, 73 x 39 x 30 in\n- 1 TV, 50 x 7 x 31 in\n- 1 dresser, 57 x 20 x 35 in\n- 1 twin mattress, 75 x 38 x 7 in\n- 1 rug, 72 x 8 x 8 in\n- 55 boxes, 18 x 18 x 16 in each\nThese must stay upright: floor lamp, fridge, TV, dresser. Nothing can go on top of: floor lamp, TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 31,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     89,
+     38,
+     34
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     20,
+     13,
+     30
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     57,
+     7,
+     35
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     24,
+     17,
+     26
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     48,
+     27,
+     17
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     57,
+     29,
+     30
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     11,
+     11,
+     52
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     25,
+     25,
+     40
+    ]
+   },
+   {
+    "kind": "twin mattress",
+    "n": 1,
+    "size": [
+     75,
+     38,
+     11
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     6
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     99,
+     11,
+     11
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     55,
+     34,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 couch, 89 x 38 x 34 in\n- 2 suitcases, 20 x 13 x 30 in each\n- 1 TV, 57 x 7 x 35 in\n- 2 nightstands, 24 x 17 x 26 in each\n- 1 coffee table, 48 x 27 x 17 in\n- 1 desk, 57 x 29 x 30 in\n- 1 floor lamp, 11 x 11 x 52 in\n- 1 office chair, 25 x 25 x 40 in\n- 1 twin mattress, 75 x 38 x 11 in\n- 1 box spring, 80 x 60 x 6 in\n- 1 rug, 99 x 11 x 11 in\n- 1 dining table, 55 x 34 x 30 in\n- 60 boxes, 18 x 18 x 24 in each\nThese must stay upright: TV, nightstand, floor lamp, office chair. Nothing can go on top of: TV, floor lamp, office chair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 32,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     75,
+     9,
+     9
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     68,
+     21,
+     36
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     66,
+     37,
+     35
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     65,
+     8,
+     39
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 2,
+    "size": [
+     19,
+     22,
+     38
+    ]
+   },
+   {
+    "kind": "full mattress",
+    "n": 1,
+    "size": [
+     75,
+     54,
+     9
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     20,
+     15,
+     23
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     81,
+     35,
+     32
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     12
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     16,
+     10,
+     25
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 rug, 75 x 9 x 9 in\n- 1 dresser, 68 x 21 x 36 in\n- 1 loveseat, 66 x 37 x 35 in\n- 1 TV, 65 x 8 x 39 in\n- 2 dining chairs, 19 x 22 x 38 in each\n- 1 full mattress, 75 x 54 x 9 in\n- 2 nightstands, 20 x 15 x 23 in each\n- 1 couch, 81 x 35 x 32 in\n- 1 queen mattress, 80 x 60 x 12 in\n- 2 suitcases, 16 x 10 x 25 in each\n- 60 boxes, 18 x 18 x 24 in each\nThese must stay upright: dresser, TV, nightstand. Nothing can go on top of: TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 33,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     72,
+     21,
+     36
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     52,
+     16,
+     21
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 6,
+    "size": [
+     17,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     31,
+     33,
+     35
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     38,
+     14,
+     76
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     14,
+     14,
+     58
+    ]
+   },
+   {
+    "kind": "full mattress",
+    "n": 1,
+    "size": [
+     75,
+     54,
+     11
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     71,
+     12,
+     12
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     62,
+     21,
+     39
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     8
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     81,
+     35,
+     33
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 5,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 dresser, 72 x 21 x 36 in\n- 1 TV stand, 52 x 16 x 21 in\n- 6 dining chairs, 17 x 20 x 35 in each\n- 1 armchair, 31 x 33 x 35 in\n- 1 bookshelf, 38 x 14 x 76 in\n- 1 floor lamp, 14 x 14 x 58 in\n- 1 full mattress, 75 x 54 x 11 in\n- 1 bed frame, 71 x 12 x 12 in\n- 1 bike, 62 x 21 x 39 in\n- 1 queen mattress, 80 x 60 x 8 in\n- 1 couch, 81 x 35 x 33 in\n- 5 boxes, 18 x 18 x 16 in each\nThese must stay upright: dresser, TV stand, armchair, floor lamp, bike. Nothing can go on top of: floor lamp, bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 34,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     68,
+     11,
+     11
+    ]
+   },
+   {
+    "kind": "full mattress",
+    "n": 1,
+    "size": [
+     75,
+     54,
+     9
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     29,
+     12,
+     59
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 4,
+    "size": [
+     20,
+     23,
+     40
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     92,
+     10,
+     10
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     19,
+     15,
+     22
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     12
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     84,
+     36,
+     33
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 5,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 bed frame, 68 x 11 x 11 in\n- 1 full mattress, 75 x 54 x 9 in\n- 1 bookshelf, 29 x 12 x 59 in\n- 4 dining chairs, 20 x 23 x 40 in each\n- 1 rug, 92 x 10 x 10 in\n- 1 nightstand, 19 x 15 x 22 in\n- 1 queen mattress, 80 x 60 x 12 in\n- 1 couch, 84 x 36 x 33 in\n- 5 boxes, 18 x 18 x 16 in each\nThese must stay upright: nightstand. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 35,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     65,
+     37,
+     35
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     77,
+     34,
+     32
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     39,
+     14,
+     77
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     16,
+     14,
+     20
+    ]
+   },
+   {
+    "kind": "washing machine",
+    "n": 1,
+    "size": [
+     27,
+     33,
+     43
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 1,
+    "size": [
+     17,
+     11,
+     26
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     17,
+     17,
+     65
+    ]
+   },
+   {
+    "kind": "fridge",
+    "n": 1,
+    "size": [
+     36,
+     34,
+     70
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     80,
+     16,
+     13
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     61,
+     7,
+     7
+    ]
+   },
+   {
+    "kind": "twin mattress",
+    "n": 1,
+    "size": [
+     75,
+     38,
+     8
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 loveseat, 65 x 37 x 35 in\n- 1 couch, 77 x 34 x 32 in\n- 1 bookshelf, 39 x 14 x 77 in\n- 2 nightstands, 16 x 14 x 20 in each\n- 1 washing machine, 27 x 33 x 43 in\n- 1 suitcase, 17 x 11 x 26 in\n- 1 floor lamp, 17 x 17 x 65 in\n- 1 fridge, 36 x 34 x 70 in\n- 1 bed frame, 80 x 16 x 13 in\n- 1 rug, 61 x 7 x 7 in\n- 1 twin mattress, 75 x 38 x 8 in\n- 60 boxes, 18 x 18 x 24 in each\nThese must stay upright: nightstand, washing machine, floor lamp, fridge. Nothing can go on top of: floor lamp. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 36,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     5
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     25,
+     18,
+     28
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     87,
+     10,
+     10
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     52,
+     16,
+     21
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     18,
+     11,
+     27
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     36,
+     20,
+     16
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     92,
+     39,
+     35
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 5,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 box spring, 80 x 60 x 5 in\n- 1 nightstand, 25 x 18 x 28 in\n- 1 rug, 87 x 10 x 10 in\n- 1 TV stand, 52 x 16 x 21 in\n- 2 suitcases, 18 x 11 x 27 in each\n- 1 coffee table, 36 x 20 x 16 in\n- 1 couch, 92 x 39 x 35 in\n- 5 boxes, 18 x 18 x 24 in each\nThese must stay upright: nightstand, TV stand. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 37,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     52,
+     19,
+     35
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 2,
+    "size": [
+     19,
+     22,
+     38
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     96,
+     40,
+     36
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 1,
+    "size": [
+     18,
+     11,
+     27
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     53,
+     30,
+     18
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     63,
+     23,
+     40
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 dresser, 52 x 19 x 35 in\n- 2 dining chairs, 19 x 22 x 38 in each\n- 1 couch, 96 x 40 x 36 in\n- 1 suitcase, 18 x 11 x 27 in\n- 1 coffee table, 53 x 30 x 18 in\n- 1 bike, 63 x 23 x 40 in\n- 60 boxes, 18 x 18 x 24 in each\nThese must stay upright: dresser, bike. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 38,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     25,
+     11,
+     50
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     80,
+     35,
+     32
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     9
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     18,
+     11,
+     27
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     68,
+     26,
+     42
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     26,
+     18,
+     28
+    ]
+   },
+   {
+    "kind": "washing machine",
+    "n": 1,
+    "size": [
+     26,
+     29,
+     39
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     72,
+     13,
+     12
+    ]
+   },
+   {
+    "kind": "twin mattress",
+    "n": 1,
+    "size": [
+     75,
+     38,
+     8
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 8,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 bookshelf, 25 x 11 x 50 in\n- 1 couch, 80 x 35 x 32 in\n- 1 box spring, 80 x 60 x 9 in\n- 2 suitcases, 18 x 11 x 27 in each\n- 1 bike, 68 x 26 x 42 in\n- 1 nightstand, 26 x 18 x 28 in\n- 1 washing machine, 26 x 29 x 39 in\n- 1 bed frame, 72 x 13 x 12 in\n- 1 twin mattress, 75 x 38 x 8 in\n- 8 boxes, 18 x 18 x 24 in each\nThese must stay upright: bike, nightstand, washing machine. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 39,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     19,
+     15,
+     23
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     69,
+     18,
+     24
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     105,
+     12,
+     12
+    ]
+   },
+   {
+    "kind": "full mattress",
+    "n": 1,
+    "size": [
+     75,
+     54,
+     12
+    ]
+   },
+   {
+    "kind": "twin mattress",
+    "n": 1,
+    "size": [
+     75,
+     38,
+     9
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     36,
+     38,
+     38
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     53,
+     27,
+     30
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 4,
+    "size": [
+     20,
+     23,
+     40
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 2 nightstands, 19 x 15 x 23 in each\n- 1 TV stand, 69 x 18 x 24 in\n- 1 rug, 105 x 12 x 12 in\n- 1 full mattress, 75 x 54 x 12 in\n- 1 twin mattress, 75 x 38 x 9 in\n- 1 armchair, 36 x 38 x 38 in\n- 1 desk, 53 x 27 x 30 in\n- 4 dining chairs, 20 x 23 x 40 in each\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: nightstand, TV stand, armchair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 40,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     23,
+     17,
+     25
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     75,
+     33,
+     31
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     53,
+     34,
+     30
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 1,
+    "size": [
+     16,
+     10,
+     25
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     58,
+     7,
+     35
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     83,
+     17,
+     14
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     54,
+     30,
+     18
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 4,
+    "size": [
+     20,
+     23,
+     40
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     60,
+     17,
+     22
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 2 nightstands, 23 x 17 x 25 in each\n- 1 couch, 75 x 33 x 31 in\n- 1 dining table, 53 x 34 x 30 in\n- 1 suitcase, 16 x 10 x 25 in\n- 1 TV, 58 x 7 x 35 in\n- 1 bed frame, 83 x 17 x 14 in\n- 1 coffee table, 54 x 30 x 18 in\n- 4 dining chairs, 20 x 23 x 40 in each\n- 1 TV stand, 60 x 17 x 22 in\n- 60 boxes, 18 x 18 x 16 in each\nThese must stay upright: nightstand, TV, TV stand. Nothing can go on top of: TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 41,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     59,
+     30,
+     30
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     78,
+     34,
+     32
+    ]
+   },
+   {
+    "kind": "washing machine",
+    "n": 1,
+    "size": [
+     24,
+     25,
+     35
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     10
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     21,
+     16,
+     24
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     54,
+     33,
+     32
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     76,
+     15,
+     13
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     34,
+     13,
+     69
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     51,
+     16,
+     21
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     61,
+     21,
+     38
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     39,
+     18,
+     34
+    ]
+   },
+   {
+    "kind": "full mattress",
+    "n": 1,
+    "size": [
+     75,
+     54,
+     12
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     17,
+     11,
+     25
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 27,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 desk, 59 x 30 x 30 in\n- 1 couch, 78 x 34 x 32 in\n- 1 washing machine, 24 x 25 x 35 in\n- 1 queen mattress, 80 x 60 x 10 in\n- 1 nightstand, 21 x 16 x 24 in\n- 1 loveseat, 54 x 33 x 32 in\n- 1 bed frame, 76 x 15 x 13 in\n- 1 bookshelf, 34 x 13 x 69 in\n- 1 TV stand, 51 x 16 x 21 in\n- 1 bike, 61 x 21 x 38 in\n- 1 dresser, 39 x 18 x 34 in\n- 1 full mattress, 75 x 54 x 12 in\n- 2 suitcases, 17 x 11 x 25 in each\n- 27 boxes, 18 x 18 x 24 in each\nThese must stay upright: washing machine, nightstand, TV stand, bike, dresser. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 42,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     11,
+     11,
+     53
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     52,
+     26,
+     30
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     95,
+     40,
+     36
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     62,
+     8,
+     10
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     74,
+     8,
+     8
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     25,
+     17,
+     27
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     51,
+     28,
+     18
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     32,
+     13,
+     65
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 29,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 floor lamp, 11 x 11 x 53 in\n- 1 desk, 52 x 26 x 30 in\n- 1 couch, 95 x 40 x 36 in\n- 1 bed frame, 62 x 8 x 10 in\n- 1 rug, 74 x 8 x 8 in\n- 1 nightstand, 25 x 17 x 27 in\n- 1 coffee table, 51 x 28 x 18 in\n- 1 bookshelf, 32 x 13 x 65 in\n- 29 boxes, 18 x 18 x 16 in each\nThese must stay upright: floor lamp, nightstand. Nothing can go on top of: floor lamp. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 43,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     14
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     5
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 2,
+    "size": [
+     18,
+     20,
+     36
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     46,
+     15,
+     21
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     62,
+     8,
+     10
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     86,
+     37,
+     34
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 1,
+    "size": [
+     20,
+     12,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 18,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 queen mattress, 80 x 60 x 14 in\n- 1 box spring, 80 x 60 x 5 in\n- 2 dining chairs, 18 x 20 x 36 in each\n- 1 TV stand, 46 x 15 x 21 in\n- 1 bed frame, 62 x 8 x 10 in\n- 1 couch, 86 x 37 x 34 in\n- 1 suitcase, 20 x 12 x 30 in\n- 18 boxes, 18 x 18 x 16 in each\nThese must stay upright: TV stand. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 44,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     16,
+     10,
+     25
+    ]
+   },
+   {
+    "kind": "fridge",
+    "n": 1,
+    "size": [
+     29,
+     29,
+     62
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     25,
+     25,
+     41
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     56,
+     28,
+     30
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     65,
+     8,
+     40
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     34,
+     36,
+     37
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     92,
+     10,
+     10
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     9
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     23,
+     17,
+     26
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     82,
+     17,
+     14
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     26,
+     11,
+     53
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 2 suitcases, 16 x 10 x 25 in each\n- 1 fridge, 29 x 29 x 62 in\n- 1 office chair, 25 x 25 x 41 in\n- 1 desk, 56 x 28 x 30 in\n- 1 TV, 65 x 8 x 40 in\n- 1 armchair, 34 x 36 x 37 in\n- 1 rug, 92 x 10 x 10 in\n- 1 queen mattress, 80 x 60 x 9 in\n- 2 nightstands, 23 x 17 x 26 in each\n- 1 bed frame, 82 x 17 x 14 in\n- 1 bookshelf, 26 x 11 x 53 in\n- 60 boxes, 18 x 18 x 16 in each\nThese must stay upright: fridge, office chair, TV, armchair, nightstand. Nothing can go on top of: office chair, TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 45,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     71,
+     18,
+     24
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     80,
+     16,
+     13
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     35,
+     13,
+     70
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     56,
+     7,
+     34
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     71,
+     21,
+     36
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     93,
+     39,
+     35
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     76,
+     40,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 5,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 TV stand, 71 x 18 x 24 in\n- 1 bed frame, 80 x 16 x 13 in\n- 1 bookshelf, 35 x 13 x 70 in\n- 1 TV, 56 x 7 x 34 in\n- 1 dresser, 71 x 21 x 36 in\n- 1 couch, 93 x 39 x 35 in\n- 1 dining table, 76 x 40 x 30 in\n- 5 boxes, 18 x 18 x 24 in each\nThese must stay upright: TV stand, TV, dresser. Nothing can go on top of: TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 46,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     45,
+     25,
+     17
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     31,
+     12,
+     61
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     68,
+     38,
+     30
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     21,
+     13,
+     31
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     25,
+     18,
+     27
+    ]
+   },
+   {
+    "kind": "full mattress",
+    "n": 1,
+    "size": [
+     75,
+     54,
+     11
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     47,
+     19,
+     35
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 27,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 coffee table, 45 x 25 x 17 in\n- 1 bookshelf, 31 x 12 x 61 in\n- 1 dining table, 68 x 38 x 30 in\n- 2 suitcases, 21 x 13 x 31 in each\n- 2 nightstands, 25 x 18 x 27 in each\n- 1 full mattress, 75 x 54 x 11 in\n- 1 dresser, 47 x 19 x 35 in\n- 27 boxes, 18 x 18 x 24 in each\nThese must stay upright: nightstand, dresser. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 47,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     42,
+     15,
+     20
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     49,
+     25,
+     30
+    ]
+   },
+   {
+    "kind": "twin mattress",
+    "n": 1,
+    "size": [
+     75,
+     38,
+     9
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     59,
+     8,
+     36
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     39,
+     31,
+     30
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     22,
+     16,
+     25
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     44,
+     19,
+     34
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 TV stand, 42 x 15 x 20 in\n- 1 desk, 49 x 25 x 30 in\n- 1 twin mattress, 75 x 38 x 9 in\n- 1 TV, 59 x 8 x 36 in\n- 1 dining table, 39 x 31 x 30 in\n- 2 nightstands, 22 x 16 x 25 in each\n- 1 dresser, 44 x 19 x 34 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: TV stand, TV, nightstand, dresser. Nothing can go on top of: TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 48,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     67,
+     10,
+     11
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     13
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     61,
+     21,
+     39
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     30,
+     12,
+     61
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     60,
+     35,
+     33
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     82,
+     36,
+     33
+    ]
+   },
+   {
+    "kind": "washing machine",
+    "n": 1,
+    "size": [
+     26,
+     31,
+     41
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     51,
+     34,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 50,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 bed frame, 67 x 10 x 11 in\n- 1 queen mattress, 80 x 60 x 13 in\n- 1 bike, 61 x 21 x 39 in\n- 1 bookshelf, 30 x 12 x 61 in\n- 1 loveseat, 60 x 35 x 33 in\n- 1 couch, 82 x 36 x 33 in\n- 1 washing machine, 26 x 31 x 41 in\n- 1 dining table, 51 x 34 x 30 in\n- 50 boxes, 18 x 18 x 24 in each\nThese must stay upright: bike, washing machine. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 49,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     28,
+     12,
+     56
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     80,
+     16,
+     13
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     58,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "fridge",
+    "n": 1,
+    "size": [
+     28,
+     29,
+     61
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     18,
+     18,
+     66
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 1,
+    "size": [
+     20,
+     13,
+     30
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     44,
+     22,
+     30
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     68,
+     26,
+     42
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 bookshelf, 28 x 12 x 56 in\n- 1 bed frame, 80 x 16 x 13 in\n- 1 dresser, 58 x 20 x 35 in\n- 1 fridge, 28 x 29 x 61 in\n- 1 floor lamp, 18 x 18 x 66 in\n- 1 suitcase, 20 x 13 x 30 in\n- 1 desk, 44 x 22 x 30 in\n- 1 bike, 68 x 26 x 42 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: dresser, fridge, floor lamp, bike. Nothing can go on top of: floor lamp, bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 50,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     12
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     44,
+     24,
+     17
+    ]
+   },
+   {
+    "kind": "twin mattress",
+    "n": 1,
+    "size": [
+     75,
+     38,
+     7
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     5
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     16,
+     14,
+     20
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     83,
+     17,
+     14
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     56,
+     28,
+     30
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 6,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 queen mattress, 80 x 60 x 12 in\n- 1 coffee table, 44 x 24 x 17 in\n- 1 twin mattress, 75 x 38 x 7 in\n- 1 box spring, 80 x 60 x 5 in\n- 2 nightstands, 16 x 14 x 20 in each\n- 1 bed frame, 83 x 17 x 14 in\n- 1 desk, 56 x 28 x 30 in\n- 6 boxes, 18 x 18 x 16 in each\nThese must stay upright: nightstand. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 51,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     59,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     64,
+     36,
+     35
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     45,
+     25,
+     17
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     30,
+     32,
+     33
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     14,
+     9,
+     22
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     10
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 dresser, 59 x 20 x 35 in\n- 1 loveseat, 64 x 36 x 35 in\n- 1 coffee table, 45 x 25 x 17 in\n- 1 armchair, 30 x 32 x 33 in\n- 2 suitcases, 14 x 9 x 22 in each\n- 1 queen mattress, 80 x 60 x 10 in\n- 60 boxes, 18 x 18 x 24 in each\nThese must stay upright: dresser, armchair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 52,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     50,
+     25,
+     30
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     18,
+     11,
+     27
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     61,
+     21,
+     38
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     26,
+     11,
+     51
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     20,
+     15,
+     23
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     33,
+     35,
+     36
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     13
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     83,
+     17,
+     14
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     50,
+     19,
+     35
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 9,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 1 desk, 50 x 25 x 30 in\n- 2 suitcases, 18 x 11 x 27 in each\n- 1 bike, 61 x 21 x 38 in\n- 1 bookshelf, 26 x 11 x 51 in\n- 2 nightstands, 20 x 15 x 23 in each\n- 1 armchair, 33 x 35 x 36 in\n- 1 queen mattress, 80 x 60 x 13 in\n- 1 bed frame, 83 x 17 x 14 in\n- 1 dresser, 50 x 19 x 35 in\n- 9 boxes, 18 x 18 x 16 in each\nThese must stay upright: bike, nightstand, armchair, dresser. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 53,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     42,
+     21,
+     30
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     50,
+     33,
+     30
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     12
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     35,
+     13,
+     69
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     96,
+     11,
+     11
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     52,
+     7,
+     32
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 4,
+    "size": [
+     19,
+     21,
+     37
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 1,
+    "size": [
+     20,
+     12,
+     30
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     53,
+     29,
+     18
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     83,
+     36,
+     33
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 desk, 42 x 21 x 30 in\n- 1 dining table, 50 x 33 x 30 in\n- 1 queen mattress, 80 x 60 x 12 in\n- 1 bookshelf, 35 x 13 x 69 in\n- 1 rug, 96 x 11 x 11 in\n- 1 TV, 52 x 7 x 32 in\n- 4 dining chairs, 19 x 21 x 37 in each\n- 1 suitcase, 20 x 12 x 30 in\n- 1 coffee table, 53 x 29 x 18 in\n- 1 couch, 83 x 36 x 33 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: TV. Nothing can go on top of: TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 54,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     69,
+     28,
+     43
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     91,
+     38,
+     35
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     24,
+     17,
+     26
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     58,
+     34,
+     33
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     29,
+     31,
+     33
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     39,
+     18,
+     34
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     53,
+     7,
+     32
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     8
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 28,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 bike, 69 x 28 x 43 in\n- 1 couch, 91 x 38 x 35 in\n- 1 nightstand, 24 x 17 x 26 in\n- 1 loveseat, 58 x 34 x 33 in\n- 1 armchair, 29 x 31 x 33 in\n- 1 dresser, 39 x 18 x 34 in\n- 1 TV, 53 x 7 x 32 in\n- 1 queen mattress, 80 x 60 x 8 in\n- 28 boxes, 16 x 12 x 12 in each\nThese must stay upright: bike, nightstand, armchair, dresser, TV. Nothing can go on top of: bike, TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 55,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     21,
+     16,
+     24
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     86,
+     10,
+     10
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     67,
+     26,
+     42
+    ]
+   },
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     63,
+     8,
+     10
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     16,
+     10,
+     24
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     12
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     18,
+     18,
+     66
+    ]
+   },
+   {
+    "kind": "armchair",
+    "n": 1,
+    "size": [
+     38,
+     40,
+     40
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     7
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     57,
+     35,
+     30
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     85,
+     36,
+     33
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     25,
+     25,
+     40
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     44,
+     6,
+     27
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 39,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 nightstand, 21 x 16 x 24 in\n- 1 rug, 86 x 10 x 10 in\n- 1 bike, 67 x 26 x 42 in\n- 1 bed frame, 63 x 8 x 10 in\n- 2 suitcases, 16 x 10 x 24 in each\n- 1 queen mattress, 80 x 60 x 12 in\n- 1 floor lamp, 18 x 18 x 66 in\n- 1 armchair, 38 x 40 x 40 in\n- 1 box spring, 80 x 60 x 7 in\n- 1 dining table, 57 x 35 x 30 in\n- 1 couch, 85 x 36 x 33 in\n- 1 office chair, 25 x 25 x 40 in\n- 1 TV, 44 x 6 x 27 in\n- 39 boxes, 18 x 18 x 24 in each\nThese must stay upright: nightstand, bike, floor lamp, armchair, office chair, TV. Nothing can go on top of: bike, floor lamp, office chair, TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 56,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "full mattress",
+    "n": 1,
+    "size": [
+     75,
+     54,
+     11
+    ]
+   },
+   {
+    "kind": "loveseat",
+    "n": 1,
+    "size": [
+     62,
+     36,
+     34
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     64,
+     37,
+     30
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     39,
+     14,
+     78
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     59,
+     7,
+     36
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     14
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 6,
+    "size": [
+     18,
+     20,
+     36
+    ]
+   },
+   {
+    "kind": "TV stand",
+    "n": 1,
+    "size": [
+     52,
+     16,
+     21
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 full mattress, 75 x 54 x 11 in\n- 1 loveseat, 62 x 36 x 34 in\n- 1 dining table, 64 x 37 x 30 in\n- 1 bookshelf, 39 x 14 x 78 in\n- 1 TV, 59 x 7 x 36 in\n- 1 queen mattress, 80 x 60 x 14 in\n- 6 dining chairs, 18 x 20 x 36 in each\n- 1 TV stand, 52 x 16 x 21 in\n- 60 boxes, 18 x 18 x 16 in each\nThese must stay upright: TV, TV stand. Nothing can go on top of: TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 57,
+  "vehicle": "truck10",
+  "items": [
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     67,
+     21,
+     36
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 4,
+    "size": [
+     19,
+     22,
+     38
+    ]
+   },
+   {
+    "kind": "desk",
+    "n": 1,
+    "size": [
+     52,
+     26,
+     30
+    ]
+   },
+   {
+    "kind": "dining table",
+    "n": 1,
+    "size": [
+     75,
+     39,
+     30
+    ]
+   },
+   {
+    "kind": "couch",
+    "n": 1,
+    "size": [
+     87,
+     37,
+     34
+    ]
+   },
+   {
+    "kind": "office chair",
+    "n": 1,
+    "size": [
+     27,
+     27,
+     48
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     32,
+     13,
+     64
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 14,
+    "size": [
+     18,
+     18,
+     16
+    ]
+   }
+  ],
+  "question": "I'm moving with a 10 ft truck that is 119 x 75 x 73 in inside (length x width x height). I have:\n- 1 dresser, 67 x 21 x 36 in\n- 4 dining chairs, 19 x 22 x 38 in each\n- 1 desk, 52 x 26 x 30 in\n- 1 dining table, 75 x 39 x 30 in\n- 1 couch, 87 x 37 x 34 in\n- 1 office chair, 27 x 27 x 48 in\n- 1 bookshelf, 32 x 13 x 64 in\n- 14 boxes, 18 x 18 x 16 in each\nThese must stay upright: dresser, office chair. Nothing can go on top of: office chair. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 58,
+  "vehicle": "van",
+  "items": [
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     17,
+     14,
+     20
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     20,
+     13,
+     30
+    ]
+   },
+   {
+    "kind": "queen mattress",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     12
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     55,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "dining chair",
+    "n": 2,
+    "size": [
+     17,
+     20,
+     35
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     62,
+     21,
+     39
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 5,
+    "size": [
+     18,
+     18,
+     24
+    ]
+   }
+  ],
+  "question": "I'm moving with a cargo van that is 114 x 67 x 56 in inside (length x width x height). I have:\n- 2 nightstands, 17 x 14 x 20 in each\n- 2 suitcases, 20 x 13 x 30 in each\n- 1 queen mattress, 80 x 60 x 12 in\n- 1 dresser, 55 x 20 x 35 in\n- 2 dining chairs, 17 x 20 x 35 in each\n- 1 bike, 62 x 21 x 39 in\n- 5 boxes, 18 x 18 x 24 in each\nThese must stay upright: nightstand, dresser, bike. Nothing can go on top of: bike. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 59,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "bed frame",
+    "n": 1,
+    "size": [
+     66,
+     10,
+     11
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     102,
+     11,
+     11
+    ]
+   },
+   {
+    "kind": "dresser",
+    "n": 1,
+    "size": [
+     52,
+     19,
+     35
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     5
+    ]
+   },
+   {
+    "kind": "twin mattress",
+    "n": 1,
+    "size": [
+     75,
+     38,
+     10
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 1,
+    "size": [
+     22,
+     16,
+     25
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     60,
+     8,
+     37
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     14,
+     14,
+     58
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 bed frame, 66 x 10 x 11 in\n- 1 rug, 102 x 11 x 11 in\n- 1 dresser, 52 x 19 x 35 in\n- 1 box spring, 80 x 60 x 5 in\n- 1 twin mattress, 75 x 38 x 10 in\n- 1 nightstand, 22 x 16 x 25 in\n- 1 TV, 60 x 8 x 37 in\n- 1 floor lamp, 14 x 14 x 58 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: dresser, nightstand, TV, floor lamp. Nothing can go on top of: TV, floor lamp. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ },
+ {
+  "id": 60,
+  "vehicle": "truck15",
+  "items": [
+   {
+    "kind": "twin mattress",
+    "n": 1,
+    "size": [
+     75,
+     38,
+     10
+    ]
+   },
+   {
+    "kind": "floor lamp",
+    "n": 1,
+    "size": [
+     15,
+     15,
+     60
+    ]
+   },
+   {
+    "kind": "rug",
+    "n": 1,
+    "size": [
+     95,
+     11,
+     11
+    ]
+   },
+   {
+    "kind": "coffee table",
+    "n": 1,
+    "size": [
+     37,
+     21,
+     16
+    ]
+   },
+   {
+    "kind": "nightstand",
+    "n": 2,
+    "size": [
+     18,
+     15,
+     22
+    ]
+   },
+   {
+    "kind": "suitcase",
+    "n": 2,
+    "size": [
+     20,
+     13,
+     30
+    ]
+   },
+   {
+    "kind": "bike",
+    "n": 1,
+    "size": [
+     61,
+     21,
+     39
+    ]
+   },
+   {
+    "kind": "box spring",
+    "n": 1,
+    "size": [
+     80,
+     60,
+     6
+    ]
+   },
+   {
+    "kind": "TV",
+    "n": 1,
+    "size": [
+     52,
+     7,
+     32
+    ]
+   },
+   {
+    "kind": "bookshelf",
+    "n": 1,
+    "size": [
+     26,
+     11,
+     52
+    ]
+   },
+   {
+    "kind": "box",
+    "n": 60,
+    "size": [
+     16,
+     12,
+     12
+    ]
+   }
+  ],
+  "question": "I'm moving with a 15 ft truck that is 180 x 92 x 86 in inside (length x width x height). I have:\n- 1 twin mattress, 75 x 38 x 10 in\n- 1 floor lamp, 15 x 15 x 60 in\n- 1 rug, 95 x 11 x 11 in\n- 1 coffee table, 37 x 21 x 16 in\n- 2 nightstands, 18 x 15 x 22 in each\n- 2 suitcases, 20 x 13 x 30 in each\n- 1 bike, 61 x 21 x 39 in\n- 1 box spring, 80 x 60 x 6 in\n- 1 TV, 52 x 7 x 32 in\n- 1 bookshelf, 26 x 11 x 52 in\n- 60 boxes, 16 x 12 x 12 in each\nThese must stay upright: floor lamp, nightstand, bike, TV. Nothing can go on top of: floor lamp, bike, TV. Mattresses can be bent a little. Everything else can be stacked or stood on end. What is the fewest trips I need?"
+ }
+]
