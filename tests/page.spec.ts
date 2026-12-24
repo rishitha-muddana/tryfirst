@@ -104,6 +104,13 @@ test.describe('your own question', () => {
   })
 })
 
+test('a link to the film lands on the film', async ({ page }) => {
+  await page.goto('about:blank')
+  await page.goto('/#film')
+  await settled(page)
+  await expect(page.locator('#film video')).toBeInViewport({ ratio: 0.5 })
+})
+
 test('the one-file version works on its own, straight from a folder', async ({ page, context }) => {
   await context.setOffline(true)
   await page.goto(pathToFileURL('dist/tryfirst.html').href)

@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import days from '../../bench/days/results.json'
 import moving from '../../bench/moving/results.json'
 import { dinners, errands, modes, type Mode } from './examples.ts'
@@ -19,6 +19,14 @@ const IDEAS: [string, string[]][] = [
 
 export function App() {
   const [mode, setMode] = useState<Mode>('moving')
+  // A link such as #film arrives before the page is drawn, so the browser finds nothing to scroll to.
+  useEffect(() => {
+    const id = location.hash.slice(1)
+    if (!id) return
+    const go = () => document.getElementById(id)?.scrollIntoView({ behavior: 'instant' })
+    go()
+    void document.fonts.ready.then(go)
+  }, [])
   const top = (
     <>
       <h1>Try the answer before you trust it.</h1>
@@ -75,7 +83,7 @@ export function App() {
         <section className="tool">
           <h2>Take it with you</h2>
           <p><b>Keep a copy.</b> <a href="./tryfirst.html" download="tryfirst.html">Download the whole page as one file</a>. Double-click it to open it. It works without the internet.</p>
-          <p><b>Give it to your AI model.</b> Try First is also a tool that AI apps can call, so your AI model can try a plan before it answers you. <a href={`${REPO}#give-it-to-your-ai-model`}>How to connect it</a></p>
+          <p><b>Give it to your AI model.</b> Try First is also a tool that AI apps can call, so your AI model can try a plan before it answers you. <a href={`${REPO}#use-it-with-your-ai-model`}>How to connect it</a></p>
           <p><b>Get the code.</b> It’s free and open source. <a href={`${REPO}#option-3-get-the-code`}>Step-by-step instructions</a></p>
         </section>
 
