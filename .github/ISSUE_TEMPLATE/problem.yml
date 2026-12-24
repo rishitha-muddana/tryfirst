@@ -1,0 +1,21 @@
+name: Something is wrong
+description: A wrong answer, an error, or a step that didn’t work
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you ask or do?
+      description: Paste your question or the command, word for word.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you using it?
+      options: [The live page, The one-file version, My own computer, An AI app]

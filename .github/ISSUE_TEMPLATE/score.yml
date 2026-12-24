@@ -1,0 +1,21 @@
+name: My AI model’s score
+description: Share how another AI model did on the 100 questions
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Which model?
+      placeholder: The exact name and version
+    validations:
+      required: true
+  - type: textarea
+    id: score
+    attributes:
+      label: What did `npm run bench` print?
+      description: Paste the two summaries at the end.
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: Anything different about how you ran it?

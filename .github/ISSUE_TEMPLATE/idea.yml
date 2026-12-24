@@ -1,0 +1,10 @@
+name: An idea or a new example
+description: Another kind of question it should be able to try
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to ask it?
+      placeholder: Will all my plants fit on the balcony shelf?
+    validations:
+      required: true
