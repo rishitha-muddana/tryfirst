@@ -1,0 +1,21 @@
+{
+  "kind": "time",
+  "question": "Four loads of laundry, one washer and one dryer. If I start at 5, is it all folded by 9?",
+  "start": "5:00 pm",
+  "by": "9:00 pm",
+  "share": { "washer": 1, "dryer": 1, "you": 1 },
+  "steps": [
+    {"name": "Wash the whites", "part": "whites", "minutes": [35, 45], "uses": ["washer"]},
+    {"name": "Dry the whites", "part": "whites", "minutes": [45, 55], "uses": ["dryer"], "after": ["Wash the whites"]},
+    {"name": "Fold the whites", "part": "whites", "minutes": [10, 15], "uses": ["you"], "after": ["Dry the whites"]},
+    {"name": "Wash the darks", "part": "darks", "minutes": [35, 45], "uses": ["washer"]},
+    {"name": "Dry the darks", "part": "darks", "minutes": [45, 55], "uses": ["dryer"], "after": ["Wash the darks"]},
+    {"name": "Fold the darks", "part": "darks", "minutes": [10, 15], "uses": ["you"], "after": ["Dry the darks"]},
+    {"name": "Wash the towels", "part": "towels", "minutes": [40, 50], "uses": ["washer"]},
+    {"name": "Dry the towels", "part": "towels", "minutes": [55, 70], "uses": ["dryer"], "after": ["Wash the towels"]},
+    {"name": "Fold the towels", "part": "towels", "minutes": [5, 10], "uses": ["you"], "after": ["Dry the towels"]},
+    {"name": "Wash the sheets", "part": "sheets", "minutes": [35, 45], "uses": ["washer"]},
+    {"name": "Dry the sheets", "part": "sheets", "minutes": [40, 50], "uses": ["dryer"], "after": ["Wash the sheets"]},
+    {"name": "Fold the sheets", "part": "sheets", "minutes": [5, 10], "uses": ["you"], "after": ["Dry the sheets"]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "kind": "space",
+  "question": "Will it all fit in the trunk for a weekend away?",
+  "unit": "in",
+  "container": { "name": "car trunk", "inside": [46, 40, 22] },
+  "things": [
+    {"name": "big suitcase", "size": [29, 20, 12]},
+    {"name": "carry-on", "count": 2, "size": [22, 14, 9]},
+    {"name": "cooler", "size": {"small": [18, 12, 13], "large": [24, 14, 16]}, "upright": true},
+    {"name": "stroller", "size": {"small": [30, 17, 11], "large": [38, 20, 14]}, "top": "light"},
+    {"name": "grocery bag", "count": 2, "size": [13, 8, 14], "upright": true, "top": "nothing"}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "time",
+  "question": "Four of us share one bathroom. If we get up at 6:45, will everyone catch the 7:40 bus?",
+  "start": "6:45 am",
+  "by": "7:40 am",
+  "share": { "bathroom": 1, "kitchen": 2 },
+  "steps": [
+    { "name": "Mom showers", "minutes": [10, 15], "uses": ["bathroom", "Mom"] },
+    { "name": "Mom gets dressed", "minutes": [10, 15], "uses": ["Mom"], "after": ["Mom showers"] },
+    { "name": "Mom has breakfast", "minutes": [10, 15], "uses": ["kitchen", "Mom"] },
+    { "name": "Dad showers", "minutes": [7, 10], "uses": ["bathroom", "Dad"] },
+    { "name": "Dad gets dressed", "minutes": [5, 10], "uses": ["Dad"], "after": ["Dad showers"] },
+    { "name": "Dad has breakfast", "minutes": [10, 15], "uses": ["kitchen", "Dad"] },
+    { "name": "Maya showers", "minutes": [12, 20], "uses": ["bathroom", "Maya"] },
+    { "name": "Maya gets dressed", "minutes": [10, 20], "uses": ["Maya"], "after": ["Maya showers"] },
+    { "name": "Maya has breakfast", "minutes": [10, 15], "uses": ["kitchen", "Maya"] },
+    { "name": "Leo showers", "minutes": [5, 10], "uses": ["bathroom", "Leo"] },
+    { "name": "Leo gets dressed", "minutes": [5, 10], "uses": ["Leo"], "after": ["Leo showers"] },
+    { "name": "Leo has breakfast", "minutes": [15, 20], "uses": ["kitchen", "Leo"] }
+  ]
+}

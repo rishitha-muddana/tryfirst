@@ -1,0 +1,32 @@
+{
+  "kind": "time",
+  "question": "Gas station (closes at 3:35), car wash, hardware store, dry cleaner and a haircut. I leave at 1:30. Can I be home by 4:20?",
+  "start": "1:30 pm",
+  "by": "4:20 pm",
+  "from": "home",
+  "to": "home",
+  "travel": {
+    "gas station > home": 18,
+    "car wash > home": 11,
+    "hardware store > home": 20,
+    "dry cleaner > home": 16,
+    "haircut > home": 19,
+    "car wash > gas station": 14,
+    "gas station > hardware store": 20,
+    "dry cleaner > gas station": 11,
+    "gas station > haircut": 22,
+    "car wash > hardware store": 14,
+    "car wash > dry cleaner": 9,
+    "car wash > haircut": 14,
+    "dry cleaner > hardware store": 13,
+    "haircut > hardware store": 7,
+    "dry cleaner > haircut": 15
+  },
+  "steps": [
+    {"name": "Gas station", "minutes": 7, "uses": ["you"], "place": "gas station", "closes": "3:35 pm"},
+    {"name": "Car wash", "minutes": 14, "uses": ["you"], "place": "car wash"},
+    {"name": "Hardware store", "minutes": 26, "uses": ["you"], "place": "hardware store"},
+    {"name": "Dry cleaner", "minutes": 6, "uses": ["you"], "place": "dry cleaner"},
+    {"name": "Haircut", "minutes": 43, "uses": ["you"], "place": "haircut"}
+  ]
+}
