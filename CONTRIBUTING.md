@@ -53,6 +53,15 @@ Add it to [`src/space/catalog.ts`](src/space/catalog.ts) with a small, a usual a
   npm run build && npm run test:page
   ```
 
+## What the tests cover
+
+There are 100 unit tests and 16 browser tests.
+
+- One takes 120 small random days, tries every possible start time for every step, and confirms the planner is never beaten when it says it can’t be.
+- Another packs 150 random moves and checks that no rule is ever broken.
+- The browser tests include automated accessibility checks on a laptop and a phone, and open the one-file version with the network off.
+- If the benchmark changes and the README doesn’t, a test fails.
+
 ## Send it
 
 1. Fork the repository and make a branch.

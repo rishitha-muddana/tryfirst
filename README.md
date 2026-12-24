@@ -10,31 +10,32 @@
 </p>
 
 <p align="center">
-  <a href="https://rishitha-muddana.github.io/tryfirst/"><img alt="Try it live" src="https://img.shields.io/badge/Try_it_live-nothing_to_install-ffd02e?style=for-the-badge&labelColor=161f42"></a>
-  <a href="https://rishitha-muddana.github.io/tryfirst/tryfirst.html"><img alt="Download: one file, works offline" src="https://img.shields.io/badge/Download-one_file-27439b?style=for-the-badge&labelColor=161f42"></a>
+  <a href="https://rishitha-muddana.github.io/tryfirst/"><img alt="Try it live, nothing to install" src="https://img.shields.io/badge/Try_it_live-ffd02e?style=for-the-badge"></a>
+  <a href="https://rishitha-muddana.github.io/tryfirst/#film"><img alt="Watch the film, 55 seconds" src="https://img.shields.io/badge/Watch_the_film-27439b?style=for-the-badge"></a>
+  <a href="https://github.com/rishitha-muddana/tryfirst/releases/latest/download/tryfirst.html"><img alt="Download one file that works offline" src="https://img.shields.io/badge/Download-161f42?style=for-the-badge"></a>
 </p>
 
 <p align="center">
   <a href="#what-is-it">What is it?</a> ·
   <a href="#what-can-it-try">What can it try?</a> ·
   <a href="#get-started">Get started</a> ·
-  <a href="#give-it-to-your-ai-model">Give it to your AI model</a> ·
   <a href="#does-it-help">Does it help?</a> ·
-  <a href="#test-your-own-ai-model">Test your own model</a> ·
+  <a href="#use-it-with-your-ai-model">Use it with your AI model</a> ·
   <a href="#how-it-works">How it works</a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/rishitha-muddana/tryfirst/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/rishitha-muddana/tryfirst?color=27439b"></a>
   <a href="https://github.com/rishitha-muddana/tryfirst/actions/workflows/checks.yml"><img alt="Checks" src="https://github.com/rishitha-muddana/tryfirst/actions/workflows/checks.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-27439b"></a>
-  <img alt="Node 22 or later" src="https://img.shields.io/badge/node-22%2B-161f42">
+  <a href="CONTRIBUTING.md"><img alt="Contributions welcome" src="https://img.shields.io/badge/contributions-welcome-27439b"></a>
 </p>
 
 <p align="center">
   <a href="https://rishitha-muddana.github.io/tryfirst/#film"><img src="docs/images/demo.gif" width="880" alt="A new ability for any AI model: it tries the plan before you trust the answer. A pretend van, kitchen and town. An AI model says a move takes one trip. Try First loads a pretend van and the armchair won’t go beside, behind or on top of the couch. Then it tries a dinner and a round of errands."></a>
 </p>
 
-<p align="center"><a href="https://rishitha-muddana.github.io/tryfirst/#film"><b>Watch the film</b></a> (55 seconds, with sound)</p>
+<p align="center"><a href="https://rishitha-muddana.github.io/tryfirst/#film"><b>Watch the film</b></a> (55 seconds, with sound). The clip above is a short, silent version.</p>
 
 ## What is it?
 
@@ -42,11 +43,12 @@ Ask an AI model if your furniture will fit in one trip, or if dinner will be rea
 
 **Try First tries it.** It turns the question into a small pretend version with real numbers, tries plan after plan, and checks every rule. You get:
 
-- **a tested answer**, not a guess
-- **the reason**, when the answer is no
+- **a tested answer**, and the reason when it’s no
 - **what would work instead**, such as a bigger truck or a second oven
 - **the plan itself**, step by step
 - **how sure it is**, when you only gave rough numbers
+
+**For example:** will a couch, an armchair, a mattress, a rug and five boxes fit in a cargo van? The AI model said yes, one trip. Together they only fill 59% of the van. But beside the couch, the armchair is 5 inches too wide. Behind it, 10 inches too long. On top, 16 inches too tall. It takes two trips, and you’d find that out on moving day.
 
 ## What can it try?
 
@@ -73,14 +75,6 @@ More questions it can take:
 
 **It can’t try opinions.** It won’t tell you if a gift is a good one or which color looks better.
 
-## An example
-
-Ask an AI model if a couch, an armchair, a mattress, a rug and five boxes will fit in a cargo van. It says yes, one trip.
-
-That sounds right, because together they fill only 59% of the van. But beside the couch, the armchair is 5 inches too wide. Behind it, 10 inches too long. On top, 16 inches too tall. You need two trips, and you’d find that out on moving day.
-
-It works the other way too. Asked about five errands in one afternoon, the AI model said no. Try First found that exactly 1 of the 120 possible orders gets you home in time.
-
 ## Get started
 
 Pick the one that suits you.
@@ -99,9 +93,10 @@ Nothing to install and no account. Everything runs in your browser, and what you
 
 ### Option 2: Download one file
 
-1. Open the [one-file version](https://rishitha-muddana.github.io/tryfirst/tryfirst.html).
-2. Save it with <kbd>Ctrl</kbd> + <kbd>S</kbd>, or <kbd>Cmd</kbd> + <kbd>S</kbd> on a Mac. If you’re asked for a format, choose “HTML only” or “Page Source”.
-3. Double-click the saved file. It works without the internet, except for the film.
+1. [Download `tryfirst.html`](https://github.com/rishitha-muddana/tryfirst/releases/latest/download/tryfirst.html).
+2. Double-click it.
+
+That’s all. It works without the internet, except for the film. Every version is on the [releases page](https://github.com/rishitha-muddana/tryfirst/releases).
 
 ### Option 3: Get the code
 
@@ -175,7 +170,24 @@ Still stuck? [Open an issue](https://github.com/rishitha-muddana/tryfirst/issues
 
 </details>
 
-## Give it to your AI model
+## Does it help?
+
+An AI model answered 100 questions with no tools. Then every plan was built and checked.
+
+| Questions | Asked | First answer held up |
+| --- | ---: | ---: |
+| Moving | 60 | 53 |
+| Cooking dinner | 20 | 20 |
+| Running errands | 20 | 19 |
+
+**92 of 100 first answers held up.** The 8 that didn’t:
+
+- **7 moves promised too few trips.** The AI model adds up the space and forgets the shapes. When a van is between half full and full, that goes wrong about 1 time in 6. One of the 7 is proven impossible. For the others, more than 30,000 loadings each found no way to do it, which is strong evidence but not proof.
+- **1 round of errands was called impossible.** Exactly 1 of its 120 possible orders gets you home in time.
+
+So the gain depends on the question. With exact minutes to add up, the AI model did well. Shapes are where trying first matters most. [How it was measured, which model, and what could be wrong with it](docs/BENCHMARK.md).
+
+## Use it with your AI model
 
 There are three ways, from easiest to most built in. The first needs nothing installed. The other two need [the code](#option-3-get-the-code).
 
@@ -202,7 +214,8 @@ The AI model then has a tool called `try_first`. Ask it something like “Can I 
 npm run try -- "Three of us have to set up 80 chairs, a stage and the lights by 6. Can we?"
 ```
 
-### What a question looks like as data
+<details>
+<summary><b>What a question looks like as data</b></summary>
 
 You never have to write this yourself, but you can. This is most of [`examples/laundry-night.json`](examples/laundry-night.json):
 
@@ -225,22 +238,7 @@ With all four loads in, the tested answer is no, 9:16 pm at the soonest. Startin
 
 There are two shapes: `"time"` for anything with steps, and `"space"` for anything that has to fit. The full format is in [`src/world.ts`](src/world.ts), and [`examples/`](examples) has one of each and more.
 
-## Does it help?
-
-An AI model answered 100 questions with no tools. Then every plan was built and checked.
-
-| Questions | Asked | First answer held up |
-| --- | ---: | ---: |
-| Moving | 60 | 53 |
-| Cooking dinner | 20 | 20 |
-| Running errands | 20 | 19 |
-
-**92 of 100 first answers held up.** The 8 that didn’t:
-
-- **7 moves promised too few trips.** The AI model adds up the space and forgets the shapes. When a van is between half full and full, that goes wrong about 1 time in 6. One of the 7 is proven impossible. For the others, more than 30,000 loadings each found no way to do it, which is strong evidence but not proof.
-- **1 round of errands was called impossible** when one order works.
-
-So the gain depends on the question. With exact minutes to add up, the AI model did well. Shapes are where trying first matters most. [How it was measured, which model, and what could be wrong with it](docs/BENCHMARK.md).
+</details>
 
 ### Test your own AI model
 
@@ -280,7 +278,8 @@ Some choices that matter:
 - **“Impossible” and “I couldn’t find a way” are different.** It says no only when it can show that nothing better exists. Otherwise it says it’s the best it found.
 - **The same question always gets the same answer.** The randomness is seeded.
 
-### Project map
+<details>
+<summary><b>Where everything is</b></summary>
 
 | Path | What’s there |
 | --- | --- |
@@ -298,15 +297,7 @@ Some choices that matter:
 
 **Built with** TypeScript, React, Vite, Vitest and Playwright. The two engines have no dependencies.
 
-## Tests
-
-```sh
-npm test                                          # engines, words, format and the tool for AI apps
-npx playwright install chromium
-npm run build && npm run test:page                # the page in a real browser
-```
-
-There are 100 unit tests and 15 browser tests. One takes 120 small random days, tries every possible start time for every step, and confirms the planner is never beaten when it says it can’t be. Another packs 150 random moves and checks that no rule is ever broken. The browser tests include automated accessibility checks on a laptop and a phone. If the benchmark changes and this page doesn’t, a test fails.
+</details>
 
 ## What it can’t know
 
@@ -319,6 +310,8 @@ There are 100 unit tests and 15 browser tests. One takes 120 small random days, 
 ## Contributing
 
 Ideas, bugs and new examples are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) shows how to add a dish, a stop, a piece of furniture or a whole new example. Most need only a few lines.
+
+100 unit tests and 16 browser tests run on every change. One tries every possible start time in 120 small random days, to confirm the planner is never beaten when it says it can’t be.
 
 ## License
 
