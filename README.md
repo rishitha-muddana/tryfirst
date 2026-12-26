@@ -35,7 +35,11 @@
   <a href="https://rishitha-muddana.github.io/tryfirst/#film"><img src="docs/images/demo.gif" width="880" alt="A new ability for any AI model: it tries the plan before you trust the answer. A pretend van, kitchen and town. An AI model says a move takes one trip. Try First loads a pretend van and the armchair won’t go beside, behind or on top of the couch. Then it tries a dinner and a round of errands."></a>
 </p>
 
-<p align="center"><a href="https://rishitha-muddana.github.io/tryfirst/#film"><b>Watch the film</b></a> (55 seconds, with sound). The clip above is a short, silent version.</p>
+## The whole idea in 55 seconds
+
+It has sound.
+
+https://github.com/user-attachments/assets/0a157428-d549-4dc7-9ab5-0bbd3a79fe0f
 
 ## What is it?
 
