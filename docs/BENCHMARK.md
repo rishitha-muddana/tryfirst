@@ -25,7 +25,7 @@ Run `npm run bench` to score them again. It takes about a minute and gives the s
 | More than the van can hold | 6 | 6 | 0 | 0 |
 | All | 60 | 53 | 7 | 0 |
 
-The misses are cases 5, 6, 7, 18, 34, 54 and 57. Case 5 is proven: its couch and armchair can’t share the van in any position. The other six are not proven. No one-trip load turned up in 33,000 tries, but a cleverer one could exist. Of the 60 best loads, 47 are proven to be the best possible. In all, 257,091 loadings were built.
+The misses are cases 5, 6, 7, 18, 34, 54 and 57. Case 5 is proven: its couch and armchair can’t share the van in any position. The other six are not proven. No one-trip load turned up in 33,000 tries, but a cleverer one could exist. Of the 60 best loads, 47 are proven to be the best possible. In all, 302,091 loadings were built.
 
 Loading by one simple piece of advice and nothing else matched the best load this often:
 

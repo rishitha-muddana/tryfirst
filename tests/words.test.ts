@@ -9,6 +9,12 @@ describe('reading words', () => {
   it.each([
     ['a couch, a queen bed and about 20 boxes', ['1 couch', '1 queen mattress', '1 bed frame', '17-23 box']],
     ['Two sofas and a dozen boxes', ['2 couch', '12 box']],
+    ['twenty-five boxes and sixteen chairs', ['25 box', '16 dining chair']],
+    ['a hundred boxes', ['100 box']],
+    ['no couch, just 10 boxes and a bed without a mattress', ['10 box', '1 queen mattress', '1 bed frame']],
+    ['about a hundred and twenty boxes', ['102-138 box']],
+    ['1,000 boxes', ['1000 box']],
+    ['a table lamp, a desk lamp and a floor lamp', ['2 table lamp', '1 floor lamp']],
     ['10-15 boxes, a small bookshelf and a huge couch', ['10-15 box', '1 bookshelf small', '1 couch large']],
     ['a 75 inch TV and a 40" tv', ['1 TV large', '1 TV small']],
     ['40 microwave-sized boxes', ['40 box usual']],
@@ -21,6 +27,9 @@ describe('reading words', () => {
   it('uses measurements when it gets them, in inches or centimeters', () => {
     expect(read('a sofa 80 x 35 x 33').lines[0]).toMatchObject({ measured: true, sizes: [[80, 35, 33], [80, 35, 33], [80, 35, 33]] })
     expect(read('2 boxes (50 x 40 x 30 cm)').lines[0].sizes[1]).toEqual([19.7, 15.7, 11.8])
+    expect(read('a couch 7 x 3 x 3 feet').lines[0].sizes[1]).toEqual([84, 36, 36])
+    expect(read('a couch 7’ x 3’ x 2.5’ and a desk').lines[0].sizes[1]).toEqual([84, 36, 30])
+    expect(read('a couch 2 x 0.9 x 0.8 m').lines[0].sizes[1]).toEqual([78.7, 35.4, 31.5])
   })
   it.each([['a couch in a cargo van', 'van'], ['a couch, 10 ft truck', 'truck10'], ["15' U-Haul truck", 'truck15'], ['20-foot moving truck', 'truck20'], ['a couch', undefined]])('vehicle in “%s”', (s, v) => expect(read(s).vehicle).toBe(v))
   it('says what it doesn’t know instead of guessing', () => {
@@ -56,6 +65,15 @@ describe('the answer', () => {
   it('names two pieces that can never share the van', () => {
     expect(ask('a couch, an armchair and 3 boxes, cargo van').clash).toEqual(['couch', 'armchair'])
     expect(ask('a couch, an armchair and 3 boxes, 10 ft truck').clash).toBeUndefined()
+  })
+  it('lays a stack of mattresses flat when that takes fewer trips', () => {
+    const v = ask('7 queen mattresses 80 x 60 x 8, cargo van')
+    expect(headline(v)).toBe('Yes. One trip.')
+  })
+  it('says what’s too heavy to carry', () => {
+    const v = judge([{ ...read('a box 20 x 20 x 20').lines[0], name: 'safe', rules: { pounds: 800 } }], { id: 'own', name: 'Trailer', inside: [90, 50, 50], payload: 500 })
+    expect(headline(v)).toBe('No. The safe won’t go in.')
+    expect(v.tooBig[0].why).toBe('It weighs 800 lb, and the trailer can only carry 500 lb.')
   })
   it('doesn’t say a flat “no” when it only failed to find a way', () => {
     const v = ask('a couch, a queen bed, a dresser and 20 boxes, cargo van')

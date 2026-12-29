@@ -169,9 +169,16 @@ const leftOut = (trips: Spot[][]) => trips.slice(1).reduce((n, t) => n + lastTri
 const jitter = (r: Random, x: number) => Math.max(0, x + (r() - 0.5) * 0.8)
 
 /** Finds the fewest trips it can, and says whether fewer is possible at all. */
-export function pack(all: Piece[], v: Vehicle, { tries = 400, seed = 1, goal }: Effort = {}): Plan {
-  const pieces = all.map((p) => bowed(p, v))
-  const least = atLeast(pieces, v)
+export function pack(all: Piece[], v: Vehicle, effort: Effort = {}): Plan {
+  const least = atLeast(all, v)
+  const plan = search(all.map((p) => bowed(p, v)), v, least, effort)
+  if (plan.trips.length <= least || !all.some((p) => bowed(p, v) !== p)) return plan
+  // Bent mattresses stand up, but a stack of flat ones is lower.
+  const flat = search(all, v, least, effort), better = flat.trips.length && (!plan.trips.length || flat.trips.length < plan.trips.length)
+  return { ...(better ? flat : plan), tried: plan.tried + flat.tried }
+}
+
+function search(pieces: Piece[], v: Vehicle, least: number, { tries = 400, seed = 1, goal }: Effort): Plan {
   if (!pieces.length) return { trips: [], atLeast: 0, proven: true, tried: 0 }
   if (least === Infinity) return { trips: [], atLeast: Infinity, proven: true, tried: 0 }
   const stop = v.once ? 1 : Math.max(least, goal ?? 0)

@@ -33,7 +33,7 @@
   "proven": 47,
   "provenRight": 46,
   "provenWrong": 1,
-  "loadingsBuilt": 257091,
+  "loadingsBuilt": 302091,
   "advice": {
    "biggest first": 43,
    "longest first": 42,
@@ -72,7 +72,7 @@
    "atLeast": 1,
    "proven": false,
    "verdict": "unsettled, same",
-   "tried": 3000,
+   "tried": 6000,
    "advice": {
     "biggest first": 3,
     "longest first": 2,
@@ -433,7 +433,7 @@
    "atLeast": 1,
    "proven": false,
    "verdict": "unsettled, same",
-   "tried": 3000,
+   "tried": 6000,
    "advice": {
     "biggest first": 2,
     "longest first": 2,
@@ -585,7 +585,7 @@
    "atLeast": 1,
    "proven": false,
    "verdict": "unsettled, same",
-   "tried": 3000,
+   "tried": 6000,
    "advice": {
     "biggest first": 2,
     "longest first": 2,
@@ -680,7 +680,7 @@
    "atLeast": 1,
    "proven": false,
    "verdict": "unsettled, fewer",
-   "tried": 33000,
+   "tried": 66000,
    "advice": {
     "biggest first": 2,
     "longest first": 2,
@@ -1022,7 +1022,7 @@
    "atLeast": 1,
    "proven": true,
    "verdict": "right",
-   "tried": 27248,
+   "tried": 30248,
    "advice": {
     "biggest first": 2,
     "longest first": 2,

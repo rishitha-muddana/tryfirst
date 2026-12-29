@@ -54,6 +54,7 @@ export const catalog: Kind[] = [
   k('crib', 'cribs', 'cot, baby bed', [[40, 24, 38], [54, 30, 40], [56, 31, 46]], ['Mini', 'Regular', 'Converts to a bed'], true, 'light', 45, 'planks'),
   k('rug', 'rugs', 'carpet', [[60, 7, 7], [96, 9, 9], [108, 12, 12]], ['Small', 'Living room', 'Large and thick'], true, 'light', 35, 'rug'),
   k('floor lamp', 'floor lamps', 'lamp, lamps', [[10, 10, 50], [13, 13, 60], [18, 18, 66]], ['Slim', 'Regular', 'Wide shade'], false, 'nothing', 12, 'lamp'),
+  k('table lamp', 'table lamps', 'desk lamp, desk lamps, bedside lamp, bedside lamps', [[9, 9, 16], [14, 14, 25], [18, 18, 32]], ['On a nightstand', 'Regular', 'Wide shade'], false, 'nothing', 6, 'lamp'),
   k('mirror', 'mirrors', '', [[24, 3, 36], [28, 4, 60], [36, 4, 70]], ['Wall mirror', 'Full length', 'Large full length'], false, 'nothing', 30, 'tv'),
   k('bike', 'bikes', 'bicycle, bicycles', [[60, 20, 38], [68, 24, 42], [72, 30, 44]], ['Kid’s or folding', 'Regular', 'Mountain bike'], false, 'nothing', 30, 'bike'),
   k('plant', 'plants', 'house plant, house plants', [[8, 8, 14], [14, 14, 30], [22, 22, 55]], ['On a shelf', 'Knee high', 'Taller than a chair'], false, 'nothing', 15, 'plant'),

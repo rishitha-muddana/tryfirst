@@ -30,6 +30,9 @@ export const volume = (s: Size) => s[0] * s[1] * s[2]
 export const canCarry = (below: Piece, turn: Turn, above: Piece) =>
   below.top === 'anything' || (below.top === 'light' && turn[2] === 2 && (above.pounds <= LIGHT || !!above.soft))
 
+/** Every shape a piece can go in as. A mattress doesn’t have to be bent, and lying flat it’s thinner. */
+export const forms = (piece: Piece, v: Vehicle): Piece[] => { const bent = bowed(piece, v); return bent === piece ? [piece] : [piece, bent] }
+
 /** Low and high corners of a placed piece. */
 export function corners({ piece, at, turn }: Placed) {
   const s = turned(piece.size, turn)

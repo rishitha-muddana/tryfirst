@@ -1,4 +1,4 @@
-import { turned, turns } from './rules.ts'
+import { forms, turned, turns } from './rules.ts'
 import type { Piece, Vehicle } from './types.ts'
 
 /**
@@ -25,7 +25,7 @@ export function atLeast(pieces: Piece[], vehicle: Vehicle): number {
     const key = `${p.size}|${p.tips}`
     const seen = kinds.get(key)
     if (seen) { seen.n++; continue }
-    const shapes = turns(p).map((t) => turned(p.size, t)).map((s): [number, number, number] => [s[0] / L, s[1] / W, s[2] / H]).filter((s) => s.every((x) => x <= 1 + 1e-9))
+    const shapes = forms(p, vehicle).flatMap((f) => turns(f).map((t) => turned(f.size, t))).map((s): [number, number, number] => [s[0] / L, s[1] / W, s[2] / H]).filter((s) => s.every((x) => x <= 1 + 1e-9))
     if (!shapes.length) return Infinity
     kinds.set(key, { n: 1, shapes })
   }
@@ -40,7 +40,7 @@ export function atLeast(pieces: Piece[], vehicle: Vehicle): number {
 
 /** Two pieces that can never share this vehicle, however they are turned. The simplest proof there is. */
 export function clash(pieces: Piece[], v: Vehicle): [Piece, Piece] | undefined {
-  const kinds = [...new Map(pieces.map((p) => [p.group, p])).values()].map((p) => ({ p, ways: turns(p).map((t) => turned(p.size, t)).filter((s) => s.every((n, k) => n <= v.inside[k])) }))
+  const kinds = [...new Map(pieces.map((p) => [p.group, p])).values()].map((p) => ({ p, ways: forms(p, v).flatMap((f) => turns(f).map((t) => turned(f.size, t))).filter((s) => s.every((n, k) => n <= v.inside[k])) }))
   for (const [i, a] of kinds.entries()) for (const b of kinds.slice(i + 1))
     if (a.ways.every((s) => b.ways.every((t) => [0, 1, 2].every((k) => s[k] + t[k] > v.inside[k] + 1e-6)))) return [a.p, b.p]
 }

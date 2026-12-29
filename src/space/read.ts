@@ -32,17 +32,30 @@ export interface Request {
 
 const NUMBERS: Record<string, readonly [number, number]> = {
   a: [1, 1], an: [1, 1], the: [1, 1], my: [1, 1], our: [1, 1], one: [1, 1], two: [2, 2], three: [3, 3], four: [4, 4], five: [5, 5], six: [6, 6], seven: [7, 7], eight: [8, 8], nine: [9, 9], ten: [10, 10],
-  eleven: [11, 11], twelve: [12, 12], fifteen: [15, 15], twenty: [20, 20], thirty: [30, 30], forty: [40, 40], fifty: [50, 50], dozen: [12, 12],
+  eleven: [11, 11], twelve: [12, 12], thirteen: [13, 13], fourteen: [14, 14], fifteen: [15, 15], sixteen: [16, 16], seventeen: [17, 17], eighteen: [18, 18], nineteen: [19, 19],
+  twenty: [20, 20], thirty: [30, 30], forty: [40, 40], fifty: [50, 50], sixty: [60, 60], seventy: [70, 70], eighty: [80, 80], ninety: [90, 90], hundred: [100, 100], dozen: [12, 12],
   'a dozen': [12, 12], 'two dozen': [24, 24], 'half a dozen': [6, 6], 'a couple of': [2, 2], 'a couple': [2, 2], 'a pair of': [2, 2], 'a few': [3, 5], few: [3, 5], some: [4, 10], several: [5, 8], 'a bunch of': [8, 15], 'a lot of': [15, 30], 'lots of': [15, 30], many: [15, 30],
 }
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 const oneOf = (words: string[]) => [...words].sort((a, b) => b.length - a.length).map(escape).join('|')
 
+const value = (word = '') => NUMBERS[word.toLowerCase()]?.[0] ?? (+word || 0)
+const ONES = 'one|two|three|four|five|six|seven|eight|nine', TENS = 'twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety'
+const UNDER = `\\d{1,2}|(?:eleven|twelve|(?:thir|four|fif|six|seven|eigh|nine)teen|ten|${TENS}|${ONES})`
+/** “Twenty-five” and “a hundred and ten” become 25 and 110, so they aren’t read as five and ten. */
+const digits = (s: string) => s
+  .replace(new RegExp(`\\b(${TENS})[ -](${ONES})\\b`, 'gi'), (_, a: string, b: string) => `${value(a) + value(b)}`)
+  .replace(new RegExp(`\\b(a|\\d|${ONES}) hundred\\b(?:(?: and)? (${UNDER})\\b(?! (?:x|by)\\b))?`, 'gi'), (_, a: string, b?: string) => `${value(a) * 100 + value(b)}`)
+  .replace(/\b(\d{1,3}),(\d{3})\b/g, '$1$2')
+
 const ABOUT = 'about|around|roughly|maybe|probably|approximately|some|like|~'
-const COUNT = `(?:(?<about>${ABOUT})\\s+)?(?<count>\\d{1,3}(?:\\s*(?:-|–|to|or)\\s*\\d{1,3})?|${oneOf(Object.keys(NUMBERS))})(?:\\s*[x×](?=\\s))?\\s+`
+const COUNT = `(?:(?<about>${ABOUT})\\s+)?(?<count>(?<!\\d)\\d{1,4}(?:\\s*(?:-|–|to|or)\\s*\\d{1,4})?|${oneOf(Object.keys(NUMBERS))})(?:\\s*[x×](?=\\s))?\\s+`
 const FEEL = '(?<feel>tiny|small|little|compact|regular|medium|normal|big|large|huge|massive|giant)\\s+'
 const FILL = '(?:(?:old|new|nice|heavy|wooden|wood|glass|leather|moving|cardboard|packed|full|flat|ikea|size|sized)\\s+)*'
-const SIZE = '\\(?\\s*(?<l>\\d+(?:\\.\\d+)?)\\s*(?<u1>in|inches|cm|")?\\s*(?:x|×|by)\\s*(?<w>\\d+(?:\\.\\d+)?)\\s*(?<u2>in|inches|cm|")?\\s*(?:x|×|by)\\s*(?<h>\\d+(?:\\.\\d+)?)\\s*(?<unit>in\\b|inches|cm|centimeters|centimetres|")?\\s*\\)?'
+const UNIT = '(?:inch(?:es)?|in|centimet(?:er|re)s?|cm|met(?:er|re)s?|m|feet|foot|ft|\'|")(?![a-wyz])'
+const SIZE = `\\(?\\s*(?<l>\\d+(?:\\.\\d+)?)\\s*(?<u1>${UNIT})?\\s*(?:x|×|by)\\s*(?<w>\\d+(?:\\.\\d+)?)\\s*(?<u2>${UNIT})?\\s*(?:x|×|by)\\s*(?<h>\\d+(?:\\.\\d+)?)\\s*(?<unit>${UNIT})?\\s*\\)?`
+/** How many inches one of these is. */
+export const inches = (unit = 'in') => (/^c/i.test(unit) ? 1 / 2.54 : /^m/i.test(unit) ? 100 / 2.54 : /^(?:f|')/i.test(unit) ? 12 : 1)
 
 /** The catalog’s kinds, by every word people use for them. */
 export const words = new Map<string, Kind>()
@@ -78,7 +91,7 @@ function vehicleIn(text: string): string | undefined {
 
 /** Turns “a couch, a queen bed and about 20 boxes” into lines with sizes. */
 export function read(input: string): Request {
-  let text = ` ${input.replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ')} `
+  let text = digits(` ${input.replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ')} `)
   const vehicle = vehicleIn(text)
   const lines: Line[] = []
   const order = new Map<Line, number>()
@@ -103,12 +116,13 @@ export function read(input: string): Request {
   text = text.replace(THING, (...m) => {
     const where = m[m.length - 3] as number
     const g = m[m.length - 1] as Record<string, string | undefined>
+    if (/\b(?:no|without|except|minus)\s+$/i.test(text.slice(0, where))) return blank(m[0])
     const word = g.thing!.toLowerCase()
     const k = words.get(word)!
     const count = howMany(g.about ?? (g.count?.toLowerCase() === 'some' ? 'some' : undefined), g.count, word === k.plural.toLowerCase() || (word.endsWith('s') && !word.endsWith('ss')))
     if (g.l) {
-      const cm = [g.u1, g.u2, g.unit].some((u) => u?.startsWith('c'))
-      const size = [g.l, g.w!, g.h!].map((n) => +(+n / (cm ? 2.54 : 1)).toFixed(1)) as unknown as Size
+      const sides = [[g.l, g.u1 ?? g.u2 ?? g.unit], [g.w!, g.u2 ?? g.unit ?? g.u1], [g.h!, g.unit ?? g.u2 ?? g.u1]] as const
+      const size = sides.map(([n, unit]) => +(+n * inches(unit)).toFixed(1)) as unknown as Size
       if (size.every((n) => n > 0)) { add(line(k, count, { sizes: [size, size, size], measured: true }), where); return blank(m[0]) }
     }
     add(line(k, count, g.feel ? { picked: FEELS[g.feel.toLowerCase()] } : {}), where)

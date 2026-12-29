@@ -63,10 +63,11 @@ export interface Verdict {
 
 export const VERSIONS = 60
 
-const fits = (p: Piece, v: Vehicle) => turns(p).some((t) => turned(bowed(p, v).size, t).every((s, k) => s <= v.inside[k]))
+const fits = (p: Piece, v: Vehicle) => p.pounds <= v.payload && turns(p).some((t) => turned(bowed(p, v).size, t).every((s, k) => s <= v.inside[k]))
 
 function why(p: Piece, v: Vehicle): string {
   const inside = v.name.toLowerCase()
+  if (p.pounds > v.payload) return `It weighs ${p.pounds} lb, and the ${inside} can only carry ${v.payload} lb.`
   if (!p.tips && p.size[2] > v.inside[2]) return `It has to stay upright and it’s ${Math.round(p.size[2])} in tall. The ${inside} is ${v.inside[2]} in high inside.`
   return `At ${p.size.map(Math.round).join(' × ')} in, it’s bigger than the inside of the ${inside}.`
 }
@@ -97,6 +98,8 @@ export function judge(lines: Line[], vehicle: Vehicle, { seed = 1, tries = 400, 
     .find((v) => pack(usual, v, { tries: 80, seed }).trips.length === 1)
   if (tooBig.length) return { vehicle, plan: { trips: [], atLeast: Infinity, proven: true, tried: 0 }, tooBig, versions: 0, byTrips: {}, oneTrip: 0, holds: 1, tried: 0, better: nextUp() }
 
+  // Each try takes longer with more pieces, so past 150 there are fewer.
+  if (usual.length > 150) tries = Math.max(24, Math.round(tries * (150 / usual.length) ** 2))
   const plan = pack(usual, vehicle, { tries, seed })
   let tried = plan.tried
   onPlan?.(plan)
@@ -150,7 +153,7 @@ export function judge(lines: Line[], vehicle: Vehicle, { seed = 1, tries = 400, 
     }
   }
   const better = plan.trips.length > 1 ? nextUp() : undefined
-  const pair = plan.trips.length > 1 ? clash(usual.map((p) => bowed(p, vehicle)), vehicle) : undefined
+  const pair = plan.trips.length > 1 ? clash(usual, vehicle) : undefined
   return { vehicle, plan, tooBig, versions, byTrips, oneTrip, holds, question, tried, better, clash: pair && [pair[0].name, pair[1].name] }
 }
 
@@ -171,6 +174,7 @@ export function headline(v: Verdict): string {
     if (v.oneTrip >= 0.55) return 'Probably one trip.'
     return 'One trip, if your things aren’t on the big side.'
   }
+  if (!trips) return 'No way to load it was found.'
   const n = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'][trips] ?? String(trips)
   if (v.oneTrip >= 0.3) return `${n} trips, unless your things are small.`
   // “No” is only for when one trip is impossible, not for when it wasn’t found.
