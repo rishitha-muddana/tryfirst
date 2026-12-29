@@ -5,7 +5,7 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod'
 import { FORMAT, parse, report, tryIt } from '../src/world.ts'
 
-const server = new McpServer({ name: 'tryfirst', version: '1.0.1' })
+const server = new McpServer({ name: 'tryfirst', version: '1.0.2' })
 server.registerTool('try_first', {
   title: 'Try a plan before trusting it',
   description: `Use this before answering any question about whether something will fit, or will be done in time. It builds a small pretend version, tries the plan in it, checks every rule, and says how sure to be. Don't answer such questions from memory or by adding things up.\n\n${FORMAT}`,

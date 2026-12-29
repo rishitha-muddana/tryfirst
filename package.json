@@ -1,6 +1,6 @@
 {
   "name": "tryfirst",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Lets any AI model try a plan in a pretend version before you trust the answer.",
   "license": "MIT",
