@@ -7,7 +7,7 @@
  */
 import { kind } from './space/catalog.ts'
 import { headline as spaceHeadline, judge as judgeSpace, type Verdict as SpaceVerdict } from './space/judge.ts'
-import { words, type Line } from './space/read.ts'
+import { inches, words, type Line } from './space/read.ts'
 import type { Size, Vehicle } from './space/types.ts'
 import { clock, headline as timeHeadline, judge as judgeTime, road, span, type Sketch, type Task, type Verdict as TimeVerdict } from './time/judge.ts'
 
@@ -31,7 +31,7 @@ export const FORMAT = `Write the question as one JSON object, in one of these tw
     { "name": "cake", "size": [12, 12, 6], "upright": true, "top": "nothing" }
   ]
 }
-- "inside" and "size" are [length, width, height]. "unit" is "in" or "cm".
+- "inside" and "size" are [length, width, height]. "unit" is "in", "cm", "ft" or "m".
 - If a size isn't known, give a likely "small" and "large" instead of guessing one.
 - "upright": it can't be tipped over. "top": what may rest on it: "anything", "light" or "nothing".
 - "pounds" for each thing and "limit" for the container are optional. Add "trips": true to the container if it can go more than once, like a van.
@@ -86,7 +86,8 @@ function size(x: unknown, scale: number, what: string): Size {
 }
 
 function space(o: Json): World {
-  const scale = o.unit === 'cm' ? 1 / 2.54 : 1
+  if (o.unit !== undefined && !/^(?:in|inch|inches|cm|centimeters?|centimetres?|m|meters?|metres?|ft|foot|feet)$/i.test(`${o.unit}`)) fail('"unit" has to be "in", "cm", "ft" or "m".')
+  const scale = inches(o.unit as string | undefined)
   const box = isObject(o.container) ? o.container : fail('It needs a "container" with a name and its inside size.')
   const name = text(box.name, 'The container')
   const vehicle: Vehicle = { id: 'own', name, inside: size(box.inside, scale, `the ${name}`), payload: box.limit === undefined ? Infinity : positive(box.limit, 'The weight limit'), once: box.trips !== true }
@@ -100,11 +101,11 @@ function space(o: Json): World {
     const small = size(range ? (t.size as Json).small : t.size, scale, `the ${called}`), large = range ? size((t.size as Json).large, scale, `the ${called}`) : small
     const usual = small.map((n, a) => +((n + large[a]) / 2).toFixed(1)) as unknown as Size
     const top = t.top === undefined ? undefined : ['anything', 'light', 'nothing'].includes(t.top as string) ? (t.top as 'anything') : fail(`"top" for the ${called} has to be "anything", "light" or "nothing".`)
-    const inches = (s: Size) => s.map(Math.round).join(' × ')
+    const sides = (s: Size) => s.map(Math.round).join(' × ')
     return {
       id: `${called} ${i}`, kind: k.id, name: called, plural: /s$/.test(called) ? called : `${called}s`, count: [least, Math.max(least, most)], sizes: [small, usual, large], measured: !range,
       rules: { ...(t.upright !== undefined && { tips: !t.upright }), ...(top && { top }), pounds: t.pounds === undefined ? 0 : positive(t.pounds, `The weight of ${called}`) },
-      tell: [`Near ${inches(small)} in`, `Near ${inches(usual)} in`, `Near ${inches(large)} in`],
+      tell: [`Near ${sides(small)} in`, `Near ${sides(usual)} in`, `Near ${sides(large)} in`],
     }
   })
   if (lines.reduce((n, l) => n + l.count[1], 0) > 150) fail('That’s more than 150 things, which is more than it can try.')
@@ -122,6 +123,7 @@ function day(o: Json): World {
   // A time earlier than the start means the next day.
   const later = (m: number) => (m < start ? m + 1440 : m)
   const by = o.by === undefined || o.by === null ? undefined : time(o.by, '"by"')
+  const until = by === undefined ? undefined : by <= start ? by + 1440 : by
   const share = isObject(o.share) ? o.share : {}, room: Record<string, number> = {}
   for (const [thing, n] of Object.entries(share)) room[thing] = Math.round(positive(n, `“${thing}” in "share"`))
   const travels = raw.some((t) => t.place !== undefined)
@@ -131,10 +133,13 @@ function day(o: Json): World {
     const after = strings(t.after, '"after"'), uses = [...new Set(strings(t.uses, '"uses"'))]
     for (const a of after) if (!names.includes(a)) fail(`“${names[i]}” comes after “${a}”, but there’s no step called that.`)
     for (const u of uses) room[u] ??= 1
+    const opens = t.opens === undefined ? undefined : time(t.opens, '"opens"'), closes = t.closes === undefined ? undefined : later(time(t.closes, '"closes"'))
+    // Starting at 10 pm, a shop that opens at 6 am opens tomorrow. One that opened at 6 pm is open now.
+    const tomorrow = opens !== undefined && opens < start && (closes ?? (until !== undefined && until > 1440 && start >= 720 ? until : 0)) > opens + 1440
     const place = t.place !== undefined ? text(t.place, `The place for “${names[i]}”`) : undefined
     return {
       id: names[i], name: names[i], part: typeof t.part === 'string' ? t.part : names[i], minutes: minutes(t.minutes, `“${names[i]}”`), uses, after, place,
-      opens: t.opens === undefined ? undefined : time(t.opens, '"opens"'), closes: t.closes === undefined ? undefined : later(time(t.closes, '"closes"')), fixed: t.at === undefined ? undefined : later(time(t.at, '"at"')),
+      opens: tomorrow ? opens + 1440 : opens, closes, fixed: t.at === undefined ? undefined : later(time(t.at, '"at"')),
     }
   })
   const seen = new Set<string>(), open = new Set<string>()
@@ -152,7 +157,7 @@ function day(o: Json): World {
   }))
   return {
     kind: 'time', question: typeof o.question === 'string' ? o.question : 'Will it be done in time?',
-    sketch: { start, by: by === undefined ? undefined : by <= start ? by + 1440 : by, room, limits: Object.keys(share), tasks, from: travels ? from : undefined, to: travels ? to : undefined, between: travel.default === undefined ? [10, 15] : minutes(travel.default, 'The usual trip', 0), ...(travels && { roads }), ...(o.fresh === true && { fresh: true }) },
+    sketch: { start, by: until, room, limits: Object.keys(share), tasks, from: travels ? from : undefined, to: travels ? to : undefined, between: travel.default === undefined ? [10, 15] : minutes(travel.default, 'The usual trip', 0), ...(travels && { roads }), ...(o.fresh === true && { fresh: true }) },
   }
 }
 
