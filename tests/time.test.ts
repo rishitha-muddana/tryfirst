@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { random } from '../src/random.ts'
 import { soonest } from '../src/time/bound.ts'
 import { problems } from '../src/time/check.ts'
-import { clock, headline, judge, pin } from '../src/time/judge.ts'
+import { clock, headline, judge, pin, road, type Sketch } from '../src/time/judge.ts'
 import { plan } from '../src/time/plan.ts'
 import { read } from '../src/time/read.ts'
 import type { Day, Slot, Step } from '../src/time/types.ts'
@@ -87,11 +87,57 @@ describe('reading words', () => {
     expect([e.start, e.by]).toEqual([810, 1020])
     expect(e.tasks.map((t) => [t.id, t.closes, t.fixed])).toEqual([['bank', 960, undefined], ['school', undefined, 915]])
   })
+  it('takes a closing time without am or pm to be in the evening', () => {
+    const e = sketch('Bank, pharmacy (closes at 9) and groceries. Leave at 3, home by 8')
+    expect(e.tasks.map((t) => t.closes)).toEqual([1020, 1260, 1320])
+    expect(headline(judge(e))).toMatch(/^Yes/)
+  })
+  it('takes an appointment to be after you leave', () => {
+    expect(sketch('Haircut at 7, groceries. Leave at 5, home by 9').tasks[0].fixed).toBe(1140)
+    expect(sketch('Dentist at 8, bank. Leave at 7:30, back by 11').tasks[0].fixed).toBe(480)
+  })
+  it('knows people from hours', () => {
+    const s = sketch('Roast chicken and salad for 6, start at 4, ready by 7')
+    expect([s.start, s.by]).toEqual([960, 1140])
+    expect(sketch('Dinner for 7:30, lasagna, start at 5').by).toBe(1170)
+    expect(sketch('Lasagna ready for 7, start at 5').by).toBe(1140)
+  })
+  it('starts a long roast in the morning, not at night', () => {
+    const s = sketch('Turkey, stuffing and rolls. Start at 9, ready by 3')
+    expect([s.start, s.by]).toEqual([540, 900])
+  })
+  it('counts half hours', () => {
+    const long = (s: string) => { const o = sketch(s); return o.by! - o.start }
+    expect(['Steak in an hour and a half', 'Steak in half an hour', 'Steak, I have 2 and a half hours', 'Steak in 1 hour and 15 minutes'].map(long)).toEqual([90, 30, 150, 75])
+  })
+  it('plans every pie', () => {
+    const parts = (s: string) => [...new Set(sketch(s).tasks.map((t) => t.part))]
+    expect(parts('A pumpkin pie and an apple pie, ready by 7')).toEqual(['pumpkin pie', 'apple pie'])
+    expect(parts('Two pies and a salad, ready by 7')).toEqual(['pie 1', 'pie 2', 'salad'])
+    expect(parts('An apple pie by 7. Will the pie be ready?')).toEqual(['apple pie'])
+  })
   it('counts ovens and helpers', () => expect(sketch('Turkey and stuffing, two ovens, and my sister is helping').room).toMatchObject({ oven: 2, you: 2 }))
   it('keeps the name a dish was given', () => expect(sketch('A pumpkin pie and jollof rice').tasks.map((t) => t.part)).toEqual(['pumpkin pie', 'pumpkin pie', 'pumpkin pie', 'rice']))
   it('says what it has no timings for', () => expect(read('Salmon, moi moi and a salad, ready by 7')!.unknown).toEqual(['moi moi']))
   it('leaves other questions alone', () => expect(read('Can I learn the guitar?')).toBeUndefined())
   it('writes times the way people do', () => expect([0, 720, 990, 1439].map(clock)).toEqual(['12:00 am', 'noon', '4:30 pm', '11:59 pm']))
+})
+
+describe('driving', () => {
+  it('goes another way when the direct road is slower', () => {
+    const s = { start: 540, by: 840, room: { you: 1 }, limits: [], from: 'home', to: 'home', between: [10, 10], roads: { 'airport > home': [60, 60], 'airport > hotel': [10, 10], 'home > hotel': [20, 20] }, tasks: ['airport', 'hotel'].map((id) => ({ id, name: id, part: id, place: id, minutes: [10, 10], uses: ['you'], after: [] })) } as unknown as Sketch
+    const p = plan(pin(s))
+    expect(clock(p.finish)).toBe('10:20 am') // home, hotel, airport and back past the hotel: 20 + 10 + 10 + 10 + 30
+  })
+  it('never trips over uneven roads', () => {
+    const r = random(3)
+    for (let i = 0; i < 60; i++) {
+      const ids = ['a', 'b', 'c', 'd'], all = ['home', ...ids]
+      const roads = Object.fromEntries(all.flatMap((a, k) => all.slice(k + 1).map((b) => { const n = 1 + Math.floor(r() * 60); return [road(a, b), [n, n]] })))
+      const s = { start: 0, room: { you: 1 }, limits: [], from: 'home', to: 'home', between: [10, 10], roads, tasks: ids.map((id) => ({ id, name: id, part: id, place: id, minutes: [1, 3], uses: ['you'], after: [] })) } as unknown as Sketch
+      expect(() => plan(pin(s))).not.toThrow()
+    }
+  })
 })
 
 describe('the verdict', () => {

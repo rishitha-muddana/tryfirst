@@ -18,7 +18,7 @@ const finder = <T extends { words: string[] }>(list: T[]) => {
 }
 const DISHES = finder(dishes), STOPS = finder(stops)
 const TIME = '(\\d{1,2})(?::(\\d{2}))?\\s*(am|pm|a\\.m\\.|p\\.m\\.)?(?!\\s*(?:min|hour|hr|dish|thing|stop|people|\\d|:|%))'
-const NUMBER: Record<string, number> = { a: 1, one: 1, two: 2, both: 2, double: 2, three: 3, four: 4, five: 5, six: 6 }
+const NUMBER: Record<string, number> = { a: 1, an: 1, one: 1, two: 2, both: 2, double: 2, three: 3, four: 4, five: 5, six: 6 }
 
 /** “4” means four in the afternoon for dinner, and “9” means nine in the morning for errands. */
 function minutes(h: string, m: string | undefined, half: string | undefined, about: About): number {
@@ -49,7 +49,9 @@ export const LIKE: Record<About, { name: string; tasks: (id: string) => Task[] }
 
 /** Turns “roast chicken, mash and a pie, one oven, ready by 7” into steps. Undefined when it’s about neither food nor stops. */
 export function read(input: string): Request | undefined {
-  let text = ` ${input.replace(/[’‘]/g, "'").replace(/\s+/g, ' ').replace(/\b(?:12 )?noon\b/gi, '12:00 pm')} `
+  let text = ` ${input.replace(/[’‘]/g, "'").replace(/\s+/g, ' ').replace(/\b(?:12 )?noon\b/gi, '12:00 pm')
+    .replace(/\bhalf an hour\b/gi, '30 minutes')
+    .replace(/\b(an?|one|two|three|four|five|six|\d+) (hours?|hrs?)(?: and a half| and (\d+) (?:minutes?|mins?))\b/gi, (_, n: string, unit: string, m?: string) => `${(NUMBER[n.toLowerCase()] ?? +n) + (m ? +m / 60 : 0.5)} ${unit}`)} `
   const food = [...text.matchAll(DISHES.find)].length, places = [...text.matchAll(STOPS.find)].length
   const cooking = food + (/\b(?:cook|cooking|oven|dinner|stove|serve|bake|thanksgiving)\b/i.test(text) ? 1 : 0)
   const running = places + (/\b(?:errands?|stops?|drive|open|closes?|home by)\b/i.test(text) ? 1 : 0)
@@ -60,19 +62,26 @@ export function read(input: string): Request | undefined {
 
   const tasks: Task[] = []
   // Times that belong to one stop come out first, so “kids at 3:15” isn’t taken for the start.
-  const own = new Map<string, Partial<Task>>()
+  const own = new Map<string, Partial<Task>>(), vague = new Set<string>()
   if (about === 'errands') {
     const names = [...STOPS.by.keys()].sort((a, b) => b.length - a.length).map(escape).join('|')
     text = text.replace(new RegExp(`\\b(${names})\\b(?:,? (?:which |that )?|\\s*\\()(closes?|shuts|closing|opens|at)(?: at| by)?\\s+${TIME}\\)?`, 'gi'), (whole, w: string, verb: string, h: string, m: string, half: string) => {
-      const s = STOPS.by.get(w.toLowerCase())!, t = minutes(h, m, half, about)
+      const s = STOPS.by.get(w.toLowerCase())!
+      // Nothing closes at 9 in the morning.
+      const t = minutes(h, m, half ?? (/^(?:cl|sh)/i.test(verb) ? 'pm' : undefined), about)
+      if (!half) vague.add(s.id)
       own.set(s.id, { ...own.get(s.id), ...(/^(?:cl|sh)/i.test(verb) ? { closes: t } : /^open/i.test(verb) ? { opens: t } : { fixed: t, opens: undefined, closes: undefined }) })
       return `${whole.slice(0, w.length)} `
     })
   }
-  const by = at(cut(new RegExp(`\\b(?:(?:be |get |back )?(?:ready|done|home|finished|back|served?|on the table|finish|eat|eating)?\\s*(?:by|before|for)|(?:dinner|supper|lunch|we eat|eat|guests (?:come|arrive)|everyone (?:comes|arrives)|ready|serve(?:d)?)(?: is)? at)\\s+${TIME}`, 'i')))
-  const start = at(cut(new RegExp(`\\b(?:start(?:ing|ed|s)?(?: cooking| at home| out)?(?: at| from)?|leav(?:e|ing)(?: home| the house)?(?: at)?|it's(?: now)?|from|now it's|beginning at)\\s+${TIME}`, 'i')))
+  // “Dinner for 6” is about people. “Ready for 6” and “dinner for 6:30” are about time.
+  const by = at(cut(new RegExp(`\\b(?:(?:be |get |back )?(?:ready|done|home|finished|back|served?|on the table|finish|eat|eating)?\\s*(?:by|before)|(?:ready|done|home|back|on the table)\\s+for|for(?=\\s+\\d{1,2}(?::|\\s*[ap]\\.?m))|(?:dinner|supper|lunch|we eat|eat|guests (?:come|arrive)|everyone (?:comes|arrives)|ready|serve(?:d)?)(?: is)? at)\\s+${TIME}`, 'i')))
+  const starts = cut(new RegExp(`\\b(?:start(?:ing|ed|s)?(?: cooking| at home| out)?(?: at| from)?|leav(?:e|ing)(?: home| the house)?(?: at)?|it's(?: now)?|from|now it's|beginning at)\\s+${TIME}`, 'i'))
+  let start = at(starts)
+  // “Start at 9, ready by 3” begins in the morning.
+  if (start !== undefined && by !== undefined && !starts![3] && by >= 720 && start > by && start - 720 < by) start -= 720
   const within = text.match(/\b(?:in|within|have|only|got)\s+(?:about\s+)?(\d+(?:\.\d+)?|an?|one|two|three|four|five|six)\s*(?:and a half\s*)?(hours?|hrs?|minutes?|mins?)\b/i)
-  const length = within && ((NUMBER[within[1].toLowerCase()] ?? (within[1].toLowerCase() === 'an' ? 1 : +within[1])) + (/and a half/i.test(within[0]) ? 0.5 : 0)) * (/^h/i.test(within[2]) ? 60 : 1)
+  const length = within && ((NUMBER[within[1].toLowerCase()] ?? +within[1]) + (/and a half/i.test(within[0]) ? 0.5 : 0)) * (/^h/i.test(within[2]) ? 60 : 1)
 
   const apart = text.match(/(\d{1,2})(?:\s*(?:-|–|to)\s*(\d{1,2}))?\s*(?:min|mins|minutes)\s*(?:apart|between|away|drive|from each other)/i)
   const count = (re: RegExp) => { const m = text.match(re); return m ? (NUMBER[m[1].toLowerCase()] ?? +m[1]) : undefined }
@@ -81,11 +90,21 @@ export function read(input: string): Request | undefined {
   const hands = count(/\b(two|three|four|\d) of us\b/i) ?? (/\b(?:helper|helping|with my|help from)\b/i.test(text) ? 2 : undefined)
 
   const known = about === 'dinner' ? DISHES : STOPS, met = new Set<string>()
-  text = text.replace(known.find, (w) => {
+  const said = about === 'dinner' ? [...text.matchAll(DISHES.find)].map(([w]) => w.toLowerCase()) : []
+  text = text.replace(known.find, (w, where: number) => {
     const word = w.toLowerCase(), { id } = known.by.get(word)!
-    // Dishes keep the name they were given, so a pumpkin pie doesn’t turn into an apple one.
-    if (!met.has(id)) tasks.push(...(about === 'dinner' ? dishTasks(DISHES.by.get(word)!, word) : [stopTask(STOPS.by.get(word)!, own.get(id))]))
-    met.add(id)
+    if (about === 'errands') {
+      if (!met.has(id)) tasks.push(stopTask(STOPS.by.get(word)!, own.get(id)))
+      met.add(id)
+      return '\u0001'
+    }
+    // Dishes keep the name they were given, so a pumpkin pie doesn’t turn into an apple one, and with both there are two pies.
+    const dish = DISHES.by.get(word)!, kind = dish.kinds?.includes(word), named = dish.kinds?.some((k) => said.includes(k))
+    if (met.has(kind ? word : id) || (named && !kind)) return '\u0001'
+    met.add(kind ? word : id)
+    const several = /^(?:pie|pizza)s$/.test(word) && text.slice(0, where).match(/\b(two|three|four|five|six|[2-6])(?: [a-z]+)? $/i)?.[1]
+    if (several) for (let n = 1; n <= (NUMBER[several.toLowerCase()] ?? +several); n++) tasks.push(...dishTasks(dish, `${word.slice(0, -1)} ${n}`))
+    else tasks.push(...dishTasks(dish, word))
     return '\u0001'
   })
   // “Jollof rice” is rice. The word in front isn’t a dish of its own.
@@ -96,14 +115,16 @@ export function read(input: string): Request | undefined {
     .filter((p) => /^[a-z][a-z' -]{2,28}$/.test(p) && p.split(' ').length <= 3 && !ASIDE.test(p))
 
   const from = start ?? (by !== undefined ? by - (length || (about === 'dinner' ? 180 : 240)) : about === 'dinner' ? 16 * 60 : 13 * 60)
-  const until = by ?? (length ? from + length : undefined)
+  const until = by === undefined ? (length ? from + length : undefined) : by > from ? by : by + 720 > from && by < 720 && about === 'errands' ? by + 720 : by + 1440
   const guessed: Request['guessed'] = []
   if (start === undefined && !(length && by !== undefined)) guessed.push('start')
   if (until === undefined) guessed.push('by')
+  // An appointment is after you leave, so “leave at 5, haircut at 7” is at 7 in the evening.
+  const later = (t: Task) => (vague.has(t.id) && t.fixed !== undefined && t.fixed < from && t.fixed + 720 >= from ? { ...t, fixed: t.fixed + 720 } : t)
   return {
     about, unknown: [...new Set(unknown)], guessed,
     sketch: about === 'dinner'
-      ? { start: from, by: until !== undefined && until <= from ? until + 720 : until, room: { oven: ovens ?? 1, burner: burners ?? 4, you: hands ?? 1 }, limits: ['oven', 'burner', 'you'], tasks, between: [0, 0], fresh: true }
-      : { start: from, by: until !== undefined && until <= from ? until + 720 : until, room: { you: 1 }, limits: [], tasks, from: 'home', to: 'home', between: apart ? [+apart[1], +(apart[2] ?? apart[1])] : [8, 16] },
+      ? { start: from, by: until, room: { oven: ovens ?? 1, burner: burners ?? 4, you: hands ?? 1 }, limits: ['oven', 'burner', 'you'], tasks, between: [0, 0], fresh: true }
+      : { start: from, by: until, room: { you: 1 }, limits: [], from: 'home', to: 'home', between: apart ? [+apart[1], +(apart[2] ?? apart[1])] : [8, 16], tasks: tasks.map(later) },
   }
 }

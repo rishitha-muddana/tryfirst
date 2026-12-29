@@ -43,16 +43,15 @@ const between = ([lo, hi]: readonly [number, number], t: number) => Math.round(l
 /** One exact version of the day. `length` and `drive` say where in each range to be, from 0 to 1. */
 export function pin(s: Sketch, length: (t: Task) => number = () => 0.5, drive: (road: string) => number = () => 0.5): Day {
   const legs = new Map<string, number>()
+  const places = [...new Set([s.from, s.to, ...s.tasks.map((t) => t.place)].filter((p) => p !== undefined))]
+  for (const [i, a] of places.entries()) for (const b of places.slice(i + 1)) legs.set(road(a, b), between(s.roads?.[road(a, b)] ?? s.between, drive(road(a, b))))
+  const travel = (a: string, b: string) => (a === b ? 0 : legs.get(road(a, b))!)
+  // When the direct road is the slow one, people drive another way.
+  for (const via of places) for (const a of places) for (const b of places) if (a !== b && travel(a, via) + travel(via, b) < travel(a, b)) legs.set(road(a, b), travel(a, via) + travel(via, b))
   return {
     start: s.start, by: s.by, room: s.room, from: s.from, to: s.to, fresh: s.fresh,
     steps: s.tasks.map(({ minutes, ...t }) => ({ ...t, minutes: Math.max(1, between(minutes, length({ ...t, minutes }))) })),
-    travel: (a, b) => {
-      if (a === b) return 0
-      const key = road(a, b)
-      let n = legs.get(key)
-      if (n === undefined) legs.set(key, (n = between(s.roads?.[key] ?? s.between, drive(key))))
-      return n
-    },
+    travel,
   }
 }
 

@@ -1,5 +1,5 @@
 /** Typical home-kitchen timings: the least and the most each stage usually takes, in minutes. */
-export interface Dish { id: string; words: string[]; stages: { name: string; minutes: readonly [number, number]; uses: readonly string[] }[] }
+export interface Dish { id: string; words: string[]; /** Words for one kind of it. Two different ones are two dishes. */ kinds?: string[]; stages: { name: string; minutes: readonly [number, number]; uses: readonly string[] }[] }
 type Stage = [name: string, least: number, most: number, uses?: string]
 const dish = (id: string, words: string, ...stages: Stage[]): Dish => ({
   id, words: [id, ...words.split(',').map((w) => w.trim()).filter(Boolean)],
@@ -34,7 +34,7 @@ export const dishes: Dish[] = [
   dish('garlic bread', '', ['Butter the garlic bread', 4, 8, 'you'], ['Bake the garlic bread', 10, 15, 'oven']),
   dish('rolls', 'dinner rolls,bread rolls,biscuits', ['Bake the rolls', 12, 18, 'oven']),
   dish('cornbread', '', ['Mix the cornbread', 8, 12, 'you'], ['Bake the cornbread', 20, 28, 'oven']),
-  dish('apple pie', 'pie,pumpkin pie,pecan pie', ['Make the pie', 25, 40, 'you'], ['Bake the pie', 45, 60, 'oven'], ['Cool the pie', 30, 60]),
+  { ...dish('apple pie', 'pie,pies,pumpkin pie,pecan pie,cherry pie', ['Make the pie', 25, 40, 'you'], ['Bake the pie', 45, 60, 'oven'], ['Cool the pie', 30, 60]), kinds: ['apple pie', 'pumpkin pie', 'pecan pie', 'cherry pie'] },
   dish('cake', 'chocolate cake,birthday cake', ['Mix the cake', 15, 25, 'you'], ['Bake the cake', 28, 38, 'oven'], ['Cool the cake', 40, 60], ['Ice the cake', 10, 20, 'you']),
   dish('cookies', 'chocolate chip cookies', ['Mix the cookies', 12, 20, 'you'], ['Bake the cookies', 22, 30, 'oven']),
   dish('brownies', '', ['Mix the brownies', 10, 15, 'you'], ['Bake the brownies', 25, 35, 'oven'], ['Cool the brownies', 15, 30]),
