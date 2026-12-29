@@ -11,6 +11,8 @@ describe('reading words', () => {
     ['Two sofas and a dozen boxes', ['2 couch', '12 box']],
     ['twenty-five boxes and sixteen chairs', ['25 box', '16 dining chair']],
     ['a hundred boxes', ['100 box']],
+    ['a full mattress, two full size mattresses and 4 full boxes', ['3 full mattress', '4 box']],
+    ['a small fridge and a small desk', ['1 mini fridge', '1 desk small']],
     ['no couch, just 10 boxes and a bed without a mattress', ['10 box', '1 queen mattress', '1 bed frame']],
     ['about a hundred and twenty boxes', ['102-138 box']],
     ['1,000 boxes', ['1000 box']],
@@ -30,6 +32,13 @@ describe('reading words', () => {
     expect(read('a couch 7 x 3 x 3 feet').lines[0].sizes[1]).toEqual([84, 36, 36])
     expect(read('a couch 7’ x 3’ x 2.5’ and a desk').lines[0].sizes[1]).toEqual([84, 36, 30])
     expect(read('a couch 2 x 0.9 x 0.8 m').lines[0].sizes[1]).toEqual([78.7, 35.4, 31.5])
+  })
+  it('keeps each size with its own thing', () => {
+    const sizes = (s: string) => read(s).lines.map((l) => `${l.count[0]} ${l.kind}${l.measured ? ` ${l.sizes[1].join('x')}` : ''}`)
+    expect(sizes('25 boxes and a couch 84 x 36 x 34')).toEqual(['25 box', '1 couch 84x36x34'])
+    expect(sizes('a filing cabinet & one desk (54x18x32)')).toEqual(['1 filing cabinet', '1 desk 54x18x32'])
+    expect(sizes('3 boxes and a kayak 120 x 30 x 14')).toEqual(['3 box'])
+    expect(sizes('a desk which is 48 x 24 x 30, and 5 boxes that are 18 x 18 x 16')).toEqual(['1 desk 48x24x30', '5 box 18x18x16'])
   })
   it.each([['a couch in a cargo van', 'van'], ['a couch, 10 ft truck', 'truck10'], ["15' U-Haul truck", 'truck15'], ['20-foot moving truck', 'truck20'], ['a couch', undefined]])('vehicle in “%s”', (s, v) => expect(read(s).vehicle).toBe(v))
   it('says what it doesn’t know instead of guessing', () => {

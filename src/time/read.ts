@@ -1,3 +1,4 @@
+import { many } from '../plural.ts'
 import { dishes, stops, type Dish, type Stop } from './catalog.ts'
 import type { Sketch, Task } from './judge.ts'
 
@@ -14,6 +15,7 @@ export interface Request {
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 const finder = <T extends { words: string[] }>(list: T[]) => {
   const by = new Map(list.flatMap((d) => d.words.map((w) => [w.toLowerCase(), d] as const)))
+  for (const [w, d] of [...by]) if (!by.has(many(w))) by.set(many(w), d)
   return { by, find: new RegExp(`\\b(?:${[...by.keys()].sort((a, b) => b.length - a.length).map(escape).join('|')})\\b`, 'gi') }
 }
 const DISHES = finder(dishes), STOPS = finder(stops)
@@ -52,7 +54,9 @@ export function read(input: string): Request | undefined {
   let text = ` ${input.replace(/[’‘]/g, "'").replace(/\s+/g, ' ').replace(/\b(?:12 )?noon\b/gi, '12:00 pm')
     .replace(/\bhalf an hour\b/gi, '30 minutes')
     .replace(/\b(an?|one|two|three|four|five|six|\d+) (hours?|hrs?)(?: and a half| and (\d+) (?:minutes?|mins?))\b/gi, (_, n: string, unit: string, m?: string) => `${(NUMBER[n.toLowerCase()] ?? +n) + (m ? +m / 60 : 0.5)} ${unit}`)} `
-  const food = [...text.matchAll(DISHES.find)].length, places = [...text.matchAll(STOPS.find)].length
+  const places = [...text.matchAll(STOPS.find)].length
+  // In “pick up a cake”, the cake isn’t something to bake.
+  const food = [...text.replace(STOPS.find, ' ').matchAll(DISHES.find)].length
   const cooking = food + (/\b(?:cook|cooking|oven|dinner|stove|serve|bake|thanksgiving)\b/i.test(text) ? 1 : 0)
   const running = places + (/\b(?:errands?|stops?|drive|open|closes?|home by)\b/i.test(text) ? 1 : 0)
   if (!food && !places) return undefined

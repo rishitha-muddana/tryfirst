@@ -119,6 +119,10 @@ describe('reading words', () => {
   it('counts ovens and helpers', () => expect(sketch('Turkey and stuffing, two ovens, and my sister is helping').room).toMatchObject({ oven: 2, you: 2 }))
   it('keeps the name a dish was given', () => expect(sketch('A pumpkin pie and jollof rice').tasks.map((t) => t.part)).toEqual(['pumpkin pie', 'pumpkin pie', 'pumpkin pie', 'rice']))
   it('says what it has no timings for', () => expect(read('Salmon, moi moi and a salad, ready by 7')!.unknown).toEqual(['moi moi']))
+  it('knows picking up a cake from baking one', () => {
+    expect(read('Pick up a cake. Leave at 2, back by 3')).toMatchObject({ about: 'errands', sketch: { tasks: [{ id: 'bakery' }] } })
+    expect(read('Bake a cake, start at 2, ready by 5')!.about).toBe('dinner')
+  })
   it('leaves other questions alone', () => expect(read('Can I learn the guitar?')).toBeUndefined())
   it('writes times the way people do', () => expect([0, 720, 990, 1439].map(clock)).toEqual(['12:00 am', 'noon', '4:30 pm', '11:59 pm']))
 })

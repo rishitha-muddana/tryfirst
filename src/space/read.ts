@@ -1,4 +1,5 @@
 import { catalog, homes, kind, type Kind } from './catalog.ts'
+import { many } from '../plural.ts'
 import type { Piece, Size } from './types.ts'
 
 /** One line of what someone is moving, as understood from their words. */
@@ -60,7 +61,14 @@ export const inches = (unit = 'in') => (/^c/i.test(unit) ? 1 / 2.54 : /^m/i.test
 /** The catalog’s kinds, by every word people use for them. */
 export const words = new Map<string, Kind>()
 for (const c of catalog) for (const w of c.words) if (!words.has(w.toLowerCase())) words.set(w.toLowerCase(), c)
-const THING = new RegExp(`(?:${COUNT})?(?:${FEEL})?${FILL}(?<thing>${oneOf([...words.keys()])})\\b(?:[^,.;]{0,12}?${SIZE})?`, 'gi')
+// “Two king size mattresses” and “love seats”, even where the catalog only has one of them.
+for (const [w, c] of [...words]) if (!words.has(many(w))) words.set(many(w), c)
+const NAMES = oneOf([...words.keys()])
+/** Here the first word is part of the name: a full mattress is a size of mattress, and a small fridge is a mini fridge. */
+const WHOLE = 'full(?: size|-size)? mattress(?:es)?|small (?:fridge|couch|sofa)(?:e?s)?'
+/** The few words between a thing and its size. Another thing in between means the size belongs to that one. */
+const GAP = `(?:(?!\\b(?:${NAMES}|plus|and (?!it|they|each|is|are))\\b)[^,.;&+]){0,12}?`
+const THING = new RegExp(`(?:${COUNT})?(?:(?=(?:${WHOLE})\\b)|(?:${FEEL})?${FILL})(?<thing>${NAMES})\\b(?:${GAP}${SIZE})?`, 'gi')
 const BED = /(?:(?<count>\d{1,2}|a|an|my|our|the|one|two|three)\s+)?(?<size>king|queen|full|double|twin|single)?(?:[ -]size(?:d)?)?\s*beds?\b(?!\s*(?:frame|room|side))/gi
 
 function howMany(about: string | undefined, count: string | undefined, plural: boolean): readonly [number, number] {
